@@ -1,6 +1,6 @@
 {
   "date": "2026-11-27",
-  "updatedAt": "2026-11-29T03:01:28.684Z",
+  "updatedAt": "2026-11-29T04:02:12.013Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQWHZOXzd0OEh1WTBUZld1SE4xaW9kTmVjdGI4NW9kZzkxdVpla3kxNU9sUDRkdURLdzR1WlNGSHJ5bWFjWFZlY2dHbXJtWEc4SktxOXNEa2JmWXVUNHBQdzJJbDhGQzNvQUtsdUJacHZqUDJHREtqdFc2UW0yZnozWXNtU1JESG9K",
@@ -13,15 +13,12 @@
         {
           "symbol": "3491",
           "name": "昇達科",
-          "point": "低軌衛星股亮燈",
-          "limitUp": false
+          "point": "低軌衛星股亮燈漲停"
         },
         {
           "symbol": "2313",
           "name": "華通",
-          "point": "低軌衛星股亮燈",
-          "limitUp": true,
-          "pct": 9.8,
+          "point": "低軌衛星股亮燈漲停",
           "luw": 3,
           "luwd": [
             "11/27",
@@ -32,42 +29,20 @@
         {
           "symbol": "4916",
           "name": "事欣科",
-          "point": "低軌衛星股亮燈",
-          "limitUp": true,
-          "pct": 9.9,
+          "point": "低軌衛星股亮燈漲停",
           "luw": 3,
           "luwd": [
             "11/27",
             "11/26",
             "11/24"
           ]
-        },
-        {
-          "symbol": "2330",
-          "name": "台積電",
-          "point": "權值股小跌",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "11/24"
-          ]
-        },
-        {
-          "symbol": "2454",
-          "name": "聯發科",
-          "point": "權值股下跌",
-          "limitUp": false,
-          "luw": 2,
-          "luwd": [
-            "11/24",
-            "11/23"
-          ]
         }
       ],
-      "background": "低軌衛星產業受惠於全球通訊需求增長，SpaceX 等國際大廠積極佈局，帶動台灣相關供應鏈發展，市場資金轉向太空概念股。",
+      "background": "低軌衛星產業受全球通訊需求及地緣政治影響，各國積極發展衛星網路，SpaceX為國際指標大廠，產業處於成長期。",
       "themeTags": [
         "需求驅動",
-        "國際大廠"
+        "國際大廠",
+        "政策關稅"
       ]
     },
     {
