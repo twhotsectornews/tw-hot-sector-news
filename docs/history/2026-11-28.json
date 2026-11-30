@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updatedAt": "2026-11-30T04:08:45.693Z",
+  "updatedAt": "2026-11-30T05:08:31.528Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNRV9WandrTEpBcUFEYy1uN0ZLNjNoYzJBZzBmZWNOY3E0djdRQ0NtcWlLeHNmOHNwNjNZelgxZWo1NzlRYmxnN1ppOVpBQS1sSWpWVnRlMlp4WnF0R0NaYUhMdHpMclZSa2lpUS1MS2tlcnJPNFhYTGxtaUVtYm9DSTNnVHlxRjky",
@@ -87,7 +87,7 @@
         {
           "symbol": "6908",
           "name": "宏碁遊戲-創",
-          "point": "帶頭漲停",
+          "point": "帶動PS5買氣，股價漲停",
           "luw": 1,
           "luwd": [
             "11/27"
@@ -96,7 +96,7 @@
         {
           "symbol": "2317",
           "name": "鴻海",
-          "point": "股價出現亮麗表現",
+          "point": "PS5概念股，股價亮麗",
           "luw": 1,
           "luwd": [
             "11/24"
@@ -105,7 +105,7 @@
         {
           "symbol": "2385",
           "name": "群光",
-          "point": "鎖住漲停",
+          "point": "PS5概念股，鎖住漲停",
           "luw": 1,
           "luwd": [
             "11/27"
@@ -114,9 +114,9 @@
         {
           "symbol": "2330",
           "name": "台積電",
-          "point": "股價出現亮麗表現",
+          "point": "PS5概念股，股價亮麗",
           "status": "高檔修正",
-          "dist": -12.4,
+          "dist": -11.6,
           "luw": 1,
           "luwd": [
             "11/24"
@@ -125,7 +125,7 @@
         {
           "symbol": "3653",
           "name": "健策",
-          "point": "股價出現亮麗表現",
+          "point": "PS5概念股，股價亮麗",
           "luw": 2,
           "luwd": [
             "11/26",
@@ -135,10 +135,10 @@
         {
           "symbol": "2379",
           "name": "瑞昱",
-          "point": "股價出現亮麗表現"
+          "point": "PS5概念股，股價亮麗"
         }
       ],
-      "background": "GTA 6熱銷帶動PS5買氣，遊戲軟體與周邊需求強勁。宏碁遊戲-創為PS5代理商，法人看好其營收雙位數成長。",
+      "background": "GTA 6熱銷帶動PS5買氣，遊戲軟體與周邊供不應求，宏碁遊戲代理多國PlayStation業務可望受惠。",
       "themeTags": [
         "需求驅動"
       ]
@@ -154,12 +154,12 @@
         {
           "symbol": "5483",
           "name": "中美晶",
-          "point": "聞風起舞"
+          "point": "佈局太空太陽能，小量出貨"
         },
         {
           "symbol": "2464",
           "name": "盟立",
-          "point": "聞風起舞",
+          "point": "佈局鈣鈦礦太陽能設備，已產出電池",
           "luw": 1,
           "luwd": [
             "11/24"
@@ -168,7 +168,7 @@
         {
           "symbol": "6443",
           "name": "元晶",
-          "point": "拉出逾4％漲幅",
+          "point": "太空太陽能概念股，漲幅逾4%",
           "luw": 1,
           "luwd": [
             "11/24"
@@ -177,22 +177,22 @@
         {
           "symbol": "3576",
           "name": "聯合再生",
-          "point": "拉出逾4％漲幅"
+          "point": "太空太陽能概念股，漲幅逾4%"
         },
         {
           "symbol": "6244",
           "name": "茂迪",
-          "point": "拉出逾4％漲幅"
+          "point": "太空太陽能概念股，漲幅逾4%"
         },
         {
           "symbol": "3508",
           "name": "位速",
-          "point": "聞風起舞"
+          "point": "佈局第三代太陽能，簽署北美經銷協議"
         },
         {
           "symbol": "4934",
           "name": "太極",
-          "point": "拉出逾4％漲幅",
+          "point": "太空太陽能概念股，漲幅逾4%",
           "luw": 2,
           "luwd": [
             "11/27",
@@ -200,7 +200,7 @@
           ]
         }
       ],
-      "background": "SpaceX獲准部署AI算力星座，太陽能將作為太空AI電力來源。台廠積極布局太空太陽能商機，部分已切入第三代太陽能領域。",
+      "background": "SpaceX獲准部署AI衛星星系，預告太空太陽能商機，台廠積極佈局鈣鈦礦等第三代太陽能技術。",
       "themeTags": [
         "需求驅動",
         "國際大廠"
