@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updatedAt": "2026-11-29T18:51:41.367Z",
+  "updatedAt": "2026-11-30T03:03:56.217Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNRV9WandrTEpBcUFEYy1uN0ZLNjNoYzJBZzBmZWNOY3E0djdRQ0NtcWlLeHNmOHNwNjNZelgxZWo1NzlRYmxnN1ppOVpBQS1sSWpWVnRlMlp4WnF0R0NaYUhMdHpMclZSa2lpUS1MS2tlcnJPNFhYTGxtaUVtYm9DSTNnVHlxRjky",
@@ -46,6 +46,8 @@
           "name": "台積電",
           "point": "PS5概念股股價亮麗",
           "limitUp": false,
+          "status": "高檔修正",
+          "dist": -13.9,
           "luw": 1,
           "luwd": [
             "11/24"
