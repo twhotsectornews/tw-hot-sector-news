@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-11-30T14:06:02.732+08:00",
-  "generatedAt": "2026-11-30T06:06:02.732Z",
+  "asOf": "2026-11-30T17:42:09.445+08:00",
+  "generatedAt": "2026-11-30T09:42:09.445Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -17,15 +17,7 @@
         "11/25"
       ],
       "mentions": 4,
-      "limitUp": false,
-      "luw": 5,
-      "luwd": [
-        "11/27",
-        "11/26",
-        "11/25",
-        "11/24",
-        "11/23"
-      ]
+      "limitUp": false
     },
     {
       "symbol": "2317",
@@ -250,7 +242,8 @@
         "11/26"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.7,
       "luw": 1,
       "luwd": [
         "11/24"
@@ -456,6 +449,59 @@
   ],
   "news": [
     {
+      "gid": "CBMiiAFBVV95cUxNMl9xTnhDTzVDaGVyV1JNU0Q1eUJHb1pPeXJyQzdDakk4RXdxVVBnSlYwZ09hQ2dGWG1LNGxReDJnZm00VU90T19hOHJOZFlhbmM3Y2c0MVpOQjJvQ216MXMxdjBHdGgtZDBWdHBpNUdMUlVuaTRkcVlCTm9WbzdMY2h5NERqdjly",
+      "tkey": "熱門族群AI重燃多頭信心重電族群強勢回歸華城漲停作收",
+      "title": "《熱門族群》AI重燃多頭信心 重電族群強勢回歸 華城漲停作收 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6375705001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Mon, 30 Nov 2026 05:52:00 GMT",
+      "stocks": [
+        {
+          "symbol": "1519",
+          "name": "華城",
+          "point": "收盤鎖住漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 2,
+          "luwd": [
+            "11/26",
+            "11/24"
+          ]
+        },
+        {
+          "symbol": "1514",
+          "name": "亞力",
+          "point": "大漲7%",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/24"
+          ]
+        },
+        {
+          "symbol": "1513",
+          "name": "中興電",
+          "point": "大漲約半根漲停板",
+          "limitUp": false
+        },
+        {
+          "symbol": "1503",
+          "name": "士電",
+          "point": "大漲約半根漲停板",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/24"
+          ]
+        }
+      ],
+      "background": "AI資料中心建置、半導體擴產及全球電網更新等需求疊加，帶動變壓器、配電設備及電力基礎建設需求升溫，重電產業具備AI成長與電力基礎建設長期需求支撐。",
+      "themeTags": [
+        "需求驅動",
+        "政策關稅"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxNRE1vbGI3dWw3d2JmRlhYTzR2dnI4V1pocVlHTTMxWjMtRGJOWnRpSzZLRXFSWVFfTHNRTjJGeWNSS1UyV2oxakx4QXR4ZUhmTjBsdnBoMFUwbUZ5TTVua0VyYmR2bHNXUHB6dFhOaFhUM2J1WDExY1c1b1ZjUDY1SVlOeHZCbjRW",
       "tkey": "熱門族群ABF載板四雄全噴發欣興漲停領軍飆高",
       "title": "《熱門族群》ABF載板四雄全噴發 欣興漲停領軍飆高 - 富聯網",
@@ -479,7 +525,8 @@
           "symbol": "3189",
           "name": "景碩",
           "point": "漲幅逾8%，擴大高階ABF載板產能",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.7,
           "luw": 1,
           "luwd": [
             "11/24"
@@ -544,15 +591,7 @@
           "symbol": "6190",
           "name": "萬泰科",
           "point": "週線強漲25.92%",
-          "limitUp": false,
-          "luw": 5,
-          "luwd": [
-            "11/27",
-            "11/26",
-            "11/25",
-            "11/24",
-            "11/23"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "6290",
