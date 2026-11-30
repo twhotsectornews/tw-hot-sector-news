@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updatedAt": "2026-11-30T03:03:56.217Z",
+  "updatedAt": "2026-11-30T04:08:45.693Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNRV9WandrTEpBcUFEYy1uN0ZLNjNoYzJBZzBmZWNOY3E0djdRQ0NtcWlLeHNmOHNwNjNZelgxZWo1NzlRYmxnN1ppOVpBQS1sSWpWVnRlMlp4WnF0R0NaYUhMdHpMclZSa2lpUS1MS2tlcnJPNFhYTGxtaUVtYm9DSTNnVHlxRjky",
@@ -77,6 +77,73 @@
       ]
     },
     {
+      "gid": "CBMiiAFBVV95cUxPcHZTNFNyMWw4a3QyZ19ET3k5ZXpCNFVIRGJKejl3dmV5c2MtVUZnaU9qVV9xc1QtT19ublZfN29CYVFCZ2wyMnZBd0RnT0QxckRieGEwV0FvTDZMTlU5U0laeG9lSXBXTVhnUjcyZWZPZWlJMkRIVS03cno1V1JEMEFLZnZ4TU1Z",
+      "tkey": "熱門族群GTA6夯爆PS5概念股狂飆",
+      "title": "《熱門族群》GTA 6夯爆 PS5概念股狂飆 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6374424001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Sat, 28 Nov 2026 08:23:00 GMT",
+      "stocks": [
+        {
+          "symbol": "6908",
+          "name": "宏碁遊戲-創",
+          "point": "帶頭漲停",
+          "luw": 1,
+          "luwd": [
+            "11/27"
+          ]
+        },
+        {
+          "symbol": "2317",
+          "name": "鴻海",
+          "point": "股價出現亮麗表現",
+          "luw": 1,
+          "luwd": [
+            "11/24"
+          ]
+        },
+        {
+          "symbol": "2385",
+          "name": "群光",
+          "point": "鎖住漲停",
+          "luw": 1,
+          "luwd": [
+            "11/27"
+          ]
+        },
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "股價出現亮麗表現",
+          "status": "高檔修正",
+          "dist": -12.4,
+          "luw": 1,
+          "luwd": [
+            "11/24"
+          ]
+        },
+        {
+          "symbol": "3653",
+          "name": "健策",
+          "point": "股價出現亮麗表現",
+          "luw": 2,
+          "luwd": [
+            "11/26",
+            "11/24"
+          ]
+        },
+        {
+          "symbol": "2379",
+          "name": "瑞昱",
+          "point": "股價出現亮麗表現"
+        }
+      ],
+      "background": "GTA 6熱銷帶動PS5買氣，遊戲軟體與周邊需求強勁。宏碁遊戲-創為PS5代理商，法人看好其營收雙位數成長。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxPY25OczJxLVZpOFZmaXNYT3h6MHc5UTg0d21IMlZ0VTR6V3Q5em8xNnFpMG5qNmYtNTZIMkNPUm0yMEM2OElsSWpvVlEzNjhGdXhHak4wT214bnNHUkdod1BjSXZRd05JaEFiVlYyUjg3bGw0T1YwWEx2b0Fqd2NBR2N0OEFFb1hw",
       "tkey": "熱門族群太空AI星系部屬獲准SpaceX新商機太陽能爆富機會來了",
       "title": "《熱門族群》太空AI星系部屬獲准 SpaceX新商機 太陽能爆富機會來了 - 富聯網",
@@ -87,14 +154,12 @@
         {
           "symbol": "5483",
           "name": "中美晶",
-          "point": "太空太陽能PERC產品出貨",
-          "limitUp": false
+          "point": "聞風起舞"
         },
         {
           "symbol": "2464",
           "name": "盟立",
-          "point": "切入太空太陽能市場",
-          "limitUp": false,
+          "point": "聞風起舞",
           "luw": 1,
           "luwd": [
             "11/24"
@@ -103,8 +168,7 @@
         {
           "symbol": "6443",
           "name": "元晶",
-          "point": "太空太陽能概念股漲幅逾4%",
-          "limitUp": false,
+          "point": "拉出逾4％漲幅",
           "luw": 1,
           "luwd": [
             "11/24"
@@ -113,27 +177,22 @@
         {
           "symbol": "3576",
           "name": "聯合再生",
-          "point": "太空太陽能概念股漲幅逾4%",
-          "limitUp": false
+          "point": "拉出逾4％漲幅"
         },
         {
           "symbol": "6244",
           "name": "茂迪",
-          "point": "太空太陽能概念股漲幅逾4%",
-          "limitUp": false
+          "point": "拉出逾4％漲幅"
         },
         {
           "symbol": "3508",
           "name": "位速",
-          "point": "投入第三代太陽能材料研發",
-          "limitUp": false
+          "point": "聞風起舞"
         },
         {
           "symbol": "4934",
           "name": "太極",
-          "point": "太空太陽能概念股漲幅逾4%",
-          "limitUp": true,
-          "pct": 9.6,
+          "point": "拉出逾4％漲幅",
           "luw": 2,
           "luwd": [
             "11/27",
@@ -141,7 +200,7 @@
           ]
         }
       ],
-      "background": "SpaceX獲准部署太空AI星系，帶動太空太陽能商機，台廠積極布局鈣鈦礦太陽能電池技術，搶攻新市場。",
+      "background": "SpaceX獲准部署AI算力星座，太陽能將作為太空AI電力來源。台廠積極布局太空太陽能商機，部分已切入第三代太陽能領域。",
       "themeTags": [
         "需求驅動",
         "國際大廠"
