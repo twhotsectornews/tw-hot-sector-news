@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-12-01T10:41:35.186Z",
+  "updatedAt": "2026-12-01T20:05:20.474Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNMl9xTnhDTzVDaGVyV1JNU0Q1eUJHb1pPeXJyQzdDakk4RXdxVVBnSlYwZ09hQ2dGWG1LNGxReDJnZm00VU90T19hOHJOZFlhbmM3Y2c0MVpOQjJvQ216MXMxdjBHdGgtZDBWdHBpNUdMUlVuaTRkcVlCTm9WbzdMY2h5NERqdjly",
@@ -16,22 +16,17 @@
           "point": "收盤鎖住漲停",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 3,
+          "luw": 2,
           "luwd": [
             "11/30",
-            "11/26",
-            "11/24"
+            "11/26"
           ]
         },
         {
           "symbol": "1514",
           "name": "亞力",
           "point": "大漲7%",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "11/24"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "1513",
@@ -43,11 +38,7 @@
           "symbol": "1503",
           "name": "士電",
           "point": "大漲約半根漲停板",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "11/24"
-          ]
+          "limitUp": false
         }
       ],
       "background": "AI資料中心建置、半導體擴產及全球電網更新等需求疊加，帶動變壓器、配電設備及電力基礎建設需求升溫，重電產業具備AI成長與電力基礎建設長期需求支撐。",
@@ -72,9 +63,9 @@
           "pct": 9.9,
           "luw": 3,
           "luwd": [
+            "12/1",
             "11/30",
-            "11/26",
-            "11/24"
+            "11/26"
           ]
         },
         {
@@ -83,10 +74,9 @@
           "point": "漲幅逾8%，擴大高階ABF載板產能",
           "limitUp": true,
           "pct": 9.7,
-          "luw": 2,
+          "luw": 1,
           "luwd": [
-            "11/30",
-            "11/24"
+            "11/30"
           ]
         },
         {
@@ -94,10 +84,9 @@
           "name": "南電",
           "point": "漲幅逾8%",
           "limitUp": false,
-          "luw": 2,
+          "luw": 1,
           "luwd": [
-            "11/26",
-            "11/24"
+            "11/26"
           ]
         },
         {
@@ -106,10 +95,9 @@
           "point": "大漲約半根停板",
           "limitUp": true,
           "pct": 10,
-          "luw": 2,
+          "luw": 1,
           "luwd": [
-            "11/30",
-            "11/24"
+            "11/30"
           ]
         }
       ],
@@ -132,10 +120,9 @@
           "name": "貿聯-KY",
           "point": "單週大漲29.23%",
           "limitUp": false,
-          "luw": 2,
+          "luw": 1,
           "luwd": [
-            "11/26",
-            "11/24"
+            "11/26"
           ]
         },
         {
@@ -161,21 +148,16 @@
           "name": "佳必琪",
           "point": "漲16.95%",
           "limitUp": false,
-          "luw": 2,
+          "luw": 1,
           "luwd": [
-            "11/26",
-            "11/24"
+            "11/26"
           ]
         },
         {
           "symbol": "8103",
           "name": "瀚荃",
           "point": "上漲16.56%",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "11/24"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "3605",
@@ -184,7 +166,7 @@
           "limitUp": false,
           "luw": 1,
           "luwd": [
-            "11/24"
+            "12/1"
           ]
         }
       ],

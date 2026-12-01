@@ -1,0 +1,637 @@
+{
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-01T20:05:20.469Z",
+  "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxNcEtSWnotTFZLMjM1djR4a19TSzZteW1tN1FMS2x5WkZMS3k1cFY2bFFncGttaEJWdnVnTGU3d1ljaGoyZURuc1NkMVloaTI0cFdtQktoa0djRE1mQXhJbVNvV1FhaXh5N2pjSDM5Yy0waXVfaEVLYjFneUpta0lHN2FJLUhtUUJV",
+      "tkey": "熱門族群行情點火！千金股掀漲停潮10檔收盤亮燈",
+      "title": "《熱門族群》行情點火！千金股掀漲停潮 10檔收盤亮燈 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6376852001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Tue, 01 Dec 2026 06:02:00 GMT",
+      "stocks": [
+        {
+          "symbol": "6223",
+          "name": "旺矽",
+          "point": "跳空攻上漲停後鎖死",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "3008",
+          "name": "大立光",
+          "point": "股價強勢回升奪回「老五」地位",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/26"
+          ]
+        },
+        {
+          "symbol": "3443",
+          "name": "創意",
+          "point": "同步收在漲停板",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "6515",
+          "name": "穎崴",
+          "point": "同步收在漲停板",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 3,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/26"
+          ]
+        },
+        {
+          "symbol": "6510",
+          "name": "精測",
+          "point": "同步收在漲停板",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "3529",
+          "name": "力旺",
+          "point": "同步收在漲停板",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "7856",
+          "name": "漢測",
+          "point": "同步收在漲停板",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "3081",
+          "name": "聯亞",
+          "point": "同步收在漲停板",
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "2360",
+          "name": "致茂",
+          "point": "同步收在漲停板",
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "6442",
+          "name": "光聖",
+          "point": "同步收在漲停板",
+          "limitUp": true,
+          "pct": 9.6,
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "8996",
+          "name": "高力",
+          "point": "同步收在漲停板",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 3,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/26"
+          ]
+        },
+        {
+          "symbol": "2404",
+          "name": "漢唐",
+          "point": "盤中股價一度突破1000元",
+          "limitUp": false
+        },
+        {
+          "symbol": "2368",
+          "name": "金像電",
+          "point": "盤中股價一度突破1000元",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "11/30",
+            "11/26"
+          ]
+        },
+        {
+          "symbol": "7751",
+          "name": "竑騰",
+          "point": "盤中股價一度突破1000元",
+          "limitUp": false
+        }
+      ],
+      "background": "千金股多為高價電子股，受惠於半導體產業景氣回溫，加上年底作帳行情啟動及外資回補權值股，帶動資金動能回升。",
+      "themeTags": [
+        "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxNdmdNYWpPMFZGMjRTSUY3Y0dRNHBNZWhKQ3BubncxTjlVQS03OS10X2ZNZFJxdVBFaUh4aHBOazdlcXhhajRzWTZydlVBNnpYVzZBN1g4VnRINU4zUTd3c09qNjcxYjNNMW9jNl9QR0lCYWZidXhpOEZxeU5KZjA2NWtScDJKdkxQ",
+      "tkey": "熱門族群雙霸主點火！矽光子回來了紅燈股閃不停",
+      "title": "《熱門族群》雙霸主點火！矽光子回來了 紅燈股閃不停 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6376746001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Tue, 01 Dec 2026 04:07:00 GMT",
+      "stocks": [
+        {
+          "symbol": "3234",
+          "name": "光環",
+          "point": "矽光子概念股亮燈觸頂",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "3081",
+          "name": "聯亞",
+          "point": "矽光子概念股亮燈觸頂",
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "4971",
+          "name": "IET-KY",
+          "point": "矽光子概念股亮燈觸頂",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "3363",
+          "name": "上詮",
+          "point": "矽光子概念股亮燈觸頂",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "4991",
+          "name": "環宇-KY",
+          "point": "矽光子概念股亮燈觸頂",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "2455",
+          "name": "全新",
+          "point": "矽光子概念股亮燈觸頂",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "4979",
+          "name": "華星光",
+          "point": "矽光子概念股亮燈觸頂",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "6442",
+          "name": "光聖",
+          "point": "矽光子概念股亮燈觸頂",
+          "limitUp": true,
+          "pct": 9.6,
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "3406",
+          "name": "玉晶光",
+          "point": "光學雙雄強彈漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "3008",
+          "name": "大立光",
+          "point": "獲法人預期營運成長",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/26"
+          ]
+        }
+      ],
+      "background": "輝達執行長黃仁勳回歸，蘋果積極佈局矽光子技術，帶動AI伺服器高速光互連需求。台灣廠商整合供應鏈，搶攻次世代運算與光通訊商機。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxOdVFOeGc4OEZNWkluZ2RPMFJlOEFSbXpyTjFadEprZldRamtrWVBBbGFRaVhzZHhxY0NfQ3o5WVNDN2x0b0xELWJZOHl5ajBwNmZZSHN5TUp6ZUhrWHBGY2E5MzhfaWs0emZQTF9kSG9UaHZpX3FfMGVsZW9YSENwbXlZRnpGUlA1",
+      "tkey": "熱門族群SpaceX題材熱燒光寶科及金居同樂",
+      "title": "《熱門族群》SpaceX題材熱燒 光寶科及金居同樂 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6376708001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Tue, 01 Dec 2026 03:36:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2301",
+          "name": "光寶科",
+          "point": "低軌衛星電源出貨倍數成長，營收有望倍數增長",
+          "limitUp": false
+        },
+        {
+          "symbol": "8358",
+          "name": "金居",
+          "point": "RG311/RG312獲SpaceX指定採用，股價攻漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        }
+      ],
+      "background": "SpaceX獲FCC批准部署百萬顆衛星打造Starmind計畫，用於太空資料中心處理AI運算需求，光寶科與金居受惠。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxPOVVHclRQc0VPOXV5S05RUDY2OTZWUk10VW9GVGd2NFJZUXUtdWRfQVZLWkpVYzhlWXFmMWVva1pkRjFJX2xBcXladGdwclBpUnVVOGJNRllyZGpoVWYxTDdMODRfc3NoTzg0VzlpaWNiZTlTcjdNOWJfTThUZ1RGQ2o4dVB0RHM4",
+      "tkey": "熱門族群迎馬斯克帝國！低軌衛星噴飛華通、敬鵬等連刷紅燈",
+      "title": "《熱門族群》迎馬斯克帝國！低軌衛星噴飛 華通、敬鵬等連刷紅燈 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6376666001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Tue, 01 Dec 2026 03:05:00 GMT",
+      "stocks": [
+        {
+          "symbol": "7717",
+          "name": "萊德光電-KY",
+          "point": "連飆4根漲停，雷射通訊營收年增94%",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "2355",
+          "name": "敬鵬",
+          "point": "低軌衛星概念股，鎖紅燈",
+          "status": "創新高",
+          "dist": 0,
+          "limitUp": true,
+          "pct": 10,
+          "luw": 3,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/26"
+          ]
+        },
+        {
+          "symbol": "2485",
+          "name": "兆赫",
+          "point": "連飆4根漲停，低軌衛星概念股",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 4,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26"
+          ]
+        },
+        {
+          "symbol": "4916",
+          "name": "事欣科",
+          "point": "連飆4根漲停，低軌衛星概念股",
+          "status": "逼近新高",
+          "dist": -5.8,
+          "limitUp": false,
+          "luw": 3,
+          "luwd": [
+            "11/30",
+            "11/27",
+            "11/26"
+          ]
+        },
+        {
+          "symbol": "3491",
+          "name": "昇達科",
+          "point": "價量俱揚連鎖兩顆紅燈，挑戰歷史高",
+          "limitUp": false
+        },
+        {
+          "symbol": "6442",
+          "name": "光聖",
+          "point": "低軌衛星概念股，鎖紅燈",
+          "limitUp": true,
+          "pct": 9.6,
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "3715",
+          "name": "定穎投控",
+          "point": "低軌衛星概念股，鎖紅燈",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "2367",
+          "name": "燿華",
+          "point": "低軌衛星概念股，鎖紅燈",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 3,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/26"
+          ]
+        },
+        {
+          "symbol": "3105",
+          "name": "穩懋",
+          "point": "低軌衛星概念股，鎖紅燈",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "8358",
+          "name": "金居",
+          "point": "低軌衛星概念股，鎖紅燈",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "6271",
+          "name": "同欣電",
+          "point": "低軌衛星概念股，鎖紅燈",
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 3,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/26"
+          ]
+        },
+        {
+          "symbol": "3691",
+          "name": "碩禾",
+          "point": "低軌衛星概念股，鎖紅燈",
+          "limitUp": false
+        },
+        {
+          "symbol": "2313",
+          "name": "華通",
+          "point": "連飆4根漲停，衛星產品營收年增35%",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 4,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26"
+          ]
+        }
+      ],
+      "background": "SpaceX合併特斯拉傳聞帶動低軌衛星題材，FCC核准Starmind計畫，低軌衛星應用延伸至AI運算，台廠受惠設備升級。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxNenFDTl9FeHEzQzdFVWtBcGtidUhKR0h4c0lwWnVjeGYzWUZoZVhPUGFSTlpkZWxYbGJ2bTExWE1KbGpraV81QjNQUzA0VWJjakhhMWZWNWZncm14akk2NHRNc2ZtRHRrMDVPaE5tdUFaTTE1dEw1eWR6aHFzeU9hdDRzNndQZjFM",
+      "tkey": "熱門族群玻纖布漲價行情噴發富喬、台玻、德宏亮起紅燈",
+      "title": "《熱門族群》玻纖布漲價行情噴發 富喬、台玻、德宏亮起紅燈 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6376606001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Tue, 01 Dec 2026 02:06:00 GMT",
+      "stocks": [
+        {
+          "symbol": "1815",
+          "name": "富喬",
+          "point": "電子級玻纖布啟動第二波調價",
+          "limitUp": true,
+          "pct": 9.7,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "1802",
+          "name": "台玻",
+          "point": "股價接力亮燈",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "5475",
+          "name": "德宏",
+          "point": "股價接力亮燈",
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "1303",
+          "name": "南亞",
+          "point": "AI高階電子材料布局開花結果",
+          "limitUp": false
+        },
+        {
+          "symbol": "5340",
+          "name": "建榮",
+          "point": "股價大漲逾7%",
+          "limitUp": true,
+          "pct": 9.7,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "1809",
+          "name": "中釉",
+          "point": "漲幅達半根漲停板",
+          "limitUp": false
+        }
+      ],
+      "background": "玻纖布受AI伺服器需求與原料成本攀升影響，供應吃緊並推動報價上調，產業景氣復甦。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    }
+  ]
+}
