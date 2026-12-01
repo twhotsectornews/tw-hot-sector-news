@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-30T23:40:45.565Z",
+  "updatedAt": "2026-12-01T03:07:42.548Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQekIzeTVCY2gtMDZYc0xpNHF1NDhCN201dmR1RFNhSkdKNENVWjVXdGJWZDlvSXc4T1BMaGRjMmRvYXktNkhpbzhLejFnZTZhY19oa2JvTEJmNktzdmRkZFlnVEg3Q2gzQVRUQy1xNWNtTzh5eFlfOGxlUm1OaThJY2VwR2hvRmRZ",
@@ -27,12 +27,7 @@
         {
           "symbol": "2345",
           "name": "智邦",
-          "point": "光通訊題材再起，網通股反攻要角",
-          "luw": 2,
-          "luwd": [
-            "11/26",
-            "11/24"
-          ]
+          "point": "光通訊題材再起，網通股反攻要角"
         }
       ],
       "background": "光通訊產業受惠於AI運算與高速傳輸需求，網通設備需求增加，產業景氣逐漸復甦。",
