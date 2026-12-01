@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-12-01T03:07:42.548Z",
+  "updatedAt": "2026-12-01T04:09:09.734Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQekIzeTVCY2gtMDZYc0xpNHF1NDhCN201dmR1RFNhSkdKNENVWjVXdGJWZDlvSXc4T1BMaGRjMmRvYXktNkhpbzhLejFnZTZhY19oa2JvTEJmNktzdmRkZFlnVEg3Q2gzQVRUQy1xNWNtTzh5eFlfOGxlUm1OaThJY2VwR2hvRmRZ",
@@ -11,6 +11,20 @@
       "pubDate": "Sun, 29 Nov 2026 05:00:00 GMT",
       "stocks": [],
       "background": "被動元件產業受惠於AI伺服器需求持續升溫，高階產品供需偏緊，訂單能見度已延伸至2027年，產業景氣有望持續復甦。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxQT0RGemZOWldlM01FdTYyY05JWk1NcFNraUpqYUVWYkdJVm5GQ2VKQmotRGp0V2tTdHpMc2tsYUw2MUVfaElsYXFFRm5wNkdUVkhUbFAzbUFtSDNaQmNOTXVOY3pxekdSUzhScDNvQ1J4LU9FWERxeEJZVjBSWnoyZXdNUFY1cHJ0",
+      "tkey": "熱門族群被動元件廠樂觀2027會更好",
+      "title": "《熱門族群》被動元件廠 樂觀2027會更好 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6374716001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Sun, 29 Nov 2026 05:00:00 GMT",
+      "stocks": [],
+      "background": "被動元件廠樂觀看待2027年營運，AI伺服器需求持續升溫，新客戶、新專案挹注，訂單能見度已達2027年。",
       "themeTags": [
         "需求驅動",
         "循環位置"

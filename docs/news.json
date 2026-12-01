@@ -1,11 +1,72 @@
 {
-  "asOf": "2026-12-01T11:07:42.551+08:00",
-  "generatedAt": "2026-12-01T03:07:42.551Z",
+  "asOf": "2026-12-01T12:09:09.736+08:00",
+  "generatedAt": "2026-12-01T04:09:09.736Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
   "aiSource": "gemini",
   "hot7": [
+    {
+      "symbol": "4916",
+      "name": "事欣科",
+      "days": 4,
+      "dates": [
+        "12/1",
+        "11/27",
+        "11/26",
+        "11/25"
+      ],
+      "mentions": 5,
+      "status": "逼近新高",
+      "dist": -5.8,
+      "limitUp": false,
+      "luw": 3,
+      "luwd": [
+        "11/27",
+        "11/26",
+        "11/24"
+      ]
+    },
+    {
+      "symbol": "7717",
+      "name": "萊德光電-KY",
+      "days": 4,
+      "dates": [
+        "12/1",
+        "11/27",
+        "11/26",
+        "11/25"
+      ],
+      "mentions": 4,
+      "limitUp": false,
+      "luw": 4,
+      "luwd": [
+        "11/27",
+        "11/26",
+        "11/25",
+        "11/24"
+      ]
+    },
+    {
+      "symbol": "3491",
+      "name": "昇達科",
+      "days": 4,
+      "dates": [
+        "12/1",
+        "11/27",
+        "11/26",
+        "11/25"
+      ],
+      "mentions": 4,
+      "limitUp": false,
+      "luw": 4,
+      "luwd": [
+        "11/27",
+        "11/26",
+        "11/25",
+        "11/24"
+      ]
+    },
     {
       "symbol": "6190",
       "name": "萬泰科",
@@ -18,6 +79,43 @@
       ],
       "mentions": 4,
       "limitUp": false
+    },
+    {
+      "symbol": "3105",
+      "name": "穩懋",
+      "days": 3,
+      "dates": [
+        "12/1",
+        "11/26",
+        "11/25"
+      ],
+      "mentions": 4,
+      "limitUp": false,
+      "luw": 4,
+      "luwd": [
+        "11/27",
+        "11/26",
+        "11/25",
+        "11/24"
+      ]
+    },
+    {
+      "symbol": "2313",
+      "name": "華通",
+      "days": 3,
+      "dates": [
+        "12/1",
+        "11/27",
+        "11/26"
+      ],
+      "mentions": 4,
+      "limitUp": false,
+      "luw": 3,
+      "luwd": [
+        "11/27",
+        "11/26",
+        "11/24"
+      ]
     },
     {
       "symbol": "2317",
@@ -36,15 +134,16 @@
       ]
     },
     {
-      "symbol": "4916",
-      "name": "事欣科",
+      "symbol": "2485",
+      "name": "兆赫",
       "days": 3,
       "dates": [
+        "12/1",
         "11/27",
-        "11/26",
-        "11/25"
+        "11/26"
       ],
-      "mentions": 4,
+      "mentions": 3,
+      "limitUp": false,
       "luw": 3,
       "luwd": [
         "11/27",
@@ -80,35 +179,21 @@
       ]
     },
     {
-      "symbol": "3491",
-      "name": "昇達科",
-      "days": 3,
+      "symbol": "8358",
+      "name": "金居",
+      "days": 2,
       "dates": [
-        "11/27",
-        "11/26",
-        "11/25"
-      ],
-      "mentions": 3
-    },
-    {
-      "symbol": "7717",
-      "name": "萊德光電-KY",
-      "days": 3,
-      "dates": [
-        "11/27",
-        "11/26",
-        "11/25"
+        "12/1",
+        "11/26"
       ],
       "mentions": 3,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 5,
+      "limitUp": false,
+      "luw": 4,
       "luwd": [
         "11/27",
         "11/26",
         "11/25",
-        "11/24",
-        "11/23"
+        "11/24"
       ]
     },
     {
@@ -145,34 +230,6 @@
       ]
     },
     {
-      "symbol": "2313",
-      "name": "華通",
-      "days": 2,
-      "dates": [
-        "11/27",
-        "11/26"
-      ],
-      "mentions": 3,
-      "luw": 3,
-      "luwd": [
-        "11/27",
-        "11/26",
-        "11/24"
-      ]
-    },
-    {
-      "symbol": "3105",
-      "name": "穩懋",
-      "days": 2,
-      "dates": [
-        "11/26",
-        "11/25"
-      ],
-      "mentions": 3,
-      "limitUp": true,
-      "pct": 9.9
-    },
-    {
       "symbol": "2454",
       "name": "聯發科",
       "days": 2,
@@ -189,6 +246,24 @@
       ]
     },
     {
+      "symbol": "3691",
+      "name": "碩禾",
+      "days": 2,
+      "dates": [
+        "12/1",
+        "11/27"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 4,
+      "luwd": [
+        "11/27",
+        "11/26",
+        "11/25",
+        "11/24"
+      ]
+    },
+    {
       "symbol": "1815",
       "name": "富喬",
       "days": 2,
@@ -197,7 +272,14 @@
         "11/26"
       ],
       "mentions": 2,
-      "limitUp": false
+      "limitUp": false,
+      "luw": 4,
+      "luwd": [
+        "11/27",
+        "11/26",
+        "11/25",
+        "11/24"
+      ]
     },
     {
       "symbol": "1802",
@@ -209,7 +291,11 @@
       ],
       "mentions": 2,
       "limitUp": true,
-      "pct": 10
+      "pct": 10,
+      "luw": 1,
+      "luwd": [
+        "11/24"
+      ]
     },
     {
       "symbol": "5475",
@@ -220,7 +306,14 @@
         "11/26"
       ],
       "mentions": 2,
-      "limitUp": false
+      "limitUp": false,
+      "luw": 4,
+      "luwd": [
+        "11/27",
+        "11/26",
+        "11/25",
+        "11/24"
+      ]
     },
     {
       "symbol": "1303",
@@ -231,7 +324,11 @@
         "11/26"
       ],
       "mentions": 2,
-      "limitUp": false
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "11/24"
+      ]
     },
     {
       "symbol": "5340",
@@ -242,7 +339,14 @@
         "11/26"
       ],
       "mentions": 2,
-      "limitUp": false
+      "limitUp": false,
+      "luw": 4,
+      "luwd": [
+        "11/27",
+        "11/26",
+        "11/25",
+        "11/24"
+      ]
     },
     {
       "symbol": "3037",
@@ -254,7 +358,12 @@
       ],
       "mentions": 2,
       "limitUp": true,
-      "pct": 9.9
+      "pct": 9.9,
+      "luw": 2,
+      "luwd": [
+        "11/26",
+        "11/24"
+      ]
     },
     {
       "symbol": "3189",
@@ -266,7 +375,11 @@
       ],
       "mentions": 2,
       "limitUp": true,
-      "pct": 9.7
+      "pct": 9.7,
+      "luw": 1,
+      "luwd": [
+        "11/24"
+      ]
     },
     {
       "symbol": "8046",
@@ -277,7 +390,12 @@
         "11/26"
       ],
       "mentions": 2,
-      "limitUp": false
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "11/26",
+        "11/24"
+      ]
     },
     {
       "symbol": "2345",
@@ -298,24 +416,6 @@
         "11/27"
       ],
       "mentions": 2
-    },
-    {
-      "symbol": "2485",
-      "name": "兆赫",
-      "days": 2,
-      "dates": [
-        "11/27",
-        "11/26"
-      ],
-      "mentions": 2,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 3,
-      "luwd": [
-        "11/27",
-        "11/26",
-        "11/24"
-      ]
     },
     {
       "symbol": "3008",
@@ -369,6 +469,218 @@
   ],
   "news": [
     {
+      "gid": "CBMiiAFBVV95cUxOdVFOeGc4OEZNWkluZ2RPMFJlOEFSbXpyTjFadEprZldRamtrWVBBbGFRaVhzZHhxY0NfQ3o5WVNDN2x0b0xELWJZOHl5ajBwNmZZSHN5TUp6ZUhrWHBGY2E5MzhfaWs0emZQTF9kSG9UaHZpX3FfMGVsZW9YSENwbXlZRnpGUlA1",
+      "tkey": "熱門族群SpaceX題材熱燒光寶科及金居同樂",
+      "title": "《熱門族群》SpaceX題材熱燒 光寶科及金居同樂 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6376708001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Tue, 01 Dec 2026 03:36:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2301",
+          "name": "光寶科",
+          "point": "低軌衛星電源出貨倍數成長，營收有望倍數增長",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/24"
+          ]
+        },
+        {
+          "symbol": "8358",
+          "name": "金居",
+          "point": "RG311/RG312獲SpaceX指定採用，股價攻漲停",
+          "limitUp": false,
+          "luw": 4,
+          "luwd": [
+            "11/27",
+            "11/26",
+            "11/25",
+            "11/24"
+          ]
+        }
+      ],
+      "background": "SpaceX獲FCC批准部署百萬顆衛星打造Starmind計畫，用於太空資料中心處理AI運算需求，光寶科與金居受惠。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxPOVVHclRQc0VPOXV5S05RUDY2OTZWUk10VW9GVGd2NFJZUXUtdWRfQVZLWkpVYzhlWXFmMWVva1pkRjFJX2xBcXladGdwclBpUnVVOGJNRllyZGpoVWYxTDdMODRfc3NoTzg0VzlpaWNiZTlTcjdNOWJfTThUZ1RGQ2o4dVB0RHM4",
+      "tkey": "熱門族群迎馬斯克帝國！低軌衛星噴飛華通、敬鵬等連刷紅燈",
+      "title": "《熱門族群》迎馬斯克帝國！低軌衛星噴飛 華通、敬鵬等連刷紅燈 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6376666001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Tue, 01 Dec 2026 03:05:00 GMT",
+      "stocks": [
+        {
+          "symbol": "7717",
+          "name": "萊德光電-KY",
+          "point": "連飆4根漲停，雷射通訊營收年增94%",
+          "limitUp": false,
+          "luw": 4,
+          "luwd": [
+            "11/27",
+            "11/26",
+            "11/25",
+            "11/24"
+          ]
+        },
+        {
+          "symbol": "2355",
+          "name": "敬鵬",
+          "point": "低軌衛星概念股，鎖紅燈",
+          "status": "創新高",
+          "dist": 0,
+          "limitUp": true,
+          "pct": 10,
+          "luw": 2,
+          "luwd": [
+            "11/26",
+            "11/24"
+          ]
+        },
+        {
+          "symbol": "2485",
+          "name": "兆赫",
+          "point": "連飆4根漲停，低軌衛星概念股",
+          "limitUp": false,
+          "luw": 3,
+          "luwd": [
+            "11/27",
+            "11/26",
+            "11/24"
+          ]
+        },
+        {
+          "symbol": "4916",
+          "name": "事欣科",
+          "point": "連飆4根漲停，低軌衛星概念股",
+          "status": "逼近新高",
+          "dist": -5.8,
+          "limitUp": false,
+          "luw": 3,
+          "luwd": [
+            "11/27",
+            "11/26",
+            "11/24"
+          ]
+        },
+        {
+          "symbol": "3491",
+          "name": "昇達科",
+          "point": "價量俱揚連鎖兩顆紅燈，挑戰歷史高",
+          "limitUp": false,
+          "luw": 4,
+          "luwd": [
+            "11/27",
+            "11/26",
+            "11/25",
+            "11/24"
+          ]
+        },
+        {
+          "symbol": "6442",
+          "name": "光聖",
+          "point": "低軌衛星概念股，鎖紅燈",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/24"
+          ]
+        },
+        {
+          "symbol": "3715",
+          "name": "定穎投控",
+          "point": "低軌衛星概念股，鎖紅燈",
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 1,
+          "luwd": [
+            "11/24"
+          ]
+        },
+        {
+          "symbol": "2367",
+          "name": "燿華",
+          "point": "低軌衛星概念股，鎖紅燈",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/26"
+          ]
+        },
+        {
+          "symbol": "3105",
+          "name": "穩懋",
+          "point": "低軌衛星概念股，鎖紅燈",
+          "limitUp": false,
+          "luw": 4,
+          "luwd": [
+            "11/27",
+            "11/26",
+            "11/25",
+            "11/24"
+          ]
+        },
+        {
+          "symbol": "8358",
+          "name": "金居",
+          "point": "低軌衛星概念股，鎖紅燈",
+          "limitUp": false,
+          "luw": 4,
+          "luwd": [
+            "11/27",
+            "11/26",
+            "11/25",
+            "11/24"
+          ]
+        },
+        {
+          "symbol": "6271",
+          "name": "同欣電",
+          "point": "低軌衛星概念股，鎖紅燈",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "11/26",
+            "11/24"
+          ]
+        },
+        {
+          "symbol": "3691",
+          "name": "碩禾",
+          "point": "低軌衛星概念股，鎖紅燈",
+          "limitUp": false,
+          "luw": 4,
+          "luwd": [
+            "11/27",
+            "11/26",
+            "11/25",
+            "11/24"
+          ]
+        },
+        {
+          "symbol": "2313",
+          "name": "華通",
+          "point": "連飆4根漲停，衛星產品營收年增35%",
+          "limitUp": false,
+          "luw": 3,
+          "luwd": [
+            "11/27",
+            "11/26",
+            "11/24"
+          ]
+        }
+      ],
+      "background": "SpaceX合併特斯拉傳聞帶動低軌衛星題材，FCC核准Starmind計畫，低軌衛星應用延伸至AI運算，台廠受惠設備升級。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxNenFDTl9FeHEzQzdFVWtBcGtidUhKR0h4c0lwWnVjeGYzWUZoZVhPUGFSTlpkZWxYbGJ2bTExWE1KbGpraV81QjNQUzA0VWJjakhhMWZWNWZncm14akk2NHRNc2ZtRHRrMDVPaE5tdUFaTTE1dEw1eWR6aHFzeU9hdDRzNndQZjFM",
       "tkey": "熱門族群玻纖布漲價行情噴發富喬、台玻、德宏亮起紅燈",
       "title": "《熱門族群》玻纖布漲價行情噴發 富喬、台玻、德宏亮起紅燈 - 富聯網",
@@ -380,38 +692,71 @@
           "symbol": "1815",
           "name": "富喬",
           "point": "電子級玻纖布啟動第二波調價",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 4,
+          "luwd": [
+            "11/27",
+            "11/26",
+            "11/25",
+            "11/24"
+          ]
         },
         {
           "symbol": "1802",
           "name": "台玻",
           "point": "股價接力亮燈",
           "limitUp": true,
-          "pct": 10
+          "pct": 10,
+          "luw": 1,
+          "luwd": [
+            "11/24"
+          ]
         },
         {
           "symbol": "5475",
           "name": "德宏",
           "point": "股價接力亮燈",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 4,
+          "luwd": [
+            "11/27",
+            "11/26",
+            "11/25",
+            "11/24"
+          ]
         },
         {
           "symbol": "1303",
           "name": "南亞",
           "point": "AI高階電子材料布局開花結果",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/24"
+          ]
         },
         {
           "symbol": "5340",
           "name": "建榮",
           "point": "股價大漲逾7%",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 4,
+          "luwd": [
+            "11/27",
+            "11/26",
+            "11/25",
+            "11/24"
+          ]
         },
         {
           "symbol": "1809",
           "name": "中釉",
           "point": "漲幅達半根漲停板",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/24"
+          ]
         }
       ],
       "background": "玻纖布受AI伺服器需求與原料成本攀升影響，供應吃緊並推動報價上調，產業景氣復甦。",
@@ -432,13 +777,22 @@
           "name": "華城",
           "point": "收盤鎖住漲停",
           "limitUp": true,
-          "pct": 9.9
+          "pct": 9.9,
+          "luw": 2,
+          "luwd": [
+            "11/26",
+            "11/24"
+          ]
         },
         {
           "symbol": "1514",
           "name": "亞力",
           "point": "大漲7%",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/24"
+          ]
         },
         {
           "symbol": "1513",
@@ -450,7 +804,11 @@
           "symbol": "1503",
           "name": "士電",
           "point": "大漲約半根漲停板",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/24"
+          ]
         }
       ],
       "background": "AI資料中心建置、半導體擴產及全球電網更新等需求疊加，帶動變壓器、配電設備及電力基礎建設需求升溫，重電產業具備AI成長與電力基礎建設長期需求支撐。",
@@ -472,27 +830,45 @@
           "name": "欣興",
           "point": "開盤直攻漲停，領軍飆高",
           "limitUp": true,
-          "pct": 9.9
+          "pct": 9.9,
+          "luw": 2,
+          "luwd": [
+            "11/26",
+            "11/24"
+          ]
         },
         {
           "symbol": "3189",
           "name": "景碩",
           "point": "漲幅逾8%，擴大高階ABF載板產能",
           "limitUp": true,
-          "pct": 9.7
+          "pct": 9.7,
+          "luw": 1,
+          "luwd": [
+            "11/24"
+          ]
         },
         {
           "symbol": "8046",
           "name": "南電",
           "point": "漲幅逾8%",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "11/26",
+            "11/24"
+          ]
         },
         {
           "symbol": "4958",
           "name": "臻鼎-KY",
           "point": "大漲約半根停板",
           "limitUp": true,
-          "pct": 10
+          "pct": 10,
+          "luw": 1,
+          "luwd": [
+            "11/24"
+          ]
         }
       ],
       "background": "ABF載板受AI伺服器與網通晶片需求帶動，規格升級，高階產品出貨增加，產能利用率回升，產業供需結構受關注。",
@@ -513,7 +889,12 @@
           "symbol": "3665",
           "name": "貿聯-KY",
           "point": "單週大漲29.23%",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "11/26",
+            "11/24"
+          ]
         },
         {
           "symbol": "5457",
@@ -537,19 +918,32 @@
           "symbol": "6197",
           "name": "佳必琪",
           "point": "漲16.95%",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "11/26",
+            "11/24"
+          ]
         },
         {
           "symbol": "8103",
           "name": "瀚荃",
           "point": "上漲16.56%",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/24"
+          ]
         },
         {
           "symbol": "3605",
           "name": "宏致",
           "point": "上漲7.4%",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/24"
+          ]
         }
       ],
       "background": "低軌衛星與AI算力需求擴大，帶動連接元件產業發展契機。SpaceX計畫部署百萬顆衛星，市場規模預計快速成長。",
