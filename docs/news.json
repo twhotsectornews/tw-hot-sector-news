@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-02T14:02:22.673+08:00",
-  "generatedAt": "2026-12-02T06:02:22.673Z",
+  "asOf": "2026-12-02T14:48:06.838+08:00",
+  "generatedAt": "2026-12-02T06:48:06.838Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -17,7 +17,8 @@
         "11/26"
       ],
       "mentions": 4,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 10,
       "luw": 5,
       "luwd": [
         "12/1",
@@ -57,7 +58,8 @@
         "11/26"
       ],
       "mentions": 4,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 5,
       "luwd": [
         "12/1",
@@ -77,7 +79,8 @@
         "11/26"
       ],
       "mentions": 4,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 5,
       "luwd": [
         "12/1",
@@ -183,7 +186,8 @@
         "11/26"
       ],
       "mentions": 3,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.7,
       "luw": 5,
       "luwd": [
         "12/1",
@@ -215,7 +219,8 @@
         "11/26"
       ],
       "mentions": 3,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.8,
       "luw": 5,
       "luwd": [
         "12/1",
@@ -235,7 +240,8 @@
         "11/26"
       ],
       "mentions": 3,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.7,
       "luw": 5,
       "luwd": [
         "12/1",
@@ -553,7 +559,7 @@
           "name": "協易機",
           "point": "亮燈觸頂",
           "limitUp": true,
-          "pct": 10,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/1",
@@ -567,8 +573,7 @@
           "symbol": "6609",
           "name": "瀧澤科",
           "point": "亮燈觸頂",
-          "limitUp": true,
-          "pct": 10
+          "limitUp": false
         },
         {
           "symbol": "4526",
@@ -623,7 +628,8 @@
           "symbol": "7717",
           "name": "萊德光電-KY",
           "point": "太空概念股盤初強彈",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/1",
@@ -663,7 +669,8 @@
           "symbol": "3105",
           "name": "穩懋",
           "point": "持強守紅盤",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/1",
@@ -716,7 +723,8 @@
           "symbol": "1815",
           "name": "富喬",
           "point": "電子級玻纖布目標調漲",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.7,
           "luw": 5,
           "luwd": [
             "12/1",
@@ -746,7 +754,8 @@
           "symbol": "5475",
           "name": "德宏",
           "point": "銅箔股盤中轉為震盪",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.8,
           "luw": 5,
           "luwd": [
             "12/1",
@@ -760,7 +769,8 @@
           "symbol": "5340",
           "name": "建榮",
           "point": "銅箔相關股震盪",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.7,
           "luw": 5,
           "luwd": [
             "12/1",
@@ -774,7 +784,8 @@
           "symbol": "8358",
           "name": "金居",
           "point": "持續反彈走勢",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/1",
