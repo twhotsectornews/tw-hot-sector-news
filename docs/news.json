@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-02T12:04:09.252+08:00",
-  "generatedAt": "2026-12-02T04:04:09.252Z",
+  "asOf": "2026-12-02T13:06:26.510+08:00",
+  "generatedAt": "2026-12-02T05:06:26.510Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -153,7 +153,8 @@
         "11/27"
       ],
       "mentions": 3,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 9.9
     },
     {
       "symbol": "1802",
@@ -316,6 +317,22 @@
       ]
     },
     {
+      "symbol": "2464",
+      "name": "盟立",
+      "days": 2,
+      "dates": [
+        "12/2",
+        "11/28"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/1",
+        "11/30"
+      ]
+    },
+    {
       "symbol": "2367",
       "name": "燿華",
       "days": 2,
@@ -352,8 +369,7 @@
         "11/26"
       ],
       "mentions": 2,
-      "limitUp": true,
-      "pct": 9.8,
+      "limitUp": false,
       "luw": 1,
       "luwd": [
         "11/26"
@@ -483,24 +499,115 @@
       "luwd": [
         "11/30"
       ]
-    },
-    {
-      "symbol": "8046",
-      "name": "南電",
-      "days": 2,
-      "dates": [
-        "11/30",
-        "11/26"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "11/26"
-      ]
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxQbXJjRGwzVVh3eW9NNDB5VUd2LUpoXzJDZmlLNmQ2SXVtZllsMGFWTHB0OWpYd2s5bFRLaFZ6eUk4dkMzZjBtMEFnRm9BVUZyQkpmY2pGLUFsSWVVbEVLQVJ1T2tDOTczMTktdDUxTzhXUVZFZ01xOWYyc3lHdmJ0Ujg0cy1jclJz",
+      "tkey": "熱門族群大怒神不怕！機器人利多連發大銀微、盟立猛攻",
+      "title": "《熱門族群》大怒神不怕！機器人利多連發 大銀微、盟立猛攻 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6377894001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Wed, 02 Dec 2026 04:09:00 GMT",
+      "stocks": [
+        {
+          "symbol": "4576",
+          "name": "大銀微系統",
+          "point": "亮燈觸頂、攜手美新創",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "2464",
+          "name": "盟立",
+          "point": "放量觸頂、大啖先進封裝",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "3379",
+          "name": "彬台",
+          "point": "亮燈觸頂",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "4533",
+          "name": "協易機",
+          "point": "亮燈觸頂",
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
+        },
+        {
+          "symbol": "6609",
+          "name": "瀧澤科",
+          "point": "亮燈觸頂",
+          "limitUp": false
+        },
+        {
+          "symbol": "4526",
+          "name": "東台",
+          "point": "亮燈觸頂",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "2359",
+          "name": "所羅門",
+          "point": "跟進走強",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "4562",
+          "name": "穎漢",
+          "point": "跟進走強",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
+        }
+      ],
+      "background": "特斯拉與SpaceX合併案及輝達GTC大會點燃機器人題材，加上大陸管制出口帶來轉單效益，產業迎來需求強勁成長。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠",
+        "政策關稅"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxOdHh2bi1hNEZsekF5RFlkbnFCTXlaQWpxQ1FyQ1U5X3FDdTRsRTdmaU1SdzBwd3BocmpzR1EyWGNlNWhBc2t2blNyQnM3TDUwSGN1a1lEQ21xb1g3MFZQNmtjeXFKZm5Va2F1aWgxTTNGLW5iaF90ZnllLWJwd3huNk5USVcxQ0d4",
       "tkey": "熱門族群噴太快！低軌衛星飛不動？還有3檔鎖紅燈",
@@ -572,7 +679,8 @@
           "symbol": "6443",
           "name": "元晶",
           "point": "太陽能概念強彈",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         }
       ],
       "background": "SpaceX與特斯拉合併談判及輝達推出太空超級電腦題材，帶動低軌衛星與太空供應鏈強勢噴出。",
@@ -676,8 +784,7 @@
           "symbol": "6213",
           "name": "聯茂",
           "point": "CCL強攻漲停站穩月線",
-          "limitUp": true,
-          "pct": 9.8,
+          "limitUp": false,
           "luw": 1,
           "luwd": [
             "11/26"

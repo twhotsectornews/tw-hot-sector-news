@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-12-02T04:04:09.250Z",
+  "updatedAt": "2026-12-02T05:06:26.508Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNMl9xTnhDTzVDaGVyV1JNU0Q1eUJHb1pPeXJyQzdDakk4RXdxVVBnSlYwZ09hQ2dGWG1LNGxReDJnZm00VU90T19hOHJOZFlhbmM3Y2c0MVpOQjJvQ216MXMxdjBHdGgtZDBWdHBpNUdMUlVuaTRkcVlCTm9WbzdMY2h5NERqdjly",
@@ -13,7 +13,7 @@
         {
           "symbol": "1519",
           "name": "華城",
-          "point": "漲停作收",
+          "point": "漲停作收、訂單至2030年",
           "luw": 2,
           "luwd": [
             "11/30",
@@ -28,15 +28,15 @@
         {
           "symbol": "1513",
           "name": "中興電",
-          "point": "大漲半根漲停"
+          "point": "大漲約半根停"
         },
         {
           "symbol": "1503",
           "name": "士電",
-          "point": "大漲半根漲停"
+          "point": "大漲約半根停"
         }
       ],
-      "background": "AI資料中心龐大電力需求與台灣強韌電網計畫推進，帶動重電及電力基礎建設需求升溫。",
+      "background": "受惠AI資料中心建置帶動龐大電力需求，搭配台灣強韌電網計畫推進，重電廠訂單動能強勁。",
       "themeTags": [
         "需求驅動",
         "政策關稅"
