@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-02T13:06:26.510+08:00",
-  "generatedAt": "2026-12-02T05:06:26.510Z",
+  "asOf": "2026-12-02T14:02:22.673+08:00",
+  "generatedAt": "2026-12-02T06:02:22.673Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -341,7 +341,8 @@
         "12/1"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 3,
       "luwd": [
         "12/1",
@@ -551,7 +552,8 @@
           "symbol": "4533",
           "name": "協易機",
           "point": "亮燈觸頂",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/1",
@@ -565,7 +567,8 @@
           "symbol": "6609",
           "name": "瀧澤科",
           "point": "亮燈觸頂",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 10
         },
         {
           "symbol": "4526",
@@ -647,7 +650,8 @@
           "symbol": "2367",
           "name": "燿華",
           "point": "強鎖紅燈",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 3,
           "luwd": [
             "12/1",
