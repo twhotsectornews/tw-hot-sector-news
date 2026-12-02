@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-12-02T03:04:46.572Z",
+  "updatedAt": "2026-12-02T04:04:09.250Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNMl9xTnhDTzVDaGVyV1JNU0Q1eUJHb1pPeXJyQzdDakk4RXdxVVBnSlYwZ09hQ2dGWG1LNGxReDJnZm00VU90T19hOHJOZFlhbmM3Y2c0MVpOQjJvQ216MXMxdjBHdGgtZDBWdHBpNUdMUlVuaTRkcVlCTm9WbzdMY2h5NERqdjly",
@@ -13,9 +13,7 @@
         {
           "symbol": "1519",
           "name": "華城",
-          "point": "收盤鎖住漲停",
-          "limitUp": true,
-          "pct": 9.9,
+          "point": "漲停作收",
           "luw": 2,
           "luwd": [
             "11/30",
@@ -25,23 +23,20 @@
         {
           "symbol": "1514",
           "name": "亞力",
-          "point": "大漲7%",
-          "limitUp": false
+          "point": "大漲7%"
         },
         {
           "symbol": "1513",
           "name": "中興電",
-          "point": "大漲約半根漲停板",
-          "limitUp": false
+          "point": "大漲半根漲停"
         },
         {
           "symbol": "1503",
           "name": "士電",
-          "point": "大漲約半根漲停板",
-          "limitUp": false
+          "point": "大漲半根漲停"
         }
       ],
-      "background": "AI資料中心建置、半導體擴產及全球電網更新等需求疊加，帶動變壓器、配電設備及電力基礎建設需求升溫，重電產業具備AI成長與電力基礎建設長期需求支撐。",
+      "background": "AI資料中心龐大電力需求與台灣強韌電網計畫推進，帶動重電及電力基礎建設需求升溫。",
       "themeTags": [
         "需求驅動",
         "政策關稅"
