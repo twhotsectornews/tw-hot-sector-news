@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-02T14:48:06.838+08:00",
-  "generatedAt": "2026-12-02T06:48:06.838Z",
+  "asOf": "2026-12-02T16:14:02.374+08:00",
+  "generatedAt": "2026-12-02T08:14:02.374Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -17,16 +17,7 @@
         "11/26"
       ],
       "mentions": 4,
-      "limitUp": true,
-      "pct": 10,
-      "luw": 5,
-      "luwd": [
-        "12/1",
-        "11/30",
-        "11/27",
-        "11/26",
-        "11/25"
-      ]
+      "limitUp": false
     },
     {
       "symbol": "2485",
@@ -49,6 +40,19 @@
       ]
     },
     {
+      "symbol": "6443",
+      "name": "元晶",
+      "days": 3,
+      "dates": [
+        "12/2",
+        "11/28",
+        "11/27"
+      ],
+      "mentions": 4,
+      "limitUp": true,
+      "pct": 9.9
+    },
+    {
       "symbol": "3105",
       "name": "穩懋",
       "days": 3,
@@ -58,16 +62,7 @@
         "11/26"
       ],
       "mentions": 4,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 5,
-      "luwd": [
-        "12/1",
-        "11/30",
-        "11/27",
-        "11/26",
-        "11/25"
-      ]
+      "limitUp": false
     },
     {
       "symbol": "8358",
@@ -79,16 +74,7 @@
         "11/26"
       ],
       "mentions": 4,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 5,
-      "luwd": [
-        "12/1",
-        "11/30",
-        "11/27",
-        "11/26",
-        "11/25"
-      ]
+      "limitUp": false
     },
     {
       "symbol": "4916",
@@ -147,19 +133,6 @@
       ]
     },
     {
-      "symbol": "6443",
-      "name": "元晶",
-      "days": 3,
-      "dates": [
-        "12/2",
-        "11/28",
-        "11/27"
-      ],
-      "mentions": 3,
-      "limitUp": true,
-      "pct": 9.9
-    },
-    {
       "symbol": "1802",
       "name": "台玻",
       "days": 3,
@@ -186,16 +159,7 @@
         "11/26"
       ],
       "mentions": 3,
-      "limitUp": true,
-      "pct": 9.7,
-      "luw": 5,
-      "luwd": [
-        "12/1",
-        "11/30",
-        "11/27",
-        "11/26",
-        "11/25"
-      ]
+      "limitUp": false
     },
     {
       "symbol": "1303",
@@ -219,16 +183,7 @@
         "11/26"
       ],
       "mentions": 3,
-      "limitUp": true,
-      "pct": 9.8,
-      "luw": 5,
-      "luwd": [
-        "12/1",
-        "11/30",
-        "11/27",
-        "11/26",
-        "11/25"
-      ]
+      "limitUp": false
     },
     {
       "symbol": "5340",
@@ -240,16 +195,7 @@
         "11/26"
       ],
       "mentions": 3,
-      "limitUp": true,
-      "pct": 9.7,
-      "luw": 5,
-      "luwd": [
-        "12/1",
-        "11/30",
-        "11/27",
-        "11/26",
-        "11/25"
-      ]
+      "limitUp": false
     },
     {
       "symbol": "3491",
@@ -274,6 +220,24 @@
       ],
       "mentions": 3,
       "limitUp": false
+    },
+    {
+      "symbol": "2367",
+      "name": "燿華",
+      "days": 2,
+      "dates": [
+        "12/2",
+        "12/1"
+      ],
+      "mentions": 3,
+      "limitUp": true,
+      "pct": 9.9,
+      "luw": 3,
+      "luwd": [
+        "12/1",
+        "11/30",
+        "11/26"
+      ]
     },
     {
       "symbol": "2383",
@@ -339,24 +303,6 @@
       ]
     },
     {
-      "symbol": "2367",
-      "name": "燿華",
-      "days": 2,
-      "dates": [
-        "12/2",
-        "12/1"
-      ],
-      "mentions": 2,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 3,
-      "luwd": [
-        "12/1",
-        "11/30",
-        "11/26"
-      ]
-    },
-    {
       "symbol": "4909",
       "name": "新復興",
       "days": 2,
@@ -365,7 +311,16 @@
         "11/27"
       ],
       "mentions": 2,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 9.9,
+      "luw": 5,
+      "luwd": [
+        "12/1",
+        "11/30",
+        "11/27",
+        "11/26",
+        "11/25"
+      ]
     },
     {
       "symbol": "6213",
@@ -435,15 +390,7 @@
       ],
       "mentions": 2,
       "limitUp": true,
-      "pct": 9.9,
-      "luw": 5,
-      "luwd": [
-        "12/1",
-        "11/30",
-        "11/27",
-        "11/26",
-        "11/25"
-      ]
+      "pct": 9.9
     },
     {
       "symbol": "3406",
@@ -510,6 +457,41 @@
   ],
   "news": [
     {
+      "gid": "CBMiiAFBVV95cUxNYnBSSllabnM3RWpsZlpQdElGbm5aSm9GYnB3SUxHQnRPSUZzVUh2elVQS09HV0V1eUhVUmRhZFUzNnpXVHVEYlR0OTVvUXo4aC12enNkMnlOYktkd3VGZnl3R09oVFBZOXVOMkI4M0xDbHprV2tERUxmUEJDNXZkazlNUVFZN1Bi",
+      "tkey": "熱門族群跟著SpaceX上太空太空AI概念燿華、元晶漲停",
+      "title": "《熱門族群》跟著SpaceX上太空 太空AI概念燿華、元晶漲停 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYnBSSllabnM3RWpsZlpQdElGbm5aSm9GYnB3SUxHQnRPSUZzVUh2elVQS09HV0V1eUhVUmRhZFUzNnpXVHVEYlR0OTVvUXo4aC12enNkMnlOYktkd3VGZnl3R09oVFBZOXVOMkI4M0xDbHprV2tERUxmUEJDNXZkazlNUVFZN1Bi?oc=5",
+      "source": "富聯網",
+      "pubDate": "Wed, 02 Dec 2026 08:01:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2367",
+          "name": "燿華",
+          "point": "亮燈漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 3,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/26"
+          ]
+        },
+        {
+          "symbol": "6443",
+          "name": "元晶",
+          "point": "亮燈漲停",
+          "limitUp": true,
+          "pct": 9.9
+        }
+      ],
+      "background": "SpaceX 低軌衛星與太空 AI 題材帶動供應鏈商機，國際指標大廠如 SpaceX 持續推進發射計畫，吸引資金轉進相關概念股。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxQbXJjRGwzVVh3eW9NNDB5VUd2LUpoXzJDZmlLNmQ2SXVtZllsMGFWTHB0OWpYd2s5bFRLaFZ6eUk4dkMzZjBtMEFnRm9BVUZyQkpmY2pGLUFsSWVVbEVLQVJ1T2tDOTczMTktdDUxTzhXUVZFZ01xOWYyc3lHdmJ0Ujg0cy1jclJz",
       "tkey": "熱門族群大怒神不怕！機器人利多連發大銀微、盟立猛攻",
       "title": "《熱門族群》大怒神不怕！機器人利多連發 大銀微、盟立猛攻 - 富聯網",
@@ -559,7 +541,7 @@
           "name": "協易機",
           "point": "亮燈觸頂",
           "limitUp": true,
-          "pct": 9.9,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/1",
@@ -573,7 +555,16 @@
           "symbol": "6609",
           "name": "瀧澤科",
           "point": "亮燈觸頂",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26",
+            "11/25"
+          ]
         },
         {
           "symbol": "4526",
@@ -628,16 +619,7 @@
           "symbol": "7717",
           "name": "萊德光電-KY",
           "point": "太空概念股盤初強彈",
-          "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "2485",
@@ -669,6 +651,12 @@
           "symbol": "3105",
           "name": "穩懋",
           "point": "持強守紅盤",
+          "limitUp": false
+        },
+        {
+          "symbol": "4909",
+          "name": "新復興",
+          "point": "紅燈深鎖",
           "limitUp": true,
           "pct": 9.9,
           "luw": 5,
@@ -679,12 +667,6 @@
             "11/26",
             "11/25"
           ]
-        },
-        {
-          "symbol": "4909",
-          "name": "新復興",
-          "point": "紅燈深鎖",
-          "limitUp": false
         },
         {
           "symbol": "6443",
@@ -723,16 +705,7 @@
           "symbol": "1815",
           "name": "富喬",
           "point": "電子級玻纖布目標調漲",
-          "limitUp": true,
-          "pct": 9.7,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "1303",
@@ -754,46 +727,19 @@
           "symbol": "5475",
           "name": "德宏",
           "point": "銅箔股盤中轉為震盪",
-          "limitUp": true,
-          "pct": 9.8,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "5340",
           "name": "建榮",
           "point": "銅箔相關股震盪",
-          "limitUp": true,
-          "pct": 9.7,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "8358",
           "name": "金居",
           "point": "持續反彈走勢",
-          "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "6213",
@@ -841,15 +787,7 @@
           "name": "旺矽",
           "point": "跳空攻上漲停後鎖死",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "pct": 10
         },
         {
           "symbol": "3008",
@@ -891,60 +829,28 @@
           "name": "精測",
           "point": "同步收在漲停板",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "pct": 10
         },
         {
           "symbol": "3529",
           "name": "力旺",
           "point": "同步收在漲停板",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "pct": 10
         },
         {
           "symbol": "7856",
           "name": "漢測",
           "point": "同步收在漲停板",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "pct": 10
         },
         {
           "symbol": "3081",
           "name": "聯亞",
           "point": "同步收在漲停板",
           "limitUp": true,
-          "pct": 9.8,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "pct": 9.8
         },
         {
           "symbol": "2360",
@@ -1025,75 +931,35 @@
           "name": "光環",
           "point": "矽光子概念股亮燈觸頂",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "pct": 10
         },
         {
           "symbol": "3081",
           "name": "聯亞",
           "point": "矽光子概念股亮燈觸頂",
           "limitUp": true,
-          "pct": 9.8,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "pct": 9.8
         },
         {
           "symbol": "4971",
           "name": "IET-KY",
           "point": "矽光子概念股亮燈觸頂",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "pct": 10
         },
         {
           "symbol": "3363",
           "name": "上詮",
           "point": "矽光子概念股亮燈觸頂",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "4991",
           "name": "環宇-KY",
           "point": "矽光子概念股亮燈觸頂",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "2455",
@@ -1112,15 +978,7 @@
           "name": "華星光",
           "point": "矽光子概念股亮燈觸頂",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "pct": 10
         },
         {
           "symbol": "6442",
@@ -1182,15 +1040,7 @@
           "name": "金居",
           "point": "RG311/RG312獲SpaceX指定採用，股價攻漲停",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "pct": 9.9
         }
       ],
       "background": "SpaceX獲FCC批准部署百萬顆衛星打造Starmind計畫，用於太空資料中心處理AI運算需求，光寶科與金居受惠。",
@@ -1212,15 +1062,7 @@
           "name": "萊德光電-KY",
           "point": "連飆4根漲停，雷射通訊營收年增94%",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "pct": 10
         },
         {
           "symbol": "2355",
@@ -1313,30 +1155,14 @@
           "limitUp": true,
           "pct": 9.9,
           "status": "逼近新高",
-          "dist": -9,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "dist": -9
         },
         {
           "symbol": "8358",
           "name": "金居",
           "point": "低軌衛星概念股，鎖紅燈",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "6271",
@@ -1391,15 +1217,7 @@
           "name": "富喬",
           "point": "電子級玻纖布啟動第二波調價",
           "limitUp": true,
-          "pct": 9.7,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "pct": 9.7
         },
         {
           "symbol": "1802",
@@ -1418,15 +1236,7 @@
           "name": "德宏",
           "point": "股價接力亮燈",
           "limitUp": true,
-          "pct": 9.8,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "pct": 9.8
         },
         {
           "symbol": "1303",
@@ -1439,15 +1249,7 @@
           "name": "建榮",
           "point": "股價大漲逾7%",
           "limitUp": true,
-          "pct": 9.7,
-          "luw": 5,
-          "luwd": [
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26",
-            "11/25"
-          ]
+          "pct": 9.7
         },
         {
           "symbol": "1809",
