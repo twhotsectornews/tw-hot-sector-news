@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-03T05:04:23.698Z",
+  "updatedAt": "2026-12-03T06:03:40.621Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNcEtSWnotTFZLMjM1djR4a19TSzZteW1tN1FMS2x5WkZMS3k1cFY2bFFncGttaEJWdnVnTGU3d1ljaGoyZURuc1NkMVloaTI0cFdtQktoa0djRE1mQXhJbVNvV1FhaXh5N2pjSDM5Yy0waXVfaEVLYjFneUpta0lHN2FJLUhtUUJV",
@@ -13,12 +13,12 @@
         {
           "symbol": "6223",
           "name": "旺矽",
-          "point": "亮燈漲停並一度超車大立光"
+          "point": "亮燈漲停、一度超車大立光"
         },
         {
           "symbol": "3008",
           "name": "大立光",
-          "point": "股價回升奪回老五地位",
+          "point": "維持台股第五高價股",
           "luw": 1,
           "luwd": [
             "11/26"
@@ -27,7 +27,7 @@
         {
           "symbol": "3443",
           "name": "創意",
-          "point": "收盤亮燈漲停",
+          "point": "亮燈漲停",
           "luw": 2,
           "luwd": [
             "12/1",
@@ -37,7 +37,7 @@
         {
           "symbol": "6515",
           "name": "穎崴",
-          "point": "收盤亮燈漲停",
+          "point": "亮燈漲停",
           "luw": 3,
           "luwd": [
             "12/1",
@@ -48,27 +48,27 @@
         {
           "symbol": "6510",
           "name": "精測",
-          "point": "收盤亮燈漲停"
+          "point": "亮燈漲停"
         },
         {
           "symbol": "3529",
           "name": "力旺",
-          "point": "收盤亮燈漲停"
+          "point": "亮燈漲停"
         },
         {
           "symbol": "7856",
           "name": "漢測",
-          "point": "收盤亮燈漲停"
+          "point": "亮燈漲停"
         },
         {
           "symbol": "3081",
           "name": "聯亞",
-          "point": "收盤亮燈漲停"
+          "point": "亮燈漲停"
         },
         {
           "symbol": "2360",
           "name": "致茂",
-          "point": "收盤亮燈漲停",
+          "point": "亮燈漲停",
           "luw": 2,
           "luwd": [
             "12/1",
@@ -78,7 +78,7 @@
         {
           "symbol": "6442",
           "name": "光聖",
-          "point": "收盤亮燈漲停",
+          "point": "亮燈漲停",
           "luw": 2,
           "luwd": [
             "12/1",
@@ -88,7 +88,7 @@
         {
           "symbol": "8996",
           "name": "高力",
-          "point": "收盤亮燈漲停",
+          "point": "亮燈漲停",
           "luw": 4,
           "luwd": [
             "12/2",
@@ -118,7 +118,7 @@
           "point": "盤中一度突破千元"
         }
       ],
-      "background": "台股千金股受惠於選後基本面回歸、年底作帳行情啟動，以及外資藉MSCI調整回頭加碼權值股，多頭氣勢強勁。",
+      "background": "台股千金股因先前跌幅較深且隨台積電止穩，吸引外資回補與年底作帳買盤，多頭氣勢強勁帶動漲停潮。",
       "themeTags": [
         "需求驅動",
         "循環位置"

@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-03T13:04:23.700+08:00",
-  "generatedAt": "2026-12-03T05:04:23.700Z",
+  "asOf": "2026-12-03T14:03:40.624+08:00",
+  "generatedAt": "2026-12-03T06:03:40.624Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -45,7 +45,8 @@
         "11/27"
       ],
       "mentions": 3,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 9.8
     },
     {
       "symbol": "6190",
@@ -111,7 +112,8 @@
         "12/1"
       ],
       "mentions": 3,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 10
     },
     {
       "symbol": "5340",
@@ -270,7 +272,8 @@
         "12/2"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 1,
       "luwd": [
         "11/30"
@@ -301,7 +304,8 @@
         "12/1"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.8,
       "luw": 4,
       "luwd": [
         "12/2",
@@ -420,20 +424,21 @@
           "symbol": "6697",
           "name": "東捷資訊",
           "point": "紅燈高掛漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 10
         },
         {
           "symbol": "6148",
           "name": "驊宏資",
           "point": "紅燈高掛漲停",
-          "limitUp": true,
-          "pct": 10
+          "limitUp": false
         },
         {
           "symbol": "6751",
           "name": "智聯服務",
           "point": "紅燈高掛漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "8272",
@@ -456,7 +461,8 @@
           "point": "紅燈高掛漲停",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 1,
           "luwd": [
             "12/1"
@@ -468,7 +474,8 @@
           "point": "紅燈高掛漲停",
           "status": "逼近新高",
           "dist": -0.8,
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "7765",
@@ -515,7 +522,8 @@
           "symbol": "2492",
           "name": "華新科",
           "point": "強拉漲停站穩月線",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 3,
           "luwd": [
             "12/1",
@@ -527,7 +535,8 @@
           "symbol": "3026",
           "name": "禾伸堂",
           "point": "迅速攻頂漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 3,
           "luwd": [
             "12/1",
@@ -546,7 +555,8 @@
           "symbol": "6834",
           "name": "天二科技",
           "point": "盤中強鎖漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 2,
           "luwd": [
             "12/1",
@@ -652,7 +662,8 @@
           "symbol": "2383",
           "name": "台光電",
           "point": "亮燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 1,
           "luwd": [
             "11/30"
@@ -662,7 +673,8 @@
           "symbol": "3491",
           "name": "昇達科",
           "point": "亮燈漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.8
         },
         {
           "symbol": "6190",
@@ -675,7 +687,8 @@
           "symbol": "6412",
           "name": "群電",
           "point": "半根以上漲幅",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "3701",
@@ -705,7 +718,8 @@
           "symbol": "8996",
           "name": "高力",
           "point": "半根以上漲幅",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.8,
           "luw": 4,
           "luwd": [
             "12/2",
@@ -808,7 +822,8 @@
           "symbol": "1815",
           "name": "富喬",
           "point": "大漲約半根停板",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 10
         },
         {
           "symbol": "5340",
