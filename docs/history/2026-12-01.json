@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-02T10:42:02.297Z",
+  "updatedAt": "2026-12-03T01:14:52.382Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNcEtSWnotTFZLMjM1djR4a19TSzZteW1tN1FMS2x5WkZMS3k1cFY2bFFncGttaEJWdnVnTGU3d1ljaGoyZURuc1NkMVloaTI0cFdtQktoa0djRE1mQXhJbVNvV1FhaXh5N2pjSDM5Yy0waXVfaEVLYjFneUpta0lHN2FJLUhtUUJV",
@@ -110,8 +110,9 @@
           "point": "同步收在漲停板",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 3,
+          "luw": 4,
           "luwd": [
+            "12/2",
             "12/1",
             "11/30",
             "11/26"
@@ -369,8 +370,9 @@
           "point": "低軌衛星概念股，鎖紅燈",
           "limitUp": true,
           "pct": 10,
-          "luw": 3,
+          "luw": 4,
           "luwd": [
+            "12/2",
             "12/1",
             "11/30",
             "11/26"
