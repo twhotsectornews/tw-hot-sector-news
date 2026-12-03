@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-03T06:03:40.619Z",
+  "updatedAt": "2026-12-03T09:42:10.372Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNYnBSSllabnM3RWpsZlpQdElGbm5aSm9GYnB3SUxHQnRPSUZzVUh2elVQS09HV0V1eUhVUmRhZFUzNnpXVHVEYlR0OTVvUXo4aC12enNkMnlOYktkd3VGZnl3R09oVFBZOXVOMkI4M0xDbHprV2tERUxmUEJDNXZkazlNUVFZN1Bi",
@@ -77,45 +77,21 @@
           "name": "彬台",
           "point": "亮燈觸頂",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/2",
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26"
-          ]
+          "pct": 10
         },
         {
           "symbol": "4533",
           "name": "協易機",
           "point": "亮燈觸頂",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/2",
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26"
-          ]
+          "pct": 10
         },
         {
           "symbol": "6609",
           "name": "瀧澤科",
           "point": "亮燈觸頂",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/2",
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26"
-          ]
+          "pct": 10
         },
         {
           "symbol": "4526",
@@ -213,15 +189,7 @@
           "name": "新復興",
           "point": "紅燈深鎖",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/2",
-            "12/1",
-            "11/30",
-            "11/27",
-            "11/26"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "6443",
@@ -264,7 +232,15 @@
           "symbol": "1815",
           "name": "富喬",
           "point": "電子級玻纖布目標調漲",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/2",
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26"
+          ]
         },
         {
           "symbol": "1303",
@@ -298,7 +274,15 @@
           "symbol": "8358",
           "name": "金居",
           "point": "持續反彈走勢",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/2",
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26"
+          ]
         },
         {
           "symbol": "6213",
@@ -324,7 +308,15 @@
           "symbol": "6274",
           "name": "台燿",
           "point": "上攻月線面臨承壓",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/2",
+            "12/1",
+            "11/30",
+            "11/27",
+            "11/26"
+          ]
         }
       ],
       "background": "AI伺服器與高階網通需求強勁，帶動上游玻纖布與銅箔基板供給吃緊並調漲價格，產業呈現谷底翻揚與輪動走勢。",
