@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-03T01:14:52.377Z",
+  "updatedAt": "2026-12-03T03:06:22.076Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNYnBSSllabnM3RWpsZlpQdElGbm5aSm9GYnB3SUxHQnRPSUZzVUh2elVQS09HV0V1eUhVUmRhZFUzNnpXVHVEYlR0OTVvUXo4aC12enNkMnlOYktkd3VGZnl3R09oVFBZOXVOMkI4M0xDbHprV2tERUxmUEJDNXZkazlNUVFZN1Bi",
@@ -204,7 +204,9 @@
           "symbol": "3105",
           "name": "穩懋",
           "point": "持強守紅盤",
-          "limitUp": false
+          "limitUp": false,
+          "status": "逼近新高",
+          "dist": -9.2
         },
         {
           "symbol": "4909",
