@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-03T03:06:22.077Z",
+  "updatedAt": "2026-12-03T04:06:47.124Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNcEtSWnotTFZLMjM1djR4a19TSzZteW1tN1FMS2x5WkZMS3k1cFY2bFFncGttaEJWdnVnTGU3d1ljaGoyZURuc1NkMVloaTI0cFdtQktoa0djRE1mQXhJbVNvV1FhaXh5N2pjSDM5Yy0waXVfaEVLYjFneUpta0lHN2FJLUhtUUJV",
@@ -13,15 +13,12 @@
         {
           "symbol": "6223",
           "name": "旺矽",
-          "point": "跳空攻上漲停後鎖死",
-          "limitUp": true,
-          "pct": 10
+          "point": "跳空攻上漲停"
         },
         {
           "symbol": "3008",
           "name": "大立光",
-          "point": "股價強勢回升奪回「老五」地位",
-          "limitUp": false,
+          "point": "奪回老五地位",
           "luw": 1,
           "luwd": [
             "11/26"
@@ -30,9 +27,7 @@
         {
           "symbol": "3443",
           "name": "創意",
-          "point": "同步收在漲停板",
-          "limitUp": true,
-          "pct": 9.9,
+          "point": "收在漲停板",
           "luw": 2,
           "luwd": [
             "12/1",
@@ -42,9 +37,7 @@
         {
           "symbol": "6515",
           "name": "穎崴",
-          "point": "同步收在漲停板",
-          "limitUp": true,
-          "pct": 10,
+          "point": "收在漲停板",
           "luw": 3,
           "luwd": [
             "12/1",
@@ -55,37 +48,27 @@
         {
           "symbol": "6510",
           "name": "精測",
-          "point": "同步收在漲停板",
-          "limitUp": true,
-          "pct": 10
+          "point": "收在漲停板"
         },
         {
           "symbol": "3529",
           "name": "力旺",
-          "point": "同步收在漲停板",
-          "limitUp": true,
-          "pct": 10
+          "point": "收在漲停板"
         },
         {
           "symbol": "7856",
           "name": "漢測",
-          "point": "同步收在漲停板",
-          "limitUp": true,
-          "pct": 10
+          "point": "收在漲停板"
         },
         {
           "symbol": "3081",
           "name": "聯亞",
-          "point": "同步收在漲停板",
-          "limitUp": true,
-          "pct": 9.8
+          "point": "收在漲停板"
         },
         {
           "symbol": "2360",
           "name": "致茂",
-          "point": "同步收在漲停板",
-          "limitUp": true,
-          "pct": 9.8,
+          "point": "收在漲停板",
           "luw": 2,
           "luwd": [
             "12/1",
@@ -95,9 +78,7 @@
         {
           "symbol": "6442",
           "name": "光聖",
-          "point": "同步收在漲停板",
-          "limitUp": true,
-          "pct": 9.6,
+          "point": "收在漲停板",
           "luw": 2,
           "luwd": [
             "12/1",
@@ -107,9 +88,7 @@
         {
           "symbol": "8996",
           "name": "高力",
-          "point": "同步收在漲停板",
-          "limitUp": true,
-          "pct": 9.9,
+          "point": "收在漲停板",
           "luw": 4,
           "luwd": [
             "12/2",
@@ -121,14 +100,12 @@
         {
           "symbol": "2404",
           "name": "漢唐",
-          "point": "盤中股價一度突破1000元",
-          "limitUp": false
+          "point": "盤中一度破千元"
         },
         {
           "symbol": "2368",
           "name": "金像電",
-          "point": "盤中股價一度突破1000元",
-          "limitUp": false,
+          "point": "盤中一度破千元",
           "luw": 2,
           "luwd": [
             "11/30",
@@ -138,13 +115,12 @@
         {
           "symbol": "7751",
           "name": "竑騰",
-          "point": "盤中股價一度突破1000元",
-          "limitUp": false
+          "point": "盤中一度破千元"
         }
       ],
-      "background": "千金股多為高價電子股，受惠於半導體產業景氣回溫，加上年底作帳行情啟動及外資回補權值股，帶動資金動能回升。",
+      "background": "選後市場回歸基本面並啟動年底作帳行情，外資透過 MSCI 調整回頭買超權值股，帶動高價千金股集體反彈。",
       "themeTags": [
-        "循環位置"
+        "需求驅動"
       ]
     },
     {
@@ -248,6 +224,90 @@
       "themeTags": [
         "需求驅動",
         "國際大廠"
+      ]
+    },
+    {
+      "gid": "CBMikgFBVV95cUxNMzRQRFlpM0dDMy1sM1pTSzJuMDNKWWdLQzdTWGM3bjV2RWE2amF1TlFhb0ZYZlRiZzBnSk5OdktTUy1RdXUzTHZkeTVtWUMzUHMzdWZwYXFvdU1pcnZTbXk1RVJWXzRwS1RfckgwbjNzOVJHMG1yTzcxWE1aNTMtWjlJYVFZekgxaG12OHJrSjFYQQ",
+      "tkey": "熱門族群雙霸主點火！矽光子回來了紅燈股閃不停",
+      "title": "《熱門族群》雙霸主點火！矽光子回來了 紅燈股閃不停 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?sn=6376746001&pu=News_0002_3",
+      "source": "富聯網",
+      "pubDate": "Tue, 01 Dec 2026 04:07:00 GMT",
+      "stocks": [
+        {
+          "symbol": "3234",
+          "name": "光環",
+          "point": "亮燈觸頂"
+        },
+        {
+          "symbol": "3081",
+          "name": "聯亞",
+          "point": "亮燈觸頂"
+        },
+        {
+          "symbol": "4971",
+          "name": "IET-KY",
+          "point": "亮燈觸頂"
+        },
+        {
+          "symbol": "3363",
+          "name": "上詮",
+          "point": "亮燈觸頂"
+        },
+        {
+          "symbol": "4991",
+          "name": "環宇-KY",
+          "point": "亮燈觸頂"
+        },
+        {
+          "symbol": "2455",
+          "name": "全新",
+          "point": "亮燈觸頂",
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "4979",
+          "name": "華星光",
+          "point": "亮燈觸頂"
+        },
+        {
+          "symbol": "6442",
+          "name": "光聖",
+          "point": "亮燈觸頂",
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "3406",
+          "name": "玉晶光",
+          "point": "亮燈觸頂",
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "3008",
+          "name": "大立光",
+          "point": "FAU產品看好量產",
+          "luw": 1,
+          "luwd": [
+            "11/26"
+          ]
+        }
+      ],
+      "background": "受惠黃仁勳回歸與蘋果積極搶攻矽光子及光學封裝技術，AI 高速傳輸與 CPO 需求全面升溫。",
+      "themeTags": [
+        "國際大廠",
+        "需求驅動"
       ]
     },
     {
