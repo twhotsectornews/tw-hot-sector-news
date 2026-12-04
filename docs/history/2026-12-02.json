@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-04T04:05:16.205Z",
+  "updatedAt": "2026-12-04T05:03:47.053Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNYnBSSllabnM3RWpsZlpQdElGbm5aSm9GYnB3SUxHQnRPSUZzVUh2elVQS09HV0V1eUhVUmRhZFUzNnpXVHVEYlR0OTVvUXo4aC12enNkMnlOYktkd3VGZnl3R09oVFBZOXVOMkI4M0xDbHprV2tERUxmUEJDNXZkazlNUVFZN1Bi",
@@ -52,7 +52,7 @@
         {
           "symbol": "2367",
           "name": "燿華",
-          "point": "太空AI概念漲停",
+          "point": "亮燈漲停",
           "luw": 3,
           "luwd": [
             "12/2",
@@ -63,7 +63,7 @@
         {
           "symbol": "6443",
           "name": "元晶",
-          "point": "太空AI概念漲停",
+          "point": "亮燈漲停",
           "luw": 1,
           "luwd": [
             "12/2"
@@ -72,7 +72,7 @@
         {
           "symbol": "2464",
           "name": "盟立",
-          "point": "太空AI概念登頂",
+          "point": "一度登頂",
           "luw": 2,
           "luwd": [
             "12/1",
@@ -80,7 +80,7 @@
           ]
         }
       ],
-      "background": "美國FCC核准SpaceX衛星計畫，輝達與SpaceX合作推出太空運算平台，激勵太空AI題材熱絡。",
+      "background": "FCC核准SpaceX太空AI星座計畫，輝達攜手SpaceX推出太空運算平台，解決地面資料中心瓶頸，帶動太空AI概念股強勢上攻。",
       "themeTags": [
         "需求驅動",
         "國際大廠",

@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-04T12:05:16.209+08:00",
-  "generatedAt": "2026-12-04T04:05:16.209Z",
+  "asOf": "2026-12-04T13:03:47.055+08:00",
+  "generatedAt": "2026-12-04T05:03:47.055Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -36,6 +36,23 @@
       ],
       "mentions": 4,
       "limitUp": false
+    },
+    {
+      "symbol": "2464",
+      "name": "盟立",
+      "days": 3,
+      "dates": [
+        "12/4",
+        "12/2",
+        "11/28"
+      ],
+      "mentions": 4,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/1",
+        "11/30"
+      ]
     },
     {
       "symbol": "8358",
@@ -202,17 +219,33 @@
       ]
     },
     {
-      "symbol": "2464",
-      "name": "盟立",
+      "symbol": "4576",
+      "name": "大銀微系統",
       "days": 2,
       "dates": [
-        "12/2",
-        "11/28"
+        "12/4",
+        "12/2"
       ],
-      "mentions": 3,
+      "mentions": 2,
+      "limitUp": false,
       "luw": 2,
       "luwd": [
         "12/1",
+        "11/30"
+      ]
+    },
+    {
+      "symbol": "2359",
+      "name": "所羅門",
+      "days": 2,
+      "dates": [
+        "12/4",
+        "12/2"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
         "11/30"
       ]
     },
@@ -418,6 +451,90 @@
   ],
   "news": [
     {
+      "gid": "CBMiiAFBVV95cUxPa3lJV3FCM19QU2ZkeXIxZkFibEpjdlBrX25mQ2JZN3JReXJ6QktPRGR4ellUWVlFbllPWjNlVDFmZEExVkJySmhHUDEtaFMyVmFBclVya09ydmZWeTZwbS1lYUM1M3FoY2ZYdHA2WVBFNmxYTFBpbW9oUDN4RUt3UGNGOUdVUlhK",
+      "tkey": "熱門族群機器人抗震！大銀微帶隊2檔逆攻頂",
+      "title": "《熱門族群》機器人抗震！大銀微帶隊 2檔逆攻頂 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6380248001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Fri, 04 Dec 2026 04:01:00 GMT",
+      "stocks": [
+        {
+          "symbol": "6245",
+          "name": "立端",
+          "point": "強鎖紅燈",
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/3",
+            "12/2",
+            "12/1",
+            "11/30",
+            "11/27"
+          ]
+        },
+        {
+          "symbol": "4563",
+          "name": "百德",
+          "point": "強鎖紅燈",
+          "limitUp": false
+        },
+        {
+          "symbol": "4576",
+          "name": "大銀微系統",
+          "point": "一度攻頂波段高",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "2049",
+          "name": "上銀",
+          "point": "逆勢走高站穩300",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "2464",
+          "name": "盟立",
+          "point": "逆勢走高",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "4583",
+          "name": "台灣精銳",
+          "point": "逆勢走高",
+          "limitUp": false
+        },
+        {
+          "symbol": "2359",
+          "name": "所羅門",
+          "point": "逆勢走高",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/30"
+          ]
+        }
+      ],
+      "background": "黃仁勳現身GTC大會及特斯拉、三星積極布局人形機器人，加上中國無預警管制出口帶來轉單利多，機器人產業迎來需求增溫。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠",
+        "政策關稅"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxQQXNSWG1oUXo3ZnNVTDFZQ196eVlPbmZhWWZram5XbUZROXlLYlJqcEJ3TlJFcU9jdTZ6R0l1c3F2SjJvb0Y2V0I4czlDeVRON0pYZk5NVXBtUk5sai1FV3Btb1k5cGRoSHFDb2VuRm9WM3VVUjJ2S0ZJd2tVNjdjWXllaHBqTDhV",
       "tkey": "熱門族群玻纖布三雄拉回CCL接棒多頭！聯茂連拉漲停",
       "title": "《熱門族群》玻纖布三雄拉回 CCL接棒多頭！聯茂連拉漲停 - 富聯網",
@@ -587,8 +704,7 @@
           "symbol": "6245",
           "name": "立端",
           "point": "資安需求點火飆漲停",
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 5,
           "luwd": [
             "12/3",
