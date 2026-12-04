@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-04T06:04:19.046Z",
+  "updatedAt": "2026-12-04T09:42:26.075Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNWGF1U1JNV3lxTHdzbEpmSTBmN0lKbmlHNGZCd3RVTnlpTG83SDhFTjdoLWtwekN5MWRrWlJzeVJGWlZlMkJzMkROMGw3d3dwbWJYbUFmYzhVWWQ4ZmVvbFh2Wlc1UG5OUXFXZ1RsMUNrWXNaeXpPSTBhVFpqRlhITzRJZE42UEtB",
@@ -15,14 +15,7 @@
           "name": "東捷資訊",
           "point": "紅燈高掛漲停",
           "limitUp": true,
-          "pct": 10,
-          "luw": 4,
-          "luwd": [
-            "12/3",
-            "12/2",
-            "12/1",
-            "11/27"
-          ]
+          "pct": 10
         },
         {
           "symbol": "6148",
@@ -30,11 +23,12 @@
           "point": "紅燈高掛漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 4,
+          "luw": 5,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
+            "11/30",
             "11/27"
           ]
         },
@@ -43,14 +37,7 @@
           "name": "智聯服務",
           "point": "紅燈高掛漲停",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 4,
-          "luwd": [
-            "12/3",
-            "12/2",
-            "12/1",
-            "11/27"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "8272",
@@ -58,11 +45,12 @@
           "point": "紅燈高掛漲停",
           "limitUp": true,
           "pct": 9.6,
-          "luw": 4,
+          "luw": 5,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
+            "11/30",
             "11/27"
           ]
         },
@@ -101,11 +89,12 @@
           "dist": -0.8,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 4,
+          "luw": 5,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
+            "11/30",
             "11/27"
           ]
         },
@@ -182,14 +171,7 @@
           "name": "信昌電",
           "point": "盤中強鎖漲停",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 4,
-          "luwd": [
-            "12/3",
-            "12/2",
-            "12/1",
-            "11/27"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "6834",
@@ -303,28 +285,14 @@
           "name": "昇達科",
           "point": "亮燈漲停",
           "limitUp": true,
-          "pct": 9.8,
-          "luw": 4,
-          "luwd": [
-            "12/3",
-            "12/2",
-            "12/1",
-            "11/27"
-          ]
+          "pct": 9.8
         },
         {
           "symbol": "6190",
           "name": "萬泰科",
           "point": "亮燈漲停",
           "limitUp": true,
-          "pct": 10,
-          "luw": 4,
-          "luwd": [
-            "12/3",
-            "12/2",
-            "12/1",
-            "11/27"
-          ]
+          "pct": 10
         },
         {
           "symbol": "6412",
@@ -453,14 +421,7 @@
           "name": "富喬",
           "point": "大漲約半根停板",
           "limitUp": true,
-          "pct": 10,
-          "luw": 4,
-          "luwd": [
-            "12/3",
-            "12/2",
-            "12/1",
-            "11/27"
-          ]
+          "pct": 10
         },
         {
           "symbol": "5340",
