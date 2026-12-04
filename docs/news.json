@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-04T13:03:47.055+08:00",
-  "generatedAt": "2026-12-04T05:03:47.055Z",
+  "asOf": "2026-12-04T14:04:19.049+08:00",
+  "generatedAt": "2026-12-04T06:04:19.049Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -38,23 +38,6 @@
       "limitUp": false
     },
     {
-      "symbol": "2464",
-      "name": "盟立",
-      "days": 3,
-      "dates": [
-        "12/4",
-        "12/2",
-        "11/28"
-      ],
-      "mentions": 4,
-      "limitUp": false,
-      "luw": 2,
-      "luwd": [
-        "12/1",
-        "11/30"
-      ]
-    },
-    {
       "symbol": "8358",
       "name": "金居",
       "days": 3,
@@ -64,14 +47,31 @@
         "12/1"
       ],
       "mentions": 4,
-      "limitUp": false,
-      "luw": 5,
+      "limitUp": true,
+      "pct": 9.9,
+      "luw": 4,
       "luwd": [
         "12/3",
         "12/2",
         "12/1",
-        "11/30",
         "11/27"
+      ]
+    },
+    {
+      "symbol": "2464",
+      "name": "盟立",
+      "days": 3,
+      "dates": [
+        "12/4",
+        "12/2",
+        "11/28"
+      ],
+      "mentions": 3,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/1",
+        "11/30"
       ]
     },
     {
@@ -101,13 +101,13 @@
         "12/1"
       ],
       "mentions": 3,
-      "limitUp": false,
-      "luw": 5,
+      "limitUp": true,
+      "pct": 9.8,
+      "luw": 4,
       "luwd": [
         "12/3",
         "12/2",
         "12/1",
-        "11/30",
         "11/27"
       ]
     },
@@ -135,12 +135,11 @@
       "mentions": 3,
       "limitUp": true,
       "pct": 10,
-      "luw": 5,
+      "luw": 4,
       "luwd": [
         "12/3",
         "12/2",
         "12/1",
-        "11/30",
         "11/27"
       ]
     },
@@ -219,6 +218,19 @@
       ]
     },
     {
+      "symbol": "2330",
+      "name": "台積電",
+      "days": 2,
+      "dates": [
+        "12/4",
+        "11/28"
+      ],
+      "mentions": 3,
+      "status": "高檔修正",
+      "dist": -12.7,
+      "limitUp": false
+    },
+    {
       "symbol": "4576",
       "name": "大銀微系統",
       "days": 2,
@@ -284,13 +296,13 @@
         "12/2"
       ],
       "mentions": 2,
-      "limitUp": false,
-      "luw": 5,
+      "limitUp": true,
+      "pct": 9.9,
+      "luw": 4,
       "luwd": [
         "12/3",
         "12/2",
         "12/1",
-        "11/30",
         "11/27"
       ]
     },
@@ -353,12 +365,11 @@
       "mentions": 2,
       "limitUp": true,
       "pct": 10,
-      "luw": 5,
+      "luw": 4,
       "luwd": [
         "12/3",
         "12/2",
         "12/1",
-        "11/30",
         "11/27"
       ]
     },
@@ -451,6 +462,69 @@
   ],
   "news": [
     {
+      "gid": "CBMiiAFBVV95cUxPcDZkNnFsVDRDX1JjZ2tpQUNNTnNJcldMV1pqSkpEWlVjbGZpM214dEJDNXBIdkRrQnFIdUppVEJLWXlzX2E3NHBPRUFTb3RSMmpQcG9lRWNKUjhhdWNaT3VlOXpJdnp6dGdPUmE3c2dxaVpzSHByX1hvUTYyV1BaaWJuMGJ6VGpM",
+      "tkey": "熱門族群AI晶片供不應求到2028！外資點名台積電、聯發科四大首選",
+      "title": "《熱門族群》AI晶片供不應求到2028！外資點名台積電、聯發科四大首選 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6380316001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Fri, 04 Dec 2026 05:09:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "外資點名AI晶片首選",
+          "status": "高檔修正",
+          "dist": -12.7,
+          "limitUp": false
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "point": "外資重點買進首選",
+          "limitUp": false
+        },
+        {
+          "symbol": "3711",
+          "name": "日月光投控",
+          "point": "外資點名首選",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "6415",
+          "name": "矽力*-KY",
+          "point": "外資點名首選",
+          "limitUp": false
+        },
+        {
+          "symbol": "2303",
+          "name": "聯電",
+          "point": "2027營運展望較弱",
+          "limitUp": false
+        },
+        {
+          "symbol": "6488",
+          "name": "環球晶",
+          "point": "2027營運展望較弱",
+          "limitUp": false
+        },
+        {
+          "symbol": "5274",
+          "name": "信驊",
+          "point": "BMC過度建置遭降評",
+          "limitUp": false
+        }
+      ],
+      "background": "雲端AI需求強勁帶動半導體供應鏈，先進製程與封測維持供不應求，外資看好台積電與聯發科等指標大廠的成長動能。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxPa3lJV3FCM19QU2ZkeXIxZkFibEpjdlBrX25mQ2JZN3JReXJ6QktPRGR4ellUWVlFbllPWjNlVDFmZEExVkJySmhHUDEtaFMyVmFBclVya09ydmZWeTZwbS1lYUM1M3FoY2ZYdHA2WVBFNmxYTFBpbW9oUDN4RUt3UGNGOUdVUlhK",
       "tkey": "熱門族群機器人抗震！大銀微帶隊2檔逆攻頂",
       "title": "《熱門族群》機器人抗震！大銀微帶隊 2檔逆攻頂 - 富聯網",
@@ -462,13 +536,13 @@
           "symbol": "6245",
           "name": "立端",
           "point": "強鎖紅燈",
-          "limitUp": false,
-          "luw": 5,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -584,13 +658,13 @@
           "symbol": "6274",
           "name": "台燿",
           "point": "攻上月線後拉回",
-          "limitUp": false,
-          "luw": 5,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -610,13 +684,13 @@
           "symbol": "8358",
           "name": "金居",
           "point": "銅箔強勢股跌幅加重",
-          "limitUp": false,
-          "luw": 5,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -663,13 +737,13 @@
           "symbol": "3491",
           "name": "昇達科",
           "point": "盤中下殺至跌停",
-          "limitUp": false,
-          "luw": 5,
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -704,13 +778,13 @@
           "symbol": "6245",
           "name": "立端",
           "point": "資安需求點火飆漲停",
-          "limitUp": false,
-          "luw": 5,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -718,7 +792,8 @@
           "symbol": "6416",
           "name": "瑞祺電通",
           "point": "網安需求帶動飆漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.8,
           "luw": 1,
           "luwd": [
             "12/1"
@@ -745,12 +820,11 @@
           "point": "紅燈高掛漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -760,12 +834,11 @@
           "point": "紅燈高掛漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -775,12 +848,11 @@
           "point": "紅燈高掛漲停",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -790,12 +862,11 @@
           "point": "紅燈高掛漲停",
           "limitUp": true,
           "pct": 9.6,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -834,12 +905,11 @@
           "dist": -0.8,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -917,12 +987,11 @@
           "point": "盤中強鎖漲停",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -1039,12 +1108,11 @@
           "point": "亮燈漲停",
           "limitUp": true,
           "pct": 9.8,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -1054,12 +1122,11 @@
           "point": "亮燈漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -1191,12 +1258,11 @@
           "point": "大漲約半根停板",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },

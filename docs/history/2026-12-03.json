@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-04T05:03:47.052Z",
+  "updatedAt": "2026-12-04T06:04:19.046Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNWGF1U1JNV3lxTHdzbEpmSTBmN0lKbmlHNGZCd3RVTnlpTG83SDhFTjdoLWtwekN5MWRrWlJzeVJGWlZlMkJzMkROMGw3d3dwbWJYbUFmYzhVWWQ4ZmVvbFh2Wlc1UG5OUXFXZ1RsMUNrWXNaeXpPSTBhVFpqRlhITzRJZE42UEtB",
@@ -16,12 +16,11 @@
           "point": "紅燈高掛漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -31,12 +30,11 @@
           "point": "紅燈高掛漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -46,12 +44,11 @@
           "point": "紅燈高掛漲停",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -61,12 +58,11 @@
           "point": "紅燈高掛漲停",
           "limitUp": true,
           "pct": 9.6,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -105,12 +101,11 @@
           "dist": -0.8,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -188,12 +183,11 @@
           "point": "盤中強鎖漲停",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -310,12 +304,11 @@
           "point": "亮燈漲停",
           "limitUp": true,
           "pct": 9.8,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -325,12 +318,11 @@
           "point": "亮燈漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },
@@ -462,12 +454,11 @@
           "point": "大漲約半根停板",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/3",
             "12/2",
             "12/1",
-            "11/30",
             "11/27"
           ]
         },

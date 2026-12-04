@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-04T05:03:47.053Z",
+  "updatedAt": "2026-12-04T06:04:19.047Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNYnBSSllabnM3RWpsZlpQdElGbm5aSm9GYnB3SUxHQnRPSUZzVUh2elVQS09HV0V1eUhVUmRhZFUzNnpXVHVEYlR0OTVvUXo4aC12enNkMnlOYktkd3VGZnl3R09oVFBZOXVOMkI4M0xDbHprV2tERUxmUEJDNXZkazlNUVFZN1Bi",
@@ -52,7 +52,7 @@
         {
           "symbol": "2367",
           "name": "燿華",
-          "point": "亮燈漲停",
+          "point": "太空AI題材漲停",
           "luw": 3,
           "luwd": [
             "12/2",
@@ -63,28 +63,26 @@
         {
           "symbol": "6443",
           "name": "元晶",
-          "point": "亮燈漲停",
+          "point": "太空AI題材漲停",
           "luw": 1,
           "luwd": [
             "12/2"
           ]
         },
         {
-          "symbol": "2464",
+          "symbol": "1560",
           "name": "盟立",
-          "point": "一度登頂",
-          "luw": 2,
+          "point": "太空AI概念一度登頂",
+          "luw": 1,
           "luwd": [
-            "12/1",
             "11/30"
           ]
         }
       ],
-      "background": "FCC核准SpaceX太空AI星座計畫，輝達攜手SpaceX推出太空運算平台，解決地面資料中心瓶頸，帶動太空AI概念股強勢上攻。",
+      "background": "SpaceX獲准部署衛星太空AI資料中心，輝達亦推出太空運算平台Kyber Galaxy，帶動相關概念股強勢攻頂。",
       "themeTags": [
         "需求驅動",
-        "國際大廠",
-        "政策關稅"
+        "國際大廠"
       ]
     },
     {
