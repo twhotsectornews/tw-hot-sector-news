@@ -1,11 +1,79 @@
 {
-  "asOf": "2026-12-04T11:44:37.152+08:00",
-  "generatedAt": "2026-12-04T03:44:37.152Z",
+  "asOf": "2026-12-04T12:05:16.209+08:00",
+  "generatedAt": "2026-12-04T04:05:16.209Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
   "aiSource": "gemini",
   "hot7": [
+    {
+      "symbol": "1802",
+      "name": "台玻",
+      "days": 4,
+      "dates": [
+        "12/4",
+        "12/3",
+        "12/2",
+        "12/1"
+      ],
+      "mentions": 4,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/1",
+        "11/30"
+      ]
+    },
+    {
+      "symbol": "1303",
+      "name": "南亞",
+      "days": 4,
+      "dates": [
+        "12/4",
+        "12/3",
+        "12/2",
+        "12/1"
+      ],
+      "mentions": 4,
+      "limitUp": false
+    },
+    {
+      "symbol": "8358",
+      "name": "金居",
+      "days": 3,
+      "dates": [
+        "12/4",
+        "12/2",
+        "12/1"
+      ],
+      "mentions": 4,
+      "limitUp": false,
+      "luw": 5,
+      "luwd": [
+        "12/3",
+        "12/2",
+        "12/1",
+        "11/30",
+        "11/27"
+      ]
+    },
+    {
+      "symbol": "2383",
+      "name": "台光電",
+      "days": 3,
+      "dates": [
+        "12/4",
+        "12/3",
+        "12/2"
+      ],
+      "mentions": 3,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/3",
+        "11/30"
+      ]
+    },
     {
       "symbol": "3491",
       "name": "昇達科",
@@ -37,35 +105,6 @@
       ],
       "mentions": 3,
       "limitUp": false
-    },
-    {
-      "symbol": "1303",
-      "name": "南亞",
-      "days": 3,
-      "dates": [
-        "12/3",
-        "12/2",
-        "12/1"
-      ],
-      "mentions": 3,
-      "limitUp": false
-    },
-    {
-      "symbol": "1802",
-      "name": "台玻",
-      "days": 3,
-      "dates": [
-        "12/3",
-        "12/2",
-        "12/1"
-      ],
-      "mentions": 3,
-      "limitUp": false,
-      "luw": 2,
-      "luwd": [
-        "12/1",
-        "11/30"
-      ]
     },
     {
       "symbol": "1815",
@@ -163,19 +202,77 @@
       ]
     },
     {
-      "symbol": "8358",
-      "name": "金居",
+      "symbol": "2464",
+      "name": "盟立",
       "days": 2,
       "dates": [
         "12/2",
-        "12/1"
+        "11/28"
       ],
       "mentions": 3,
+      "luw": 2,
+      "luwd": [
+        "12/1",
+        "11/30"
+      ]
+    },
+    {
+      "symbol": "6213",
+      "name": "聯茂",
+      "days": 2,
+      "dates": [
+        "12/4",
+        "12/2"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/3"
+      ]
+    },
+    {
+      "symbol": "6672",
+      "name": "騰輝電子-KY",
+      "days": 2,
+      "dates": [
+        "12/4",
+        "12/3"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "6274",
+      "name": "台燿",
+      "days": 2,
+      "dates": [
+        "12/4",
+        "12/2"
+      ],
+      "mentions": 2,
       "limitUp": false,
       "luw": 5,
       "luwd": [
         "12/3",
         "12/2",
+        "12/1",
+        "11/30",
+        "11/27"
+      ]
+    },
+    {
+      "symbol": "2313",
+      "name": "華通",
+      "days": 2,
+      "dates": [
+        "12/4",
+        "12/1"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 3,
+      "luwd": [
         "12/1",
         "11/30",
         "11/27"
@@ -209,23 +306,6 @@
       "luwd": [
         "12/3",
         "12/1",
-        "11/30"
-      ]
-    },
-    {
-      "symbol": "2383",
-      "name": "台光電",
-      "days": 2,
-      "dates": [
-        "12/3",
-        "12/2"
-      ],
-      "mentions": 2,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 2,
-      "luwd": [
-        "12/3",
         "11/30"
       ]
     },
@@ -278,21 +358,6 @@
       ],
       "mentions": 2,
       "limitUp": false
-    },
-    {
-      "symbol": "2464",
-      "name": "盟立",
-      "days": 2,
-      "dates": [
-        "12/2",
-        "11/28"
-      ],
-      "mentions": 2,
-      "luw": 2,
-      "luwd": [
-        "12/1",
-        "11/30"
-      ]
     },
     {
       "symbol": "7717",
@@ -352,6 +417,111 @@
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxQQXNSWG1oUXo3ZnNVTDFZQ196eVlPbmZhWWZram5XbUZROXlLYlJqcEJ3TlJFcU9jdTZ6R0l1c3F2SjJvb0Y2V0I4czlDeVRON0pYZk5NVXBtUk5sai1FV3Btb1k5cGRoSHFDb2VuRm9WM3VVUjJ2S0ZJd2tVNjdjWXllaHBqTDhV",
+      "tkey": "熱門族群玻纖布三雄拉回CCL接棒多頭！聯茂連拉漲停",
+      "title": "《熱門族群》玻纖布三雄拉回 CCL接棒多頭！聯茂連拉漲停 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6380228001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Fri, 04 Dec 2026 03:44:00 GMT",
+      "stocks": [
+        {
+          "symbol": "1802",
+          "name": "台玻",
+          "point": "玻纖布三雄回檔",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "point": "攻上反彈新高價",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/3",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "6213",
+          "name": "聯茂",
+          "point": "接獲低軌衛星連拉漲停",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/3"
+          ]
+        },
+        {
+          "symbol": "6672",
+          "name": "騰輝電子-KY",
+          "point": "11月營收強勁創高",
+          "limitUp": false
+        },
+        {
+          "symbol": "6274",
+          "name": "台燿",
+          "point": "攻上月線後拉回",
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/3",
+            "12/2",
+            "12/1",
+            "11/30",
+            "11/27"
+          ]
+        },
+        {
+          "symbol": "5347",
+          "name": "富喬",
+          "point": "玻纖布漲價盤中下壓",
+          "limitUp": false
+        },
+        {
+          "symbol": "1303",
+          "name": "南亞",
+          "point": "跟上漲價早盤震盪",
+          "limitUp": false
+        },
+        {
+          "symbol": "8358",
+          "name": "金居",
+          "point": "銅箔強勢股跌幅加重",
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/3",
+            "12/2",
+            "12/1",
+            "11/30",
+            "11/27"
+          ]
+        },
+        {
+          "symbol": "2313",
+          "name": "華通",
+          "point": "SpaceX概念股拉回",
+          "limitUp": false,
+          "luw": 3,
+          "luwd": [
+            "12/1",
+            "11/30",
+            "11/27"
+          ]
+        }
+      ],
+      "background": "AI需求帶動CCL與玻纖布等PCB上游原料升溫，受惠衛星題材與產品調漲，產業重返多頭循環。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxOYTVtVE5TRGlGUlBOcHFrbHI2LTVUMzktaHRFU1Q0bTR5SENpYkt3Ym4tSUhTZXhvZ2RpbDB5MzFYRm5acy1VbmhKRTVzdGFMM29wTUFjMzlKcjhpbk5hVTBmX2NlV1dHeldUTE5uTENzNExzNENYRV9vQ0tNdTNTSmlJYlJpcHlm",
       "tkey": "熱門族群千金股強弱兩極股王信驊強勢漲停、力旺同步亮燈",
@@ -417,7 +587,8 @@
           "symbol": "6245",
           "name": "立端",
           "point": "資安需求點火飆漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/3",
@@ -431,8 +602,7 @@
           "symbol": "6416",
           "name": "瑞祺電通",
           "point": "網安需求帶動飆漲停",
-          "limitUp": true,
-          "pct": 9.8,
+          "limitUp": false,
           "luw": 1,
           "luwd": [
             "12/1"
