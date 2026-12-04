@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-03T12:52:19.082Z",
+  "updatedAt": "2026-12-04T03:05:10.394Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNYnBSSllabnM3RWpsZlpQdElGbm5aSm9GYnB3SUxHQnRPSUZzVUh2elVQS09HV0V1eUhVUmRhZFUzNnpXVHVEYlR0OTVvUXo4aC12enNkMnlOYktkd3VGZnl3R09oVFBZOXVOMkI4M0xDbHprV2tERUxmUEJDNXZkazlNUVFZN1Bi",
@@ -16,12 +16,11 @@
           "point": "亮燈漲停",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 4,
+          "luw": 3,
           "luwd": [
             "12/2",
             "12/1",
-            "11/30",
-            "11/26"
+            "11/30"
           ]
         },
         {
@@ -154,12 +153,11 @@
           "name": "兆赫",
           "point": "低軌衛星概念強漲",
           "limitUp": false,
-          "luw": 4,
+          "luw": 3,
           "luwd": [
             "12/1",
             "11/30",
-            "11/27",
-            "11/26"
+            "11/27"
           ]
         },
         {
@@ -168,12 +166,11 @@
           "point": "強鎖紅燈",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 4,
+          "luw": 3,
           "luwd": [
             "12/2",
             "12/1",
-            "11/30",
-            "11/26"
+            "11/30"
           ]
         },
         {
@@ -235,11 +232,11 @@
           "limitUp": false,
           "luw": 5,
           "luwd": [
+            "12/3",
             "12/2",
             "12/1",
             "11/30",
-            "11/27",
-            "11/26"
+            "11/27"
           ]
         },
         {
@@ -253,8 +250,9 @@
           "name": "台光電",
           "point": "CCL強攻反彈行情新高",
           "limitUp": false,
-          "luw": 1,
+          "luw": 2,
           "luwd": [
+            "12/3",
             "11/30"
           ]
         },
@@ -277,11 +275,11 @@
           "limitUp": false,
           "luw": 5,
           "luwd": [
+            "12/3",
             "12/2",
             "12/1",
             "11/30",
-            "11/27",
-            "11/26"
+            "11/27"
           ]
         },
         {
@@ -291,7 +289,7 @@
           "limitUp": false,
           "luw": 1,
           "luwd": [
-            "11/26"
+            "12/3"
           ]
         },
         {
@@ -311,11 +309,11 @@
           "limitUp": false,
           "luw": 5,
           "luwd": [
+            "12/3",
             "12/2",
             "12/1",
             "11/30",
-            "11/27",
-            "11/26"
+            "11/27"
           ]
         }
       ],
