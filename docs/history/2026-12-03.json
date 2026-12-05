@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-05T03:02:59.292Z",
+  "updatedAt": "2026-12-05T04:01:31.722Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNWGF1U1JNV3lxTHdzbEpmSTBmN0lKbmlHNGZCd3RVTnlpTG83SDhFTjdoLWtwekN5MWRrWlJzeVJGWlZlMkJzMkROMGw3d3dwbWJYbUFmYzhVWWQ4ZmVvbFh2Wlc1UG5OUXFXZ1RsMUNrWXNaeXpPSTBhVFpqRlhITzRJZE42UEtB",
@@ -22,7 +22,15 @@
           "name": "驊宏資",
           "point": "紅燈高掛漲停",
           "limitUp": true,
-          "pct": 10
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/4",
+            "12/3",
+            "12/2",
+            "12/1",
+            "11/30"
+          ]
         },
         {
           "symbol": "6751",
@@ -36,7 +44,15 @@
           "name": "全景軟體",
           "point": "紅燈高掛漲停",
           "limitUp": true,
-          "pct": 9.6
+          "pct": 9.6,
+          "luw": 5,
+          "luwd": [
+            "12/4",
+            "12/3",
+            "12/2",
+            "12/1",
+            "11/30"
+          ]
         },
         {
           "symbol": "2468",
@@ -45,7 +61,11 @@
           "status": "逼近新高",
           "dist": -8.2,
           "limitUp": true,
-          "pct": 9.9
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/3"
+          ]
         },
         {
           "symbol": "2471",
@@ -54,7 +74,12 @@
           "status": "創新高",
           "dist": 0,
           "limitUp": true,
-          "pct": 9.9
+          "pct": 9.9,
+          "luw": 2,
+          "luwd": [
+            "12/3",
+            "12/1"
+          ]
         },
         {
           "symbol": "6690",
@@ -63,7 +88,15 @@
           "status": "逼近新高",
           "dist": -0.8,
           "limitUp": true,
-          "pct": 9.9
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/4",
+            "12/3",
+            "12/2",
+            "12/1",
+            "11/30"
+          ]
         },
         {
           "symbol": "7765",
@@ -72,7 +105,13 @@
           "status": "逼近新高",
           "dist": -3.4,
           "limitUp": true,
-          "pct": 10
+          "pct": 10,
+          "luw": 3,
+          "luwd": [
+            "12/4",
+            "12/3",
+            "12/1"
+          ]
         },
         {
           "symbol": "2317",
@@ -107,14 +146,26 @@
           "name": "華新科",
           "point": "強拉漲停站穩月線",
           "limitUp": true,
-          "pct": 10
+          "pct": 10,
+          "luw": 3,
+          "luwd": [
+            "12/3",
+            "12/1",
+            "11/30"
+          ]
         },
         {
           "symbol": "3026",
           "name": "禾伸堂",
           "point": "迅速攻頂漲停",
           "limitUp": true,
-          "pct": 9.9
+          "pct": 9.9,
+          "luw": 3,
+          "luwd": [
+            "12/3",
+            "12/1",
+            "11/30"
+          ]
         },
         {
           "symbol": "6173",
@@ -128,7 +179,13 @@
           "name": "天二科技",
           "point": "盤中強鎖漲停",
           "limitUp": true,
-          "pct": 9.9
+          "pct": 9.9,
+          "luw": 3,
+          "luwd": [
+            "12/3",
+            "12/1",
+            "11/30"
+          ]
         },
         {
           "symbol": "2327",
@@ -152,7 +209,11 @@
           "symbol": "2472",
           "name": "立隆電",
           "point": "有3%至5%漲幅",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "11/30"
+          ]
         },
         {
           "symbol": "8043",
@@ -200,14 +261,25 @@
           "status": "創新高",
           "dist": 0,
           "limitUp": true,
-          "pct": 9.9
+          "pct": 9.9,
+          "luw": 3,
+          "luwd": [
+            "12/3",
+            "12/1",
+            "11/30"
+          ]
         },
         {
           "symbol": "2383",
           "name": "台光電",
           "point": "亮燈漲停",
           "limitUp": true,
-          "pct": 9.9
+          "pct": 9.9,
+          "luw": 2,
+          "luwd": [
+            "12/3",
+            "11/30"
+          ]
         },
         {
           "symbol": "3491",
@@ -228,14 +300,23 @@
           "name": "群電",
           "point": "半根以上漲幅",
           "limitUp": true,
-          "pct": 9.9
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/3"
+          ]
         },
         {
           "symbol": "3701",
           "name": "大眾控",
           "point": "半根以上漲幅",
           "limitUp": true,
-          "pct": 9.9
+          "pct": 9.9,
+          "luw": 2,
+          "luwd": [
+            "12/3",
+            "11/30"
+          ]
         },
         {
           "symbol": "6152",
@@ -248,7 +329,14 @@
           "name": "高力",
           "point": "半根以上漲幅",
           "limitUp": true,
-          "pct": 9.8
+          "pct": 9.8,
+          "luw": 4,
+          "luwd": [
+            "12/3",
+            "12/2",
+            "12/1",
+            "11/30"
+          ]
         },
         {
           "symbol": "3017",
@@ -260,7 +348,11 @@
           "symbol": "2312",
           "name": "金寶",
           "point": "半根以上漲幅",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/4"
+          ]
         },
         {
           "symbol": "6672",
@@ -317,7 +409,12 @@
           "symbol": "1802",
           "name": "台玻",
           "point": "大漲約半根停板",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/1",
+            "11/30"
+          ]
         },
         {
           "symbol": "1815",
