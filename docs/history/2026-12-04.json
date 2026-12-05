@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T19:26:19.776Z",
+  "updatedAt": "2026-12-05T03:02:59.292Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxPcDZkNnFsVDRDX1JjZ2tpQUNNTnNJcldMV1pqSkpEWlVjbGZpM214dEJDNXBIdkRrQnFIdUppVEJLWXlzX2E3NHBPRUFTb3RSMmpQcG9lRWNKUjhhdWNaT3VlOXpJdnp6dGdPUmE3c2dxaVpzSHByX1hvUTYyV1BaaWJuMGJ6VGpM",
@@ -28,11 +28,7 @@
           "symbol": "3711",
           "name": "日月光投控",
           "point": "外資點名首選",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "11/30"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "6415",
@@ -78,15 +74,7 @@
           "name": "立端",
           "point": "強鎖紅燈",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/4",
-            "12/3",
-            "12/2",
-            "12/1",
-            "11/30"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "4563",
@@ -98,33 +86,19 @@
           "symbol": "4576",
           "name": "大銀微系統",
           "point": "一度攻頂波段高",
-          "limitUp": false,
-          "luw": 2,
-          "luwd": [
-            "12/1",
-            "11/30"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "2049",
           "name": "上銀",
           "point": "逆勢走高站穩300",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "11/30"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "2464",
           "name": "盟立",
           "point": "逆勢走高",
-          "limitUp": false,
-          "luw": 2,
-          "luwd": [
-            "12/1",
-            "11/30"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "4583",
@@ -136,11 +110,7 @@
           "symbol": "2359",
           "name": "所羅門",
           "point": "逆勢走高",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "11/30"
-          ]
+          "limitUp": false
         }
       ],
       "background": "黃仁勳現身GTC大會及特斯拉、三星積極布局人形機器人，加上中國無預警管制出口帶來轉單利多，機器人產業迎來需求增溫。",
@@ -162,33 +132,19 @@
           "symbol": "1802",
           "name": "台玻",
           "point": "玻纖布三雄回檔",
-          "limitUp": false,
-          "luw": 2,
-          "luwd": [
-            "12/1",
-            "11/30"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "2383",
           "name": "台光電",
           "point": "攻上反彈新高價",
-          "limitUp": false,
-          "luw": 2,
-          "luwd": [
-            "12/3",
-            "11/30"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "6213",
           "name": "聯茂",
           "point": "接獲低軌衛星連拉漲停",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "12/3"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "6672",
@@ -224,12 +180,7 @@
           "symbol": "2313",
           "name": "華通",
           "point": "SpaceX概念股拉回",
-          "limitUp": false,
-          "luw": 2,
-          "luwd": [
-            "12/1",
-            "11/30"
-          ]
+          "limitUp": false
         }
       ],
       "background": "AI需求帶動CCL與玻纖布等PCB上游原料升溫，受惠衛星題材與產品調漲，產業重返多頭循環。",
@@ -257,15 +208,7 @@
           "name": "力旺",
           "point": "同步跳空亮燈漲停",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/4",
-            "12/3",
-            "12/2",
-            "12/1",
-            "11/30"
-          ]
+          "pct": 10
         },
         {
           "symbol": "3491",
@@ -277,13 +220,7 @@
           "symbol": "6442",
           "name": "光聖",
           "point": "盤中大跌約5%",
-          "limitUp": false,
-          "luw": 3,
-          "luwd": [
-            "12/3",
-            "12/1",
-            "11/30"
-          ]
+          "limitUp": false
         }
       ],
       "background": "台股千金高價股強弱分歧，受AI伺服器及周邊晶片需求強勁帶動，資金在指標個股間快速輪動。",
@@ -305,27 +242,14 @@
           "name": "立端",
           "point": "資安需求點火飆漲停",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/4",
-            "12/3",
-            "12/2",
-            "12/1",
-            "11/30"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "6416",
           "name": "瑞祺電通",
           "point": "網安需求帶動飆漲停",
           "limitUp": true,
-          "pct": 9.8,
-          "luw": 2,
-          "luwd": [
-            "12/4",
-            "12/1"
-          ]
+          "pct": 9.8
         }
       ],
       "background": "受惠資安需求升溫與AI邊緣應用擴張，加上網安硬體換機潮及美系CSP大廠專案發酵，推升相關網通廠營運。",
