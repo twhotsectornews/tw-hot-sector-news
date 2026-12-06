@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-06T03:02:34.455Z",
+  "updatedAt": "2026-12-06T04:02:58.780Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxPcDZkNnFsVDRDX1JjZ2tpQUNNTnNJcldMV1pqSkpEWlVjbGZpM214dEJDNXBIdkRrQnFIdUppVEJLWXlzX2E3NHBPRUFTb3RSMmpQcG9lRWNKUjhhdWNaT3VlOXpJdnp6dGdPUmE3c2dxaVpzSHByX1hvUTYyV1BaaWJuMGJ6VGpM",
@@ -66,6 +66,62 @@
       ]
     },
     {
+      "gid": "CBMiiAFBVV95cUxNSko3bVo3ZldKN0RuYWZpUXUzUDd0WFZ3bm10YWtXRFdLZXFOamRKYUNrZl9vSWZrN2hmUGVkdkNCM0dLTzVyQkR4dVp4VmFaTzM1NWVZN0xwLS1Mb1ZjSjNoUUFnRHQzSGpma201X0FtQjQxenNNV2ozOGFaVWFxLTdteFB6bEVk",
+      "tkey": "熱門族群AI晶片供不應求到2028！外資點名台積電、聯發科四大首選",
+      "title": "《熱門族群》AI晶片供不應求到2028！外資點名台積電、聯發科四大首選 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6380316001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Fri, 04 Dec 2026 05:09:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "外資首選買進",
+          "status": "高檔修正",
+          "dist": -12.7
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "point": "列為重點買進"
+        },
+        {
+          "symbol": "3711",
+          "name": "日月光投控",
+          "point": "外資首選",
+          "luw": 1,
+          "luwd": [
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "6415",
+          "name": "矽力*-KY",
+          "point": "外資首選"
+        },
+        {
+          "symbol": "2303",
+          "name": "聯電",
+          "point": "營運展望偏弱"
+        },
+        {
+          "symbol": "6488",
+          "name": "環球晶",
+          "point": "展望相對疲弱"
+        },
+        {
+          "symbol": "5274",
+          "name": "信驊",
+          "point": "遭到降至中立"
+        }
+      ],
+      "background": "雲端AI需求強勁且供不應求延續至2028年，台積電與先進封裝技術帶動整體半導體產業向上循環。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxPa3lJV3FCM19QU2ZkeXIxZkFibEpjdlBrX25mQ2JZN3JReXJ6QktPRGR4ellUWVlFbllPWjNlVDFmZEExVkJySmhHUDEtaFMyVmFBclVya09ydmZWeTZwbS1lYUM1M3FoY2ZYdHA2WVBFNmxYTFBpbW9oUDN4RUt3UGNGOUdVUlhK",
       "tkey": "熱門族群機器人抗震！大銀微帶隊2檔逆攻頂",
       "title": "《熱門族群》機器人抗震！大銀微帶隊 2檔逆攻頂 - 富聯網",
@@ -77,8 +133,6 @@
           "symbol": "6245",
           "name": "立端",
           "point": "強鎖紅燈",
-          "limitUp": true,
-          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/4",
@@ -91,14 +145,12 @@
         {
           "symbol": "4563",
           "name": "百德",
-          "point": "強鎖紅燈",
-          "limitUp": false
+          "point": "強鎖紅燈"
         },
         {
           "symbol": "4576",
           "name": "大銀微系統",
-          "point": "一度攻頂波段高",
-          "limitUp": false,
+          "point": "一度攻頂",
           "luw": 2,
           "luwd": [
             "12/1",
@@ -108,8 +160,7 @@
         {
           "symbol": "2049",
           "name": "上銀",
-          "point": "逆勢走高站穩300",
-          "limitUp": false,
+          "point": "逆勢走高",
           "luw": 1,
           "luwd": [
             "11/30"
@@ -119,7 +170,6 @@
           "symbol": "2464",
           "name": "盟立",
           "point": "逆勢走高",
-          "limitUp": false,
           "luw": 2,
           "luwd": [
             "12/1",
@@ -129,21 +179,19 @@
         {
           "symbol": "4583",
           "name": "台灣精銳",
-          "point": "逆勢走高",
-          "limitUp": false
+          "point": "逆勢走高"
         },
         {
           "symbol": "2359",
           "name": "所羅門",
           "point": "逆勢走高",
-          "limitUp": false,
           "luw": 1,
           "luwd": [
             "11/30"
           ]
         }
       ],
-      "background": "黃仁勳現身GTC大會及特斯拉、三星積極布局人形機器人，加上中國無預警管制出口帶來轉單利多，機器人產業迎來需求增溫。",
+      "background": "特斯拉與三星等國際大廠推動人形機器人量產，加上黃仁勳GTC大會與大陸管制出口帶動轉單，機器人供應鏈需求強勁。",
       "themeTags": [
         "需求驅動",
         "國際大廠",
