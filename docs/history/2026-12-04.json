@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-06T04:02:58.780Z",
+  "updatedAt": "2026-12-06T05:01:53.579Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxPcDZkNnFsVDRDX1JjZ2tpQUNNTnNJcldMV1pqSkpEWlVjbGZpM214dEJDNXBIdkRrQnFIdUppVEJLWXlzX2E3NHBPRUFTb3RSMmpQcG9lRWNKUjhhdWNaT3VlOXpJdnp6dGdPUmE3c2dxaVpzSHByX1hvUTYyV1BaaWJuMGJ6VGpM",
@@ -76,19 +76,19 @@
         {
           "symbol": "2330",
           "name": "台積電",
-          "point": "外資首選買進",
+          "point": "1.4奈米設備投資超預期",
           "status": "高檔修正",
           "dist": -12.7
         },
         {
           "symbol": "2454",
           "name": "聯發科",
-          "point": "列為重點買進"
+          "point": "受惠英特爾封裝，TPU出貨旺"
         },
         {
           "symbol": "3711",
           "name": "日月光投控",
-          "point": "外資首選",
+          "point": "獲外資列為首選買進",
           "luw": 1,
           "luwd": [
             "11/30"
@@ -97,27 +97,28 @@
         {
           "symbol": "6415",
           "name": "矽力*-KY",
-          "point": "外資首選"
+          "point": "獲外資點名為首選個股"
         },
         {
           "symbol": "2303",
           "name": "聯電",
-          "point": "營運展望偏弱"
+          "point": "2027年營運展望相對疲弱"
         },
         {
           "symbol": "6488",
           "name": "環球晶",
-          "point": "展望相對疲弱"
+          "point": "2027年營運展望相對疲弱"
         },
         {
           "symbol": "5274",
           "name": "信驊",
-          "point": "遭到降至中立"
+          "point": "BMC恐過度建置遭降評"
         }
       ],
-      "background": "雲端AI需求強勁且供不應求延續至2028年，台積電與先進封裝技術帶動整體半導體產業向上循環。",
+      "background": "雲端AI晶片需求強勁至2028年，國際大廠如輝達與超微持續推升先進製程與先進封裝需求，帶動半導體供應鏈景氣熱絡。",
       "themeTags": [
         "需求驅動",
+        "國際大廠",
         "循環位置"
       ]
     },

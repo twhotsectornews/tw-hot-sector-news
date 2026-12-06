@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-06T12:02:58.782+08:00",
-  "generatedAt": "2026-12-06T04:02:58.782Z",
+  "asOf": "2026-12-06T13:01:53.582+08:00",
+  "generatedAt": "2026-12-06T05:01:53.582Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -110,7 +110,8 @@
       "mentions": 3,
       "status": "創新高",
       "dist": 0,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 10,
       "luw": 5,
       "luwd": [
         "12/4",
@@ -260,8 +261,7 @@
       "mentions": 2,
       "status": "逼近新高",
       "dist": -3.2,
-      "limitUp": true,
-      "pct": 9.9,
+      "limitUp": false,
       "luw": 2,
       "luwd": [
         "12/3",
@@ -493,7 +493,8 @@
           "point": "週漲幅46%最強",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/4",
@@ -509,7 +510,8 @@
           "point": "漲逾30%",
           "status": "逼近新高",
           "dist": -5.5,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.8,
           "luw": 3,
           "luwd": [
             "12/4",
@@ -529,8 +531,7 @@
           "point": "漲逾30%",
           "status": "逼近新高",
           "dist": -3.2,
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 2,
           "luwd": [
             "12/3",
@@ -541,7 +542,8 @@
           "symbol": "6811",
           "name": "宏碁資訊",
           "point": "拼明年雙位數成長",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/4",
