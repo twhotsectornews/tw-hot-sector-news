@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-06",
+  "updatedAt": "2026-12-06T17:47:54.510Z",
+  "news": [
+    {
+      "gid": "CBMiWkFVX3lxTE1JWi1ZSEN4SjdEZ25QeDBQRHRpX0cwSXFqdmlpaXd4Z25XdkNhbmFkUExWbGNLMmdsSVY0SFVJcWw5NVRWRy1GRlVRUDlRODhPRy1qUTMtcklXQQ",
+      "tkey": "熱門族群銅箔基板漲價一波波破除降規與砍單傳言-尋夢新聞",
+      "title": "熱門族群》銅箔基板漲價一波波破除降規與砍單傳言- 尋夢新聞 - 尋夢園聊天室",
+      "url": "https://ek21.com/news/article/05d1784f84f85760",
+      "source": "尋夢園聊天室",
+      "pubDate": "Sat, 05 Dec 2026 23:37:50 GMT",
+      "stocks": [],
+      "background": "AI伺服器與網通新應用帶動高階銅箔基板需求強勁，破除降規與砍單傳言並帶動價格調漲。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    },
+    {
+      "gid": "CBMiWkFVX3lxTFBpVTFXUF8xTWo2V0RmalFSM0Z4YVFxSi0ycTI4cnh3R3d5WkItMExxVmNNc1NyajlYMVhoQjIydkNCOTFlZG8wWDl6NGkwSGtEeFc0aG9zVzF6QQ",
+      "tkey": "熱門族群買盤轉進軟體族群資安題材最吃香-尋夢新聞",
+      "title": "熱門族群》買盤轉進軟體族群資安題材最吃香- 尋夢新聞 - 尋夢園聊天室",
+      "url": "https://ek21.com/news/article/5b7b6a7360fcea47",
+      "source": "尋夢園聊天室",
+      "pubDate": "Sat, 05 Dec 2026 23:37:45 GMT",
+      "stocks": [],
+      "background": "資安與軟體族群受惠企業強化數位防護與AI基礎建設，買盤轉進推升整體交投熱絡。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    },
+    {
+      "gid": "CBMiX0FVX3lxTE5UcmlqdENmVmJLM1VJLXVoNVQyVm9fbF9iaVBvVUNjM3RaR3hQclZEMGUtS2E2cTQ2WUxqMXR6UTFjZVZGcWd2aVdVUmdxWUVqMjZXYzJHZ25VUVRqMnVJ0gFkQVVfeXFMUG50WkEzNm9ISF9JazJVaDJfU3ZDOHpVTTd1SkR5R1lXdVdqeFU5VXNNSlRJSldSMHJhU2dzNWxiNzZRY2t3R194Mzh2RERnUDJnbkROX1NJc0Z1dGwtVzdpeGlFZw",
+      "tkey": "熱門族群買盤轉進軟體族群資安題材最吃香",
+      "title": "熱門族群》買盤轉進軟體族群 資安題材最吃香 - 自由財經",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5663865",
+      "source": "自由財經",
+      "pubDate": "Sat, 05 Dec 2026 23:05:00 GMT",
+      "stocks": [
+        {
+          "symbol": "6690",
+          "name": "安碁資訊",
+          "point": "週漲幅46%最強",
+          "status": "創新高",
+          "dist": 0,
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/4",
+            "12/3",
+            "12/2",
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "3029",
+          "name": "零壹",
+          "point": "漲逾30%",
+          "status": "逼近新高",
+          "dist": -5.5,
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 3,
+          "luwd": [
+            "12/4",
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "6697",
+          "name": "東捷資訊",
+          "point": "漲逾30%",
+          "limitUp": false
+        },
+        {
+          "symbol": "2471",
+          "name": "資通",
+          "point": "漲逾30%",
+          "status": "逼近新高",
+          "dist": -3.2,
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/3",
+            "12/1"
+          ]
+        },
+        {
+          "symbol": "6811",
+          "name": "宏碁資訊",
+          "point": "拼明年雙位數成長",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/4",
+            "12/3",
+            "12/2",
+            "12/1",
+            "11/30"
+          ]
+        }
+      ],
+      "background": "AI強化駭客網攻技術使資安事故頻傳，企業積極強化雲端與資安等資訊基礎建設，帶動軟體與資服族群買盤追捧。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    },
+    {
+      "gid": "CBMiX0FVX3lxTFBETlpnSUEtb2hmbzg0UzVuQmFKR0RLd1pfZjBBZjEwbEhMdGJId2ZzUE9BSGRoRHVKNTFjTFdaZ0pCZVg2Vk5faTE5bmhlSTVkdk52YVFMVEk2SkdONm5V0gFkQVVfeXFMTXpnODhSQXVCZWxLYnJIcy1WMnUxdDhqMWl2eUJYVmkwdm12V0FSMmE1OV9MZzFRS3VOOGNjMTdIcUJmektfdF9OQVltVUdBclpqYXVVVlpZVktRdzI1YWU3ZmZiRg",
+      "tkey": "熱門族群銅箔基板漲價一波波破除降規與砍單傳言",
+      "title": "熱門族群》銅箔基板漲價一波波 破除降規與砍單傳言 - 自由財經",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5663373",
+      "source": "自由財經",
+      "pubDate": "Sat, 05 Dec 2026 23:00:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "point": "率先V轉向上",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/3",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "6213",
+          "name": "聯茂",
+          "point": "週漲幅達40.87%",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/3"
+          ]
+        },
+        {
+          "symbol": "6274",
+          "name": "台燿",
+          "point": "股價跟著進攻",
+          "limitUp": false
+        },
+        {
+          "symbol": "6672",
+          "name": "騰輝-KY",
+          "point": "成功站上季線",
+          "limitUp": false
+        }
+      ],
+      "background": "受AI伺服器與低軌衛星等強勁需求帶動，上游材料供需緊俏，高階銅箔基板持續供不應求並調漲價格。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    }
+  ]
+}
