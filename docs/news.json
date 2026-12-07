@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-07T12:04:46.618+08:00",
-  "generatedAt": "2026-12-07T04:04:46.618Z",
+  "asOf": "2026-12-07T13:06:08.144+08:00",
+  "generatedAt": "2026-12-07T05:06:08.144Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -118,7 +118,7 @@
         "12/5",
         "12/4"
       ],
-      "mentions": 6,
+      "mentions": 7,
       "limitUp": false
     },
     {
@@ -152,26 +152,6 @@
       "limitUp": false
     },
     {
-      "symbol": "6148",
-      "name": "驊宏資",
-      "days": 3,
-      "dates": [
-        "12/7",
-        "12/5",
-        "12/3"
-      ],
-      "mentions": 3,
-      "limitUp": false,
-      "luw": 5,
-      "luwd": [
-        "12/4",
-        "12/3",
-        "12/2",
-        "12/1",
-        "11/30"
-      ]
-    },
-    {
       "symbol": "6697",
       "name": "東捷資訊",
       "days": 3,
@@ -182,26 +162,6 @@
       ],
       "mentions": 3,
       "limitUp": false
-    },
-    {
-      "symbol": "3029",
-      "name": "零壹",
-      "days": 3,
-      "dates": [
-        "12/7",
-        "12/6",
-        "12/5"
-      ],
-      "mentions": 3,
-      "status": "逼近新高",
-      "dist": -5.1,
-      "limitUp": false,
-      "luw": 3,
-      "luwd": [
-        "12/4",
-        "12/1",
-        "11/30"
-      ]
     },
     {
       "symbol": "3529",
@@ -285,6 +245,17 @@
       "limitUp": false
     },
     {
+      "symbol": "2317",
+      "name": "鴻海",
+      "days": 2,
+      "dates": [
+        "12/7",
+        "12/3"
+      ],
+      "mentions": 4,
+      "limitUp": false
+    },
+    {
       "symbol": "3081",
       "name": "聯亞",
       "days": 2,
@@ -324,6 +295,17 @@
       ]
     },
     {
+      "symbol": "2327",
+      "name": "國巨",
+      "days": 2,
+      "dates": [
+        "12/7",
+        "12/3"
+      ],
+      "mentions": 3,
+      "limitUp": false
+    },
+    {
       "symbol": "3711",
       "name": "日月光投控",
       "days": 2,
@@ -339,15 +321,60 @@
       ]
     },
     {
-      "symbol": "2317",
-      "name": "鴻海",
+      "symbol": "3017",
+      "name": "奇鋐",
       "days": 2,
       "dates": [
         "12/7",
         "12/3"
       ],
-      "mentions": 3,
+      "mentions": 2,
       "limitUp": false
+    },
+    {
+      "symbol": "3533",
+      "name": "嘉澤",
+      "days": 2,
+      "dates": [
+        "12/7",
+        "12/3"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "3026",
+      "name": "禾伸堂",
+      "days": 2,
+      "dates": [
+        "12/7",
+        "12/3"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 3,
+      "luwd": [
+        "12/3",
+        "12/1",
+        "11/30"
+      ]
+    },
+    {
+      "symbol": "2492",
+      "name": "華新科",
+      "days": 2,
+      "dates": [
+        "12/7",
+        "12/3"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 3,
+      "luwd": [
+        "12/3",
+        "12/1",
+        "11/30"
+      ]
     },
     {
       "symbol": "6590",
@@ -418,65 +445,164 @@
       ],
       "mentions": 2,
       "limitUp": false
-    },
-    {
-      "symbol": "6811",
-      "name": "宏碁資訊",
-      "days": 2,
-      "dates": [
-        "12/7",
-        "12/6"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 5,
-      "luwd": [
-        "12/4",
-        "12/3",
-        "12/2",
-        "12/1",
-        "11/30"
-      ]
-    },
-    {
-      "symbol": "7714",
-      "name": "創泓科技",
-      "days": 2,
-      "dates": [
-        "12/7",
-        "12/5"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 5,
-      "luwd": [
-        "12/4",
-        "12/3",
-        "12/2",
-        "12/1",
-        "11/30"
-      ]
-    },
-    {
-      "symbol": "2471",
-      "name": "資通",
-      "days": 2,
-      "dates": [
-        "12/6",
-        "12/3"
-      ],
-      "mentions": 2,
-      "status": "逼近新高",
-      "dist": -3.2,
-      "limitUp": false,
-      "luw": 2,
-      "luwd": [
-        "12/3",
-        "12/1"
-      ]
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxQMGRRamdibF8yUlJnQ1dfQkVvcUpMaGgyV3RNbnFmV1owMDdKMFJzMjZxV0VVa0dfZXBKdE1yZFRrUG85dWhXY0cxMk1MN003TldNVGpOTEo0ZGlFQkJfVnBrN3Q5WmIzSk44U0oxbFNrM1pOTjFnMTV4QWxqY29sX25OMVIzX2Vo",
+      "tkey": "熱門族群輝達AI伺服器暫停出貨引殺機奇鋐、台達電一度跌停",
+      "title": "《熱門族群》輝達AI伺服器暫停出貨引殺機 奇鋐、台達電一度跌停 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6382539001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Mon, 07 Dec 2026 04:50:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2357",
+          "name": "華碩",
+          "point": "重訊闢謠營運正常",
+          "limitUp": false
+        },
+        {
+          "symbol": "2324",
+          "name": "仁寶",
+          "point": "駁斥暫停出貨傳言",
+          "limitUp": false
+        },
+        {
+          "symbol": "2317",
+          "name": "鴻海",
+          "point": "遭傳言波及臉黑",
+          "limitUp": false
+        },
+        {
+          "symbol": "2382",
+          "name": "廣達",
+          "point": "伺服器概念股受波及",
+          "limitUp": false
+        },
+        {
+          "symbol": "3231",
+          "name": "緯創",
+          "point": "伺服器概念股受波及",
+          "limitUp": false
+        },
+        {
+          "symbol": "6669",
+          "name": "緯穎",
+          "point": "伺服器概念股受波及",
+          "limitUp": false
+        },
+        {
+          "symbol": "2376",
+          "name": "技嘉",
+          "point": "伺服器概念股受波及",
+          "limitUp": false
+        },
+        {
+          "symbol": "3017",
+          "name": "奇鋐",
+          "point": "盤中一度觸及跌停",
+          "limitUp": false
+        },
+        {
+          "symbol": "3324",
+          "name": "雙鴻",
+          "point": "伺服器概念股受波及",
+          "limitUp": false
+        },
+        {
+          "symbol": "2308",
+          "name": "台達電",
+          "point": "法說會前一度跌停",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/3"
+          ]
+        },
+        {
+          "symbol": "2059",
+          "name": "川湖",
+          "point": "伺服器概念股受波及",
+          "limitUp": false
+        },
+        {
+          "symbol": "8210",
+          "name": "勤誠",
+          "point": "伺服器概念股受波及",
+          "limitUp": false
+        },
+        {
+          "symbol": "6584",
+          "name": "南俊國際",
+          "point": "伺服器概念股受波及",
+          "limitUp": false
+        },
+        {
+          "symbol": "3533",
+          "name": "嘉澤",
+          "point": "伺服器概念股受波及",
+          "limitUp": false
+        },
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "伺服器供應鏈受波及",
+          "limitUp": false
+        }
+      ],
+      "background": "美國收緊晶片出口管制引發市場傳言，輝達要求台廠暫停先進AI伺服器出貨，引發概念股盤中殺機與供應鏈震盪。",
+      "themeTags": [
+        "政策關稅",
+        "需求驅動"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxOZ1AtOE1nZGk5S0ZRS2puQl9saFB0aDVIajJHWngxVjNpb0Q3Q0t1NThUVWdSN3FDbjhhaWdJSmZvczQ2cV9tSmFJaUV5cDhxc1VrR1FwaDRURWV3cGhTTkZ2TFhERndOa2dENjRiel9WWHRwRTJqR1kyRm5ZREpkRGlua0t3NV83",
+      "tkey": "熱門族群MLCC喊利多也沒用禾伸堂跌停、被動元件齊挫",
+      "title": "《熱門族群》MLCC喊利多也沒用 禾伸堂跌停、被動元件齊挫 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6382528001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Mon, 07 Dec 2026 04:35:00 GMT",
+      "stocks": [
+        {
+          "symbol": "3026",
+          "name": "禾伸堂",
+          "point": "獲利回吐早早跌停",
+          "limitUp": false,
+          "luw": 3,
+          "luwd": [
+            "12/3",
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "2327",
+          "name": "國巨",
+          "point": "大廠調漲通用型報價",
+          "limitUp": false
+        },
+        {
+          "symbol": "2492",
+          "name": "華新科",
+          "point": "加入調漲MLCC行列",
+          "limitUp": false,
+          "luw": 3,
+          "luwd": [
+            "12/3",
+            "12/1",
+            "11/30"
+          ]
+        }
+      ],
+      "background": "AI需求帶動高階被動元件產能吃緊，MLCC漲價潮由日廠三星引爆並外溢至通用型產品，台廠迎來賣方市場與漲價效應。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠",
+        "循環位置"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxOUHhob19VX2dJWmE1aXNlMTduVWtHbUtRa2hHVXM3bFNtZUxEVFNFNnUxTy1QbGJwckFtVy1FTE1XX0lLbFhzUmhha1NqTy1wVnlQa2xYTGJUX0lkNDlMdmxCVktkUmZNQ3FTcEFzRHdUMHh5ZHB1cWdHU3U0X0JENTlZVU9nZ0k1",
       "tkey": "熱門族群資安股大玩紅綠燈！3檔飛天、南下載客該撿？",
