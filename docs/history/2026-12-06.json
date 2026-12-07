@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-07T06:02:51.087Z",
+  "updatedAt": "2026-12-07T09:41:09.679Z",
   "news": [
     {
       "gid": "CBMiWkFVX3lxTE1JWi1ZSEN4SjdEZ25QeDBQRHRpX0cwSXFqdmlpaXd4Z25XdkNhbmFkUExWbGNLMmdsSVY0SFVJcWw5NVRWRy1GRlVRUDlRODhPRy1qUTMtcklXQQ",
@@ -43,15 +43,7 @@
           "status": "創新高",
           "dist": 0,
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/4",
-            "12/3",
-            "12/2",
-            "12/1",
-            "11/30"
-          ]
+          "pct": 10
         },
         {
           "symbol": "3029",
@@ -92,15 +84,7 @@
           "name": "宏碁資訊",
           "point": "拼明年雙位數成長",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/4",
-            "12/3",
-            "12/2",
-            "12/1",
-            "11/30"
-          ]
+          "pct": 9.9
         }
       ],
       "background": "AI強化駭客網攻技術使資安事故頻傳，企業積極強化雲端與資安等資訊基礎建設，帶動軟體與資服族群買盤追捧。",
