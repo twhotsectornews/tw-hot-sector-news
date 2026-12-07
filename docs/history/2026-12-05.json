@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-07T05:06:08.141Z",
+  "updatedAt": "2026-12-07T06:02:51.088Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNajl3QS1JRUY4NVB1VktuZjJWZ0hJaGROUHc1ZHdvX2NIVkV1NWhHMVUzLVR4Z3B3dHlTQ1h5OFRGRGlycU04Y3hzd3ZMTFlDY2dqaXV2VElmOGU4OGpVTndSc3BXNzNfZWpkWGM3ei1jMEJaaGdmN0JtOFRYd1hoUGdabjZCSHRr",
@@ -13,9 +13,9 @@
         {
           "symbol": "6690",
           "name": "安碁資訊",
-          "point": "資安事件頻傳亮燈漲停",
+          "point": "亮燈漲停，營收創新高",
           "status": "逼近新高",
-          "dist": -0.8,
+          "dist": -1.9,
           "luw": 5,
           "luwd": [
             "12/4",
@@ -28,7 +28,7 @@
         {
           "symbol": "6590",
           "name": "普鴻",
-          "point": "深耕金融資安亮燈漲停",
+          "point": "亮燈漲停，深耕金融資安",
           "status": "創新高",
           "dist": 0,
           "luw": 5,
@@ -43,7 +43,7 @@
         {
           "symbol": "7714",
           "name": "創泓科技",
-          "point": "布局後量子資安強勢",
+          "point": "亮燈漲停，布局後量子密碼",
           "luw": 5,
           "luwd": [
             "12/4",
@@ -55,8 +55,8 @@
         },
         {
           "symbol": "7823",
-          "name": "奧義賽博-KY",
-          "point": "AI資安技術亮燈漲停",
+          "name": "奧義賽博-KY創",
+          "point": "亮燈漲停，AI資安防禦",
           "luw": 2,
           "luwd": [
             "12/4",
@@ -64,7 +64,7 @@
           ]
         }
       ],
-      "background": "AI加速駭客攻擊，加上美國科技巨頭呼籲加速後量子密碼（PQC）遷移，雙重題材推升企業資安防禦與系統升級需求。",
+      "background": "AI技術加速駭客攻擊，加上美國八大科技巨頭呼籲加速PQC遷移，帶動企業與金融資安需求升溫，產業迎來結構性成長。",
       "themeTags": [
         "需求驅動",
         "國際大廠"
@@ -120,7 +120,7 @@
         {
           "symbol": "2383",
           "name": "台光電",
-          "point": "11月營收倍增創高",
+          "point": "11月營收倍增且創單月新高",
           "luw": 2,
           "luwd": [
             "12/3",
@@ -130,22 +130,22 @@
         {
           "symbol": "6274",
           "name": "台燿",
-          "point": "受惠高速交換器升級"
+          "point": "11月營收倍增，受惠高速交換器"
         },
         {
           "symbol": "6213",
           "name": "聯茂",
-          "point": "切入伺服器換代商機",
+          "point": "11月營收倍增且創單月新高",
           "luw": 1,
           "luwd": [
             "12/3"
           ]
         }
       ],
-      "background": "AI伺服器與高速交換器升級帶動高階銅箔基板（CCL）需求爆發，國際大廠輝達與谷歌平台轉換推升板材規格與價值。",
+      "background": "AI伺服器與高速交換器強勁需求帶動高階銅箔基板規格升級，輝達與谷歌等國際大廠平台擴大採用，推升供應鏈出貨動能。",
       "themeTags": [
         "需求驅動",
-        "循環位置"
+        "國際大廠"
       ]
     },
     {
@@ -164,10 +164,10 @@
         {
           "symbol": "2454",
           "name": "聯發科",
-          "point": "受惠先進封裝多元化"
+          "point": "受惠封裝供應鏈多元化"
         }
       ],
-      "background": "AI晶片效能與傳輸需求推升先進封裝大型化，英特爾EMIB-T與台積電CoWoS形成競爭，提升ASIC晶片廠供應鏈韌性。",
+      "background": "AI晶片算力與傳輸需求推升先進封裝大型化，英特爾急起直追推出EMIB-T面板級封裝，與台積電CoWoS爭奪市占。",
       "themeTags": [
         "需求驅動",
         "國際大廠"

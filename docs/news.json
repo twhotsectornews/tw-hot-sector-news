@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-07T13:06:08.144+08:00",
-  "generatedAt": "2026-12-07T05:06:08.144Z",
+  "asOf": "2026-12-07T14:02:51.091+08:00",
+  "generatedAt": "2026-12-07T06:02:51.091Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -68,7 +68,8 @@
       "mentions": 4,
       "status": "逼近新高",
       "dist": -1.8,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 10,
       "luw": 5,
       "luwd": [
         "12/4",
@@ -173,7 +174,8 @@
         "12/1"
       ],
       "mentions": 3,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 10,
       "luw": 5,
       "luwd": [
         "12/4",
@@ -387,7 +389,8 @@
       "mentions": 2,
       "status": "創新高",
       "dist": 0,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.6,
       "luw": 5,
       "luwd": [
         "12/4",
@@ -406,7 +409,8 @@
         "12/3"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.6,
       "luw": 5,
       "luwd": [
         "12/4",
@@ -633,7 +637,8 @@
           "point": "亮燈攻頂改寫天價",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.6,
           "luw": 5,
           "luwd": [
             "12/4",
@@ -647,7 +652,8 @@
           "symbol": "8272",
           "name": "全景軟體",
           "point": "亮燈攻頂",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.6,
           "luw": 5,
           "luwd": [
             "12/4",
@@ -673,7 +679,8 @@
           "point": "亮燈攻頂改寫天價",
           "status": "逼近新高",
           "dist": -1.8,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/4",
@@ -687,7 +694,8 @@
           "symbol": "6865",
           "name": "偉康科技",
           "point": "亮燈攻頂",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/4",
@@ -721,7 +729,8 @@
           "symbol": "6148",
           "name": "驊宏資",
           "point": "摜至跌停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/4",
@@ -747,7 +756,8 @@
           "symbol": "6811",
           "name": "宏碁資訊",
           "point": "摜至跌停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/4",
@@ -793,7 +803,8 @@
           "symbol": "7714",
           "name": "創泓科技",
           "point": "展現抗跌力道",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.8,
           "luw": 5,
           "luwd": [
             "12/4",
@@ -846,7 +857,8 @@
           "symbol": "3529",
           "name": "力旺",
           "point": "資安題材逆勢漲停鎖住",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/4",
