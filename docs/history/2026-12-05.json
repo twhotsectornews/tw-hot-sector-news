@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-07T03:03:29.406Z",
+  "updatedAt": "2026-12-07T04:04:46.615Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNajl3QS1JRUY4NVB1VktuZjJWZ0hJaGROUHc1ZHdvX2NIVkV1NWhHMVUzLVR4Z3B3dHlTQ1h5OFRGRGlycU04Y3hzd3ZMTFlDY2dqaXV2VElmOGU4OGpVTndSc3BXNzNfZWpkWGM3ei1jMEJaaGdmN0JtOFRYd1hoUGdabjZCSHRr",
@@ -13,9 +13,9 @@
         {
           "symbol": "6690",
           "name": "安碁資訊",
-          "point": "資安事件頻傳帶動營收",
-          "status": "創新高",
-          "dist": 0,
+          "point": "亮燈漲停",
+          "status": "逼近新高",
+          "dist": -1.8,
           "luw": 5,
           "luwd": [
             "12/4",
@@ -28,7 +28,7 @@
         {
           "symbol": "6590",
           "name": "普鴻",
-          "point": "PQC演算法通過NIST驗證",
+          "point": "亮燈漲停",
           "status": "創新高",
           "dist": 0,
           "luw": 5,
@@ -43,7 +43,7 @@
         {
           "symbol": "7714",
           "name": "創泓科技",
-          "point": "布局後量子資安市場",
+          "point": "亮燈漲停",
           "luw": 5,
           "luwd": [
             "12/4",
@@ -55,19 +55,45 @@
         },
         {
           "symbol": "7823",
-          "name": "奧義賽博-KY",
-          "point": "AI資安技術自動化防禦",
+          "name": "奧義賽博-KY創",
+          "point": "亮燈漲停",
           "luw": 2,
           "luwd": [
             "12/4",
             "12/3"
           ]
+        },
+        {
+          "symbol": "3029",
+          "name": "零壹",
+          "point": "看好成長動能",
+          "status": "逼近新高",
+          "dist": -5.1,
+          "luw": 3,
+          "luwd": [
+            "12/4",
+            "12/1",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "6148",
+          "name": "驊宏資",
+          "point": "資安專案出貨",
+          "luw": 5,
+          "luwd": [
+            "12/4",
+            "12/3",
+            "12/2",
+            "12/1",
+            "11/30"
+          ]
         }
       ],
-      "background": "AI 加速駭客攻擊頻率與規模，加上美國科技巨頭呼籲加速後量子密碼遷移，帶動企業資安防禦與升級需求。",
+      "background": "AI技術降低攻擊門檻及美國科技巨頭推動後量子密碼遷移，加上金管會強化金融監管，推升企業資安需求。",
       "themeTags": [
         "需求驅動",
-        "國際大廠"
+        "政策關稅"
       ]
     },
     {
@@ -110,6 +136,45 @@
       ]
     },
     {
+      "gid": "CBMiiAFBVV95cUxOUmdlbm9ncks4WjBScnF2U2l1aVQ3aS1tVzJEdVhkdnNnY1VTa0F4RHF4NzdSeUN2Rzl4bThVNENiTWh6ZFJOVUxCc1lHU29fQWJVSHlDZUhhbVhRYW5TQU1IQlczRmNVRnlLSUFBME9iM3Y2QW5qamVtcnd6emI2UFhQdzN3eDNy",
+      "tkey": "熱門族群CCL三雄11月業績翻倍增長",
+      "title": "《熱門族群》CCL三雄 11月業績翻倍增長 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6381226001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Sat, 05 Dec 2026 08:57:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "point": "營收倍增創新高",
+          "luw": 2,
+          "luwd": [
+            "12/3",
+            "11/30"
+          ]
+        },
+        {
+          "symbol": "6274",
+          "name": "台燿",
+          "point": "受惠高速交換器"
+        },
+        {
+          "symbol": "6213",
+          "name": "聯茂",
+          "point": "營收倍增創新高",
+          "luw": 1,
+          "luwd": [
+            "12/3"
+          ]
+        }
+      ],
+      "background": "AI伺服器與高速交換器升級帶動高階銅箔基板（CCL）需求與規格提升，供應鏈出貨動能強勁。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxOWGlYMjJzN3AzOVdhTmROQkRCV2RXaVcySE5lUkZqTG1JZWJjT24yOHhUUk5YZENRbUZ3VjllZmhXNzdpMXFuYkxvUDVhekJwRVAyMmJyV01PdkRyUm9FenNVZTZVV3pneGlld2VtOHhRekdtVFFXem5UaHRxMW9KREdtOGNSWTZn",
       "tkey": "熱門族群先進封裝多元化聯發科受惠",
       "title": "《熱門族群》先進封裝多元化 聯發科受惠 - 富聯網",
@@ -131,6 +196,31 @@
         }
       ],
       "background": "AI 晶片運算效能需求攀升推動封裝大型化，英特爾全面拉長先進封裝戰線並與台積電 CoWoS 正面交鋒，台系 ASIC 業者受惠。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
+    {
+      "gid": "CBMikgFBVV95cUxNakxlMUwzT3NXWVFvMm5WdDFXVVl3ekQ1NXAyWnVYVnd1U2Z4UkhmRVdGZ0xSTFM5SjRWdlZMV1E1clROMU1QdXlzUWdIVUFuOHI5akotQ3FQVXhNX0lZUTlleFR3d1hPSy02QmNKYlhRTVhLamdja2RweTFsdU45cTl1WkJ2RnhGOG5XSnNpcW13Zw",
+      "tkey": "熱門族群先進封裝多元化聯發科受惠",
+      "title": "《熱門族群》先進封裝多元化 聯發科受惠 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?sn=6381115001&pu=News_0002_2",
+      "source": "富聯網",
+      "pubDate": "Sat, 05 Dec 2026 07:15:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "正面交鋒CoWoS"
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "point": "受惠封裝多元化"
+        }
+      ],
+      "background": "AI晶片效能與傳輸需求推升先進封裝大型化，英特爾擴大布局EMIB-T與台積電競爭，帶動ASIC供應鏈受惠。",
       "themeTags": [
         "需求驅動",
         "國際大廠"
