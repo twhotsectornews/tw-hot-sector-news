@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-08T12:05:01.882+08:00",
-  "generatedAt": "2026-12-08T04:05:01.882Z",
+  "asOf": "2026-12-08T13:05:30.303+08:00",
+  "generatedAt": "2026-12-08T05:05:30.303Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -107,6 +107,34 @@
       "limitUp": false
     },
     {
+      "symbol": "2359",
+      "name": "所羅門",
+      "days": 3,
+      "dates": [
+        "12/8",
+        "12/4",
+        "12/2"
+      ],
+      "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "4576",
+      "name": "大銀微系統",
+      "days": 3,
+      "dates": [
+        "12/8",
+        "12/4",
+        "12/2"
+      ],
+      "mentions": 3,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/1"
+      ]
+    },
+    {
       "symbol": "3491",
       "name": "昇達科",
       "days": 3,
@@ -199,8 +227,7 @@
       "mentions": 3,
       "status": "創新高",
       "dist": 0,
-      "limitUp": true,
-      "pct": 9.9,
+      "limitUp": false,
       "luw": 5,
       "luwd": [
         "12/7",
@@ -264,17 +291,6 @@
       "limitUp": false
     },
     {
-      "symbol": "2317",
-      "name": "鴻海",
-      "days": 2,
-      "dates": [
-        "12/7",
-        "12/3"
-      ],
-      "mentions": 4,
-      "limitUp": false
-    },
-    {
       "symbol": "6245",
       "name": "立端",
       "days": 2,
@@ -282,9 +298,9 @@
         "12/8",
         "12/4"
       ],
-      "mentions": 3,
+      "mentions": 4,
       "status": "逼近新高",
-      "dist": -3.8,
+      "dist": -6.8,
       "limitUp": false,
       "luw": 5,
       "luwd": [
@@ -294,6 +310,17 @@
         "12/2",
         "12/1"
       ]
+    },
+    {
+      "symbol": "2317",
+      "name": "鴻海",
+      "days": 2,
+      "dates": [
+        "12/7",
+        "12/3"
+      ],
+      "mentions": 4,
+      "limitUp": false
     },
     {
       "symbol": "2327",
@@ -317,7 +344,8 @@
       "mentions": 2,
       "status": "逼近新高",
       "dist": -8.9,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 9.9
     },
     {
       "symbol": "3701",
@@ -328,8 +356,7 @@
         "12/3"
       ],
       "mentions": 2,
-      "limitUp": true,
-      "pct": 9.9,
+      "limitUp": false,
       "luw": 1,
       "luwd": [
         "12/3"
@@ -418,31 +445,134 @@
         "12/3",
         "12/1"
       ]
-    },
-    {
-      "symbol": "6148",
-      "name": "驊宏資",
-      "days": 2,
-      "dates": [
-        "12/7",
-        "12/3"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "6811",
-      "name": "宏碁資訊",
-      "days": 2,
-      "dates": [
-        "12/7",
-        "12/6"
-      ],
-      "mentions": 2,
-      "limitUp": false
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxPd2xjT3RWS28zNzgzMFR2VUVNWmo1dGlZalFHNlNxLXNNVERHNFppcWFFT1F4MGNGN1U1QWxET3IyWTN5dDZNSGxYV01xVnlFN0tRYTl0SGRZSGNCTUVPenFzaEZJVndkbXc3SGZSR1Q1RkRLQmNlVUw0R0J1NDVhY2d5X2VFcmha",
+      "tkey": "熱門族群機器人滿血回歸！新漢、所羅門等7檔狂噴頂",
+      "title": "《熱門族群》機器人滿血回歸！新漢、所羅門等7檔狂噴頂 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6383935001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Tue, 08 Dec 2026 04:11:00 GMT",
+      "stocks": [
+        {
+          "symbol": "8234",
+          "name": "新漢",
+          "point": "機器人族群接力攻頂",
+          "limitUp": true,
+          "pct": 9.8
+        },
+        {
+          "symbol": "2395",
+          "name": "研華",
+          "point": "IPC龍頭營收創高",
+          "limitUp": false
+        },
+        {
+          "symbol": "6166",
+          "name": "凌華",
+          "point": "單月營收改寫新猷",
+          "limitUp": false
+        },
+        {
+          "symbol": "2359",
+          "name": "所羅門",
+          "point": "布局3D視覺亮燈攻頂",
+          "limitUp": false
+        },
+        {
+          "symbol": "6658",
+          "name": "聯策",
+          "point": "機器人族群狂噴頂",
+          "limitUp": false
+        },
+        {
+          "symbol": "2405",
+          "name": "輔信",
+          "point": "機器人族群強勢表態",
+          "limitUp": false
+        },
+        {
+          "symbol": "3022",
+          "name": "威強電",
+          "point": "IPC逆勢強漲",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 1,
+          "luwd": [
+            "12/3"
+          ]
+        },
+        {
+          "symbol": "2417",
+          "name": "圓剛",
+          "point": "群起攻之挺多方",
+          "limitUp": false
+        },
+        {
+          "symbol": "3498",
+          "name": "陽程",
+          "point": "機器人概念股上攻",
+          "limitUp": false
+        },
+        {
+          "symbol": "6188",
+          "name": "廣明",
+          "point": "機器人概念股走揚",
+          "limitUp": false
+        },
+        {
+          "symbol": "2374",
+          "name": "佳能",
+          "point": "機器人概念股表態",
+          "limitUp": false
+        },
+        {
+          "symbol": "4576",
+          "name": "大銀微系統",
+          "point": "漲多整理健康輪動",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/1"
+          ]
+        },
+        {
+          "symbol": "6245",
+          "name": "立端",
+          "point": "資安題材觸頂",
+          "status": "逼近新高",
+          "dist": -6.8,
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/7",
+            "12/4",
+            "12/3",
+            "12/2",
+            "12/1"
+          ]
+        },
+        {
+          "symbol": "3088",
+          "name": "艾訊",
+          "point": "IPC概念逆勢強漲",
+          "limitUp": false
+        },
+        {
+          "symbol": "6922",
+          "name": "宸曜",
+          "point": "法說登場漲多震盪",
+          "limitUp": false
+        }
+      ],
+      "background": "AI投資由基礎建設轉向實體AI與機器人應用，輝達與特斯拉看好商機，推升工業電腦與機器人族群需求。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxQRk92LVkzc2ZwaFYzbTlGMllCWlhIRkFVU2J2WTJpa21kWEpDSWJrVUpLY21iR1ZXeV9iRGlZTzNvcU1hV0g5cmpSNERvd1lUcVF3emtNRlhCVWVrWTNWQWR6RERxaEFvYnNub1dBNmJjNTNnN1ZENE1ic3ppWDg0dGVySS1fLTFS",
       "tkey": "熱門族群AI巨獸夢碎！低軌衛星照飛昇達科等3檔衝頂",
@@ -463,14 +593,14 @@
           "point": "放量鎖紅燈",
           "status": "逼近新高",
           "dist": -8.9,
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "3701",
           "name": "大眾控",
           "point": "強攻漲停",
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 1,
           "luwd": [
             "12/3"
@@ -602,8 +732,7 @@
           "point": "金融資安亮燈漲停",
           "status": "創新高",
           "dist": 0,
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 5,
           "luwd": [
             "12/7",
@@ -660,7 +789,8 @@
           "symbol": "3022",
           "name": "威強電",
           "point": "營收亮眼、逆勢強漲",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 1,
           "luwd": [
             "12/3"
@@ -670,8 +800,7 @@
           "symbol": "6166",
           "name": "凌華",
           "point": "單月營收創歷史新猷",
-          "limitUp": true,
-          "pct": 9.5
+          "limitUp": false
         },
         {
           "symbol": "5490",
