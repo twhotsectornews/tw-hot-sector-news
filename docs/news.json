@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-08T06:44:23.389+08:00",
-  "generatedAt": "2026-12-07T22:44:23.389Z",
+  "asOf": "2026-12-08T08:03:52.167+08:00",
+  "generatedAt": "2026-12-08T00:03:52.167Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -23,6 +23,18 @@
       "luwd": [
         "12/3"
       ]
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "days": 4,
+      "dates": [
+        "12/8",
+        "12/7",
+        "12/5",
+        "12/4"
+      ],
+      "mentions": 8
     },
     {
       "symbol": "6213",
@@ -70,16 +82,26 @@
       "limitUp": false
     },
     {
-      "symbol": "2330",
-      "name": "台積電",
+      "symbol": "2454",
+      "name": "京元電",
       "days": 3,
       "dates": [
-        "12/7",
+        "12/8",
         "12/5",
         "12/4"
       ],
-      "mentions": 7,
-      "limitUp": false
+      "mentions": 5
+    },
+    {
+      "symbol": "3711",
+      "name": "日月光投控",
+      "days": 3,
+      "dates": [
+        "12/8",
+        "12/7",
+        "12/4"
+      ],
+      "mentions": 4
     },
     {
       "symbol": "6697",
@@ -146,33 +168,12 @@
       "limitUp": false
     },
     {
-      "symbol": "2454",
-      "name": "聯發科",
-      "days": 2,
-      "dates": [
-        "12/5",
-        "12/4"
-      ],
-      "mentions": 4
-    },
-    {
       "symbol": "2327",
       "name": "國巨",
       "days": 2,
       "dates": [
         "12/7",
         "12/3"
-      ],
-      "mentions": 3,
-      "limitUp": false
-    },
-    {
-      "symbol": "3711",
-      "name": "日月光投控",
-      "days": 2,
-      "dates": [
-        "12/7",
-        "12/4"
       ],
       "mentions": 3,
       "limitUp": false
@@ -440,6 +441,55 @@
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxPS01LMDBpN0ZOd19OdkFSZ2NnMU9KMTJ0SnZ3YlV0Z05yN3Q4ZERxYnNfNHIxTTQ5MnFHbzhMeWEwUlR1RDcxZWZvR2txdXNtQVVQeDJLcDVGUk5sQmpZMk5uSXUxank0b0NKa2JYVUFrclRMcnIxdTZPQmU3WlpFUGdJREVGM3h6",
+      "tkey": "熱門族群美BIS新規ASIC台鏈營收承壓",
+      "title": "《熱門族群》美BIS新規 ASIC台鏈營收承壓 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6383474001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Mon, 07 Dec 2026 23:44:00 GMT",
+      "stocks": [
+        {
+          "symbol": "8224",
+          "name": "巨有科技",
+          "point": "新規影響部分專案暫緩交付"
+        },
+        {
+          "symbol": "3443",
+          "name": "創意",
+          "point": "營收維持高檔自研晶片量產",
+          "luw": 1,
+          "luwd": [
+            "12/1"
+          ]
+        },
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "針對未獲許可陸客暫緩出貨"
+        },
+        {
+          "symbol": "3711",
+          "name": "日月光投控",
+          "point": "留意出貨及投片變化營運"
+        },
+        {
+          "symbol": "2454",
+          "name": "京元電",
+          "point": "留意出貨及投片變化營運"
+        },
+        {
+          "symbol": "6732",
+          "name": "矽格",
+          "point": "留意出貨及投片變化營運"
+        }
+      ],
+      "background": "美國BIS新規出口管制升溫，影響 ASIC、IP 與晶圓代工供應鏈，台系業者面臨合規審查與訂單遞延挑戰。",
+      "themeTags": [
+        "政策關稅",
+        "需求驅動"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxQMGRRamdibF8yUlJnQ1dfQkVvcUpMaGgyV3RNbnFmV1owMDdKMFJzMjZxV0VVa0dfZXBKdE1yZFRrUG85dWhXY0cxMk1MN003TldNVGpOTEo0ZGlFQkJfVnBrN3Q5WmIzSk44U0oxbFNrM1pOTjFnMTV4QWxqY29sX25OMVIzX2Vo",
       "tkey": "熱門族群輝達AI伺服器暫停出貨引殺機奇鋐、台達電一度跌停",
@@ -862,142 +912,6 @@
         }
       ],
       "background": "輝達CPO共同封裝光學技術邁向大型資料中心商業部署，台系供應鏈積極卡位矽光子與光通訊商機。",
-      "themeTags": [
-        "需求驅動",
-        "國際大廠"
-      ]
-    },
-    {
-      "gid": "CBMiWkFVX3lxTE1JWi1ZSEN4SjdEZ25QeDBQRHRpX0cwSXFqdmlpaXd4Z25XdkNhbmFkUExWbGNLMmdsSVY0SFVJcWw5NVRWRy1GRlVRUDlRODhPRy1qUTMtcklXQQ",
-      "tkey": "熱門族群銅箔基板漲價一波波破除降規與砍單傳言-尋夢新聞",
-      "title": "熱門族群》銅箔基板漲價一波波破除降規與砍單傳言- 尋夢新聞 - 尋夢園聊天室",
-      "url": "https://ek21.com/news/article/05d1784f84f85760",
-      "source": "尋夢園聊天室",
-      "pubDate": "Sat, 05 Dec 2026 23:37:50 GMT",
-      "stocks": [],
-      "background": "AI伺服器與網通新應用帶動高階銅箔基板需求強勁，破除降規與砍單傳言並帶動價格調漲。",
-      "themeTags": [
-        "需求驅動"
-      ]
-    },
-    {
-      "gid": "CBMiWkFVX3lxTFBpVTFXUF8xTWo2V0RmalFSM0Z4YVFxSi0ycTI4cnh3R3d5WkItMExxVmNNc1NyajlYMVhoQjIydkNCOTFlZG8wWDl6NGkwSGtEeFc0aG9zVzF6QQ",
-      "tkey": "熱門族群買盤轉進軟體族群資安題材最吃香-尋夢新聞",
-      "title": "熱門族群》買盤轉進軟體族群資安題材最吃香- 尋夢新聞 - 尋夢園聊天室",
-      "url": "https://ek21.com/news/article/5b7b6a7360fcea47",
-      "source": "尋夢園聊天室",
-      "pubDate": "Sat, 05 Dec 2026 23:37:45 GMT",
-      "stocks": [],
-      "background": "資安與軟體族群受惠企業強化數位防護與AI基礎建設，買盤轉進推升整體交投熱絡。",
-      "themeTags": [
-        "需求驅動"
-      ]
-    },
-    {
-      "gid": "CBMiX0FVX3lxTE5UcmlqdENmVmJLM1VJLXVoNVQyVm9fbF9iaVBvVUNjM3RaR3hQclZEMGUtS2E2cTQ2WUxqMXR6UTFjZVZGcWd2aVdVUmdxWUVqMjZXYzJHZ25VUVRqMnVJ0gFkQVVfeXFMUG50WkEzNm9ISF9JazJVaDJfU3ZDOHpVTTd1SkR5R1lXdVdqeFU5VXNNSlRJSldSMHJhU2dzNWxiNzZRY2t3R194Mzh2RERnUDJnbkROX1NJc0Z1dGwtVzdpeGlFZw",
-      "tkey": "熱門族群買盤轉進軟體族群資安題材最吃香",
-      "title": "熱門族群》買盤轉進軟體族群 資安題材最吃香 - 自由財經",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5663865",
-      "source": "自由財經",
-      "pubDate": "Sat, 05 Dec 2026 23:05:00 GMT",
-      "stocks": [
-        {
-          "symbol": "6690",
-          "name": "安碁資訊",
-          "point": "週漲幅46%最強",
-          "status": "創新高",
-          "dist": 0,
-          "limitUp": true,
-          "pct": 10
-        },
-        {
-          "symbol": "3029",
-          "name": "零壹",
-          "point": "漲逾30%",
-          "status": "逼近新高",
-          "dist": -5.5,
-          "limitUp": true,
-          "pct": 9.8,
-          "luw": 2,
-          "luwd": [
-            "12/4",
-            "12/1"
-          ]
-        },
-        {
-          "symbol": "6697",
-          "name": "東捷資訊",
-          "point": "漲逾30%",
-          "limitUp": false
-        },
-        {
-          "symbol": "2471",
-          "name": "資通",
-          "point": "漲逾30%",
-          "status": "逼近新高",
-          "dist": -3.2,
-          "limitUp": false,
-          "luw": 2,
-          "luwd": [
-            "12/3",
-            "12/1"
-          ]
-        },
-        {
-          "symbol": "6811",
-          "name": "宏碁資訊",
-          "point": "拼明年雙位數成長",
-          "limitUp": true,
-          "pct": 9.9
-        }
-      ],
-      "background": "AI強化駭客網攻技術使資安事故頻傳，企業積極強化雲端與資安等資訊基礎建設，帶動軟體與資服族群買盤追捧。",
-      "themeTags": [
-        "需求驅動"
-      ]
-    },
-    {
-      "gid": "CBMiX0FVX3lxTFBETlpnSUEtb2hmbzg0UzVuQmFKR0RLd1pfZjBBZjEwbEhMdGJId2ZzUE9BSGRoRHVKNTFjTFdaZ0pCZVg2Vk5faTE5bmhlSTVkdk52YVFMVEk2SkdONm5V0gFkQVVfeXFMTXpnODhSQXVCZWxLYnJIcy1WMnUxdDhqMWl2eUJYVmkwdm12V0FSMmE1OV9MZzFRS3VOOGNjMTdIcUJmektfdF9OQVltVUdBclpqYXVVVlpZVktRdzI1YWU3ZmZiRg",
-      "tkey": "熱門族群銅箔基板漲價一波波破除降規與砍單傳言",
-      "title": "熱門族群》銅箔基板漲價一波波 破除降規與砍單傳言 - 自由財經",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5663373",
-      "source": "自由財經",
-      "pubDate": "Sat, 05 Dec 2026 23:00:00 GMT",
-      "stocks": [
-        {
-          "symbol": "2383",
-          "name": "台光電",
-          "point": "率先V轉向上",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "12/3"
-          ]
-        },
-        {
-          "symbol": "6213",
-          "name": "聯茂",
-          "point": "週漲幅達40.87%",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "12/3"
-          ]
-        },
-        {
-          "symbol": "6274",
-          "name": "台燿",
-          "point": "股價跟著進攻",
-          "limitUp": false
-        },
-        {
-          "symbol": "6672",
-          "name": "騰輝-KY",
-          "point": "成功站上季線",
-          "limitUp": false
-        }
-      ],
-      "background": "受AI伺服器與低軌衛星等強勁需求帶動，上游材料供需緊俏，高階銅箔基板持續供不應求並調漲價格。",
       "themeTags": [
         "需求驅動",
         "國際大廠"
