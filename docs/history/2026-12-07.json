@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-08T06:03:16.990Z",
+  "updatedAt": "2026-12-08T09:41:58.604Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQMGRRamdibF8yUlJnQ1dfQkVvcUpMaGgyV3RNbnFmV1owMDdKMFJzMjZxV0VVa0dfZXBKdE1yZFRrUG85dWhXY0cxMk1MN003TldNVGpOTEo0ZGlFQkJfVnBrN3Q5WmIzSk44U0oxbFNrM1pOTjFnMTV4QWxqY29sX25OMVIzX2Vo",
@@ -201,15 +201,7 @@
           "name": "全景軟體",
           "point": "亮燈攻頂",
           "limitUp": true,
-          "pct": 9.6,
-          "luw": 5,
-          "luwd": [
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2",
-            "12/1"
-          ]
+          "pct": 9.6
         },
         {
           "symbol": "5203",
@@ -350,7 +342,15 @@
           "symbol": "3081",
           "name": "聯亞",
           "point": "大盤賣壓大見跌停板",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/7",
+            "12/4",
+            "12/3",
+            "12/2",
+            "12/1"
+          ]
         },
         {
           "symbol": "6442",
@@ -368,15 +368,7 @@
           "name": "力旺",
           "point": "資安題材逆勢漲停鎖住",
           "limitUp": true,
-          "pct": 9.8,
-          "luw": 5,
-          "luwd": [
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2",
-            "12/1"
-          ]
+          "pct": 9.8
         },
         {
           "symbol": "6446",

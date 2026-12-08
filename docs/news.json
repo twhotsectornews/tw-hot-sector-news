@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-08T14:03:16.993+08:00",
-  "generatedAt": "2026-12-08T06:03:16.993Z",
+  "asOf": "2026-12-08T17:41:58.608+08:00",
+  "generatedAt": "2026-12-08T09:41:58.608Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -35,6 +35,19 @@
         "12/4"
       ],
       "mentions": 8,
+      "limitUp": false
+    },
+    {
+      "symbol": "1303",
+      "name": "南亞",
+      "days": 4,
+      "dates": [
+        "12/8",
+        "12/4",
+        "12/3",
+        "12/2"
+      ],
+      "mentions": 5,
       "limitUp": false
     },
     {
@@ -144,7 +157,16 @@
         "12/3"
       ],
       "mentions": 3,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 9.9,
+      "luw": 5,
+      "luwd": [
+        "12/7",
+        "12/4",
+        "12/3",
+        "12/2",
+        "12/1"
+      ]
     },
     {
       "symbol": "7765",
@@ -174,16 +196,7 @@
         "12/3"
       ],
       "mentions": 3,
-      "limitUp": true,
-      "pct": 9.6,
-      "luw": 5,
-      "luwd": [
-        "12/7",
-        "12/4",
-        "12/3",
-        "12/2",
-        "12/1"
-      ]
+      "limitUp": false
     },
     {
       "symbol": "3029",
@@ -281,18 +294,6 @@
       ]
     },
     {
-      "symbol": "1303",
-      "name": "南亞",
-      "days": 3,
-      "dates": [
-        "12/4",
-        "12/3",
-        "12/2"
-      ],
-      "mentions": 3,
-      "limitUp": false
-    },
-    {
       "symbol": "6245",
       "name": "立端",
       "days": 2,
@@ -303,16 +304,7 @@
       "mentions": 4,
       "status": "逼近新高",
       "dist": -6.8,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 5,
-      "luwd": [
-        "12/7",
-        "12/4",
-        "12/3",
-        "12/2",
-        "12/1"
-      ]
+      "limitUp": false
     },
     {
       "symbol": "2317",
@@ -347,7 +339,16 @@
       "mentions": 2,
       "status": "逼近新高",
       "dist": -8.9,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 9.9,
+      "luw": 5,
+      "luwd": [
+        "12/7",
+        "12/4",
+        "12/3",
+        "12/2",
+        "12/1"
+      ]
     },
     {
       "symbol": "3701",
@@ -453,6 +454,84 @@
   ],
   "news": [
     {
+      "gid": "CBMiiAFBVV95cUxQQi04U0Y3N2JQY2haMUFPeGZZVUtLREp3SVJvS0RZLUhCT0l6NG1oSW9HMG14aFhlM0xCd28tV0g2RmVZT1NVNGRmckE1c1hGZTJSOGc5a2NrN25Hd0NJU0JER251MWktMkpYVFBLcndiaHV1Z0EtdVd2M3JDeWRJNUFuUi1qb09Z",
+      "tkey": "熱門族群台塑四寶展望兩樣情！南亞搭AI高峰台塑、台化難逃逆風",
+      "title": "《熱門族群》台塑四寶展望兩樣情！南亞搭AI高峰 台塑、台化難逃逆風 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6384391001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Tue, 08 Dec 2026 07:58:00 GMT",
+      "stocks": [
+        {
+          "symbol": "1303",
+          "name": "南亞",
+          "point": "搭AI高峰營收創高",
+          "limitUp": false
+        },
+        {
+          "symbol": "1301",
+          "name": "台塑",
+          "point": "第四季營收估較第三季增",
+          "limitUp": false
+        },
+        {
+          "symbol": "1326",
+          "name": "台化",
+          "point": "低庫存降產能守獲利",
+          "limitUp": false
+        },
+        {
+          "symbol": "6505",
+          "name": "台塑化",
+          "point": "輕裂廠產能利用率僅40%",
+          "limitUp": false
+        }
+      ],
+      "background": "地緣政治與中東衝突牽動國際油價高檔震盪，石化傳統需求疲弱，但AI相關電子材料需求強勁，形成產業兩樣情。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiakFVX3lxTE9BbU4wOUR0UmtMSVpGNkwyUy1ZMWNiOERjb0wwZHh3MXNWQU9Da0hmRjZjdDBpTlFBVjcxYXEySzdha3NkcVNSS2VjZ1RST0xWTGtCbGdDQUk5a1UxbjNUMnpGT2QxQ1d5RWc",
+      "tkey": "熱門族群台塑四寶三冷一熱！南亞靠AI飆出史上最強營收-上市櫃",
+      "title": "《熱門族群》台塑四寶「三冷一熱」！南亞靠AI飆出史上最強營收- 上市櫃 - 旺得富理財網",
+      "url": "https://wantrich.chinatimes.com/news/20261208900273-420101",
+      "source": "旺得富理財網",
+      "pubDate": "Tue, 08 Dec 2026 06:27:43 GMT",
+      "stocks": [
+        {
+          "symbol": "1301",
+          "name": "台塑",
+          "point": "受原油跌與需求保守影響",
+          "limitUp": false
+        },
+        {
+          "symbol": "1326",
+          "name": "台化",
+          "point": "因成本支撐不足營收減",
+          "limitUp": false
+        },
+        {
+          "symbol": "6505",
+          "name": "台塑化",
+          "point": "定檢與油價跌營收衰退",
+          "limitUp": false
+        },
+        {
+          "symbol": "1303",
+          "name": "南亞",
+          "point": "靠AI材料飆史上最強營收",
+          "limitUp": false
+        }
+      ],
+      "background": "台塑四寶受國際原油價格大跌與石化下游需求保守影響，普遍面臨衰退；唯獨南亞受惠AI電子材料缺貨潮，營收創歷史新高。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxPd2xjT3RWS28zNzgzMFR2VUVNWmo1dGlZalFHNlNxLXNNVERHNFppcWFFT1F4MGNGN1U1QWxET3IyWTN5dDZNSGxYV01xVnlFN0tRYTl0SGRZSGNCTUVPenFzaEZJVndkbXc3SGZSR1Q1RkRLQmNlVUw0R0J1NDVhY2d5X2VFcmha",
       "tkey": "熱門族群機器人滿血回歸！新漢、所羅門等7檔狂噴頂",
       "title": "《熱門族群》機器人滿血回歸！新漢、所羅門等7檔狂噴頂 - 富聯網",
@@ -464,7 +543,16 @@
           "symbol": "8234",
           "name": "新漢",
           "point": "機器人族群接力攻頂",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 5,
+          "luwd": [
+            "12/7",
+            "12/4",
+            "12/3",
+            "12/2",
+            "12/1"
+          ]
         },
         {
           "symbol": "2395",
@@ -550,16 +638,7 @@
           "point": "資安題材觸頂",
           "status": "逼近新高",
           "dist": -6.8,
-          "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2",
-            "12/1"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "3088",
@@ -592,7 +671,16 @@
           "symbol": "3491",
           "name": "昇達科",
           "point": "強攻漲停領漲",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/7",
+            "12/4",
+            "12/3",
+            "12/2",
+            "12/1"
+          ]
         },
         {
           "symbol": "3105",
@@ -600,7 +688,16 @@
           "point": "放量鎖紅燈",
           "status": "逼近新高",
           "dist": -8.9,
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/7",
+            "12/4",
+            "12/3",
+            "12/2",
+            "12/1"
+          ]
         },
         {
           "symbol": "3701",
@@ -684,16 +781,7 @@
           "symbol": "8272",
           "name": "全景軟體",
           "point": "同步下探跌停",
-          "limitUp": true,
-          "pct": 9.6,
-          "luw": 5,
-          "luwd": [
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2",
-            "12/1"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "3029",
@@ -770,16 +858,8 @@
           "symbol": "8234",
           "name": "新漢",
           "point": "營收倍增、高鎖漲停",
-          "limitUp": false
-        },
-        {
-          "symbol": "6245",
-          "name": "立端",
-          "point": "資安題材觸及漲停",
-          "status": "逼近新高",
-          "dist": -3.8,
           "limitUp": true,
-          "pct": 9.9,
+          "pct": 9.8,
           "luw": 5,
           "luwd": [
             "12/7",
@@ -790,10 +870,27 @@
           ]
         },
         {
+          "symbol": "6245",
+          "name": "立端",
+          "point": "資安題材觸及漲停",
+          "status": "逼近新高",
+          "dist": -3.8,
+          "limitUp": false
+        },
+        {
           "symbol": "8050",
           "name": "廣積",
           "point": "逆勢強漲半根停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.6,
+          "luw": 5,
+          "luwd": [
+            "12/7",
+            "12/4",
+            "12/3",
+            "12/2",
+            "12/1"
+          ]
         },
         {
           "symbol": "3022",
@@ -1141,15 +1238,7 @@
           "name": "全景軟體",
           "point": "亮燈攻頂",
           "limitUp": true,
-          "pct": 9.6,
-          "luw": 5,
-          "luwd": [
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2",
-            "12/1"
-          ]
+          "pct": 9.6
         },
         {
           "symbol": "5203",
@@ -1290,7 +1379,15 @@
           "symbol": "3081",
           "name": "聯亞",
           "point": "大盤賣壓大見跌停板",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/7",
+            "12/4",
+            "12/3",
+            "12/2",
+            "12/1"
+          ]
         },
         {
           "symbol": "6442",
@@ -1308,15 +1405,7 @@
           "name": "力旺",
           "point": "資安題材逆勢漲停鎖住",
           "limitUp": true,
-          "pct": 9.8,
-          "luw": 5,
-          "luwd": [
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2",
-            "12/1"
-          ]
+          "pct": 9.8
         },
         {
           "symbol": "6446",
