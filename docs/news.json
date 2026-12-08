@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-08T08:03:52.167+08:00",
-  "generatedAt": "2026-12-08T00:03:52.167Z",
+  "asOf": "2026-12-08T11:05:50.210+08:00",
+  "generatedAt": "2026-12-08T03:05:50.210Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -34,7 +34,8 @@
         "12/5",
         "12/4"
       ],
-      "mentions": 8
+      "mentions": 8,
+      "limitUp": false
     },
     {
       "symbol": "6213",
@@ -90,7 +91,8 @@
         "12/5",
         "12/4"
       ],
-      "mentions": 5
+      "mentions": 5,
+      "limitUp": false
     },
     {
       "symbol": "3711",
@@ -101,7 +103,8 @@
         "12/7",
         "12/4"
       ],
-      "mentions": 4
+      "mentions": 4,
+      "limitUp": false
     },
     {
       "symbol": "6697",
@@ -166,6 +169,27 @@
       ],
       "mentions": 4,
       "limitUp": false
+    },
+    {
+      "symbol": "6245",
+      "name": "立端",
+      "days": 2,
+      "dates": [
+        "12/8",
+        "12/4"
+      ],
+      "mentions": 3,
+      "status": "逼近新高",
+      "dist": -3.8,
+      "limitUp": false,
+      "luw": 5,
+      "luwd": [
+        "12/7",
+        "12/4",
+        "12/3",
+        "12/2",
+        "12/1"
+      ]
     },
     {
       "symbol": "2327",
@@ -423,24 +447,122 @@
         "12/1",
         "11/30"
       ]
-    },
-    {
-      "symbol": "2464",
-      "name": "盟立",
-      "days": 2,
-      "dates": [
-        "12/4",
-        "12/2"
-      ],
-      "mentions": 2,
-      "luw": 2,
-      "luwd": [
-        "12/1",
-        "11/30"
-      ]
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxPSXVGTHQ0MUl6TTBNU0ppYm9XSmp5NElTck5NcWJrNV81VTFtZUNrNTlka3QzSjJPVUZ3TTc5MjNXeGZIRHVDTG1tMmpJZThnSmd0UU5FRlJYZURKNWU3SU5LTTlLemJHOE5GY1pldDEtNWg4N0ZKMEdPZHBiQ0dYcEktcDhoTXUt",
+      "tkey": "熱門族群工業電腦11月營收報捷研華、新漢領軍強攻",
+      "title": "《熱門族群》工業電腦11月營收報捷 研華、新漢領軍強攻 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6383799001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Tue, 08 Dec 2026 02:19:00 GMT",
+      "stocks": [
+        {
+          "symbol": "8234",
+          "name": "新漢",
+          "point": "營收倍增、高鎖漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "6245",
+          "name": "立端",
+          "point": "資安題材觸及漲停",
+          "status": "逼近新高",
+          "dist": -3.8,
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/7",
+            "12/4",
+            "12/3",
+            "12/2",
+            "12/1"
+          ]
+        },
+        {
+          "symbol": "8050",
+          "name": "廣積",
+          "point": "逆勢強漲半根停",
+          "limitUp": false
+        },
+        {
+          "symbol": "3022",
+          "name": "威強電",
+          "point": "營收亮眼、逆勢強漲",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/3"
+          ]
+        },
+        {
+          "symbol": "6166",
+          "name": "凌華",
+          "point": "單月營收創歷史新猷",
+          "limitUp": false
+        },
+        {
+          "symbol": "5490",
+          "name": "同亨",
+          "point": "逆勢強漲半根停",
+          "limitUp": false
+        },
+        {
+          "symbol": "2397",
+          "name": "友通",
+          "point": "逆勢強漲半根停",
+          "limitUp": false
+        },
+        {
+          "symbol": "2395",
+          "name": "研華",
+          "point": "單月營收創新高強攻",
+          "limitUp": false
+        },
+        {
+          "symbol": "8114",
+          "name": "振樺電",
+          "point": "逆勢強漲半根停",
+          "limitUp": false
+        },
+        {
+          "symbol": "3088",
+          "name": "艾訊",
+          "point": "逆勢強漲半根停",
+          "limitUp": false
+        },
+        {
+          "symbol": "6922",
+          "name": "宸曜",
+          "point": "營收年增翻倍拉回",
+          "limitUp": false
+        },
+        {
+          "symbol": "6414",
+          "name": "樺漢",
+          "point": "在手訂單逾2800億",
+          "limitUp": false
+        },
+        {
+          "symbol": "3416",
+          "name": "融程電",
+          "point": "軍工與強固運算需求",
+          "limitUp": false
+        },
+        {
+          "symbol": "4916",
+          "name": "事欣科",
+          "point": "低軌衛星出貨放量",
+          "limitUp": false
+        }
+      ],
+      "background": "工業電腦族群受邊緣AI與實體AI等多元應用需求帶動，搭配工業自動化與網安商機，推升整體營運表現自谷底復甦向上。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxPS01LMDBpN0ZOd19OdkFSZ2NnMU9KMTJ0SnZ3YlV0Z05yN3Q4ZERxYnNfNHIxTTQ5MnFHbzhMeWEwUlR1RDcxZWZvR2txdXNtQVVQeDJLcDVGUk5sQmpZMk5uSXUxank0b0NKa2JYVUFrclRMcnIxdTZPQmU3WlpFUGdJREVGM3h6",
       "tkey": "熱門族群美BIS新規ASIC台鏈營收承壓",
@@ -452,12 +574,14 @@
         {
           "symbol": "8224",
           "name": "巨有科技",
-          "point": "新規影響部分專案暫緩交付"
+          "point": "新規影響部分專案暫緩交付",
+          "limitUp": false
         },
         {
           "symbol": "3443",
           "name": "創意",
           "point": "營收維持高檔自研晶片量產",
+          "limitUp": false,
           "luw": 1,
           "luwd": [
             "12/1"
@@ -466,22 +590,26 @@
         {
           "symbol": "2330",
           "name": "台積電",
-          "point": "針對未獲許可陸客暫緩出貨"
+          "point": "針對未獲許可陸客暫緩出貨",
+          "limitUp": false
         },
         {
           "symbol": "3711",
           "name": "日月光投控",
-          "point": "留意出貨及投片變化營運"
+          "point": "留意出貨及投片變化營運",
+          "limitUp": false
         },
         {
           "symbol": "2454",
           "name": "京元電",
-          "point": "留意出貨及投片變化營運"
+          "point": "留意出貨及投片變化營運",
+          "limitUp": false
         },
         {
           "symbol": "6732",
           "name": "矽格",
-          "point": "留意出貨及投片變化營運"
+          "point": "留意出貨及投片變化營運",
+          "limitUp": false
         }
       ],
       "background": "美國BIS新規出口管制升溫，影響 ASIC、IP 與晶圓代工供應鏈，台系業者面臨合規審查與訂單遞延挑戰。",
