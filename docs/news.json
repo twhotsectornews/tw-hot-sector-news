@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-08T13:05:30.303+08:00",
-  "generatedAt": "2026-12-08T05:05:30.303Z",
+  "asOf": "2026-12-08T14:03:16.993+08:00",
+  "generatedAt": "2026-12-08T06:03:16.993Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -174,7 +174,8 @@
         "12/3"
       ],
       "mentions": 3,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.6,
       "luw": 5,
       "luwd": [
         "12/7",
@@ -227,7 +228,8 @@
       "mentions": 3,
       "status": "創新高",
       "dist": 0,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 5,
       "luwd": [
         "12/7",
@@ -301,7 +303,8 @@
       "mentions": 4,
       "status": "逼近新高",
       "dist": -6.8,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 5,
       "luwd": [
         "12/7",
@@ -344,8 +347,7 @@
       "mentions": 2,
       "status": "逼近新高",
       "dist": -8.9,
-      "limitUp": true,
-      "pct": 9.9
+      "limitUp": false
     },
     {
       "symbol": "3701",
@@ -356,7 +358,8 @@
         "12/3"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 1,
       "luwd": [
         "12/3"
@@ -382,7 +385,8 @@
         "12/7"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 10,
       "luw": 5,
       "luwd": [
         "12/7",
@@ -460,8 +464,7 @@
           "symbol": "8234",
           "name": "新漢",
           "point": "機器人族群接力攻頂",
-          "limitUp": true,
-          "pct": 9.8
+          "limitUp": false
         },
         {
           "symbol": "2395",
@@ -473,7 +476,8 @@
           "symbol": "6166",
           "name": "凌華",
           "point": "單月營收改寫新猷",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.5
         },
         {
           "symbol": "2359",
@@ -485,13 +489,15 @@
           "symbol": "6658",
           "name": "聯策",
           "point": "機器人族群狂噴頂",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.7
         },
         {
           "symbol": "2405",
           "name": "輔信",
           "point": "機器人族群強勢表態",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "3022",
@@ -544,7 +550,8 @@
           "point": "資安題材觸頂",
           "status": "逼近新高",
           "dist": -6.8,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/7",
@@ -593,14 +600,14 @@
           "point": "放量鎖紅燈",
           "status": "逼近新高",
           "dist": -8.9,
-          "limitUp": true,
-          "pct": 9.9
+          "limitUp": false
         },
         {
           "symbol": "3701",
           "name": "大眾控",
           "point": "強攻漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 1,
           "luwd": [
             "12/3"
@@ -677,7 +684,8 @@
           "symbol": "8272",
           "name": "全景軟體",
           "point": "同步下探跌停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.6,
           "luw": 5,
           "luwd": [
             "12/7",
@@ -716,7 +724,8 @@
           "symbol": "6865",
           "name": "偉康科技",
           "point": "無密碼身分認證強勢",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/7",
@@ -732,7 +741,8 @@
           "point": "金融資安亮燈漲停",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/7",
@@ -760,8 +770,7 @@
           "symbol": "8234",
           "name": "新漢",
           "point": "營收倍增、高鎖漲停",
-          "limitUp": true,
-          "pct": 9.8
+          "limitUp": false
         },
         {
           "symbol": "6245",
@@ -769,7 +778,8 @@
           "point": "資安題材觸及漲停",
           "status": "逼近新高",
           "dist": -3.8,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/7",
@@ -800,7 +810,8 @@
           "symbol": "6166",
           "name": "凌華",
           "point": "單月營收創歷史新猷",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.5
         },
         {
           "symbol": "5490",
