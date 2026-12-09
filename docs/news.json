@@ -1,11 +1,27 @@
 {
-  "asOf": "2026-12-09T11:07:19.463+08:00",
-  "generatedAt": "2026-12-09T03:07:19.463Z",
+  "asOf": "2026-12-09T12:04:36.917+08:00",
+  "generatedAt": "2026-12-09T04:04:36.917Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
   "aiSource": "gemini",
   "hot7": [
+    {
+      "symbol": "6690",
+      "name": "安碁資訊",
+      "days": 5,
+      "dates": [
+        "12/9",
+        "12/7",
+        "12/6",
+        "12/5",
+        "12/3"
+      ],
+      "mentions": 5,
+      "status": "逼近新高",
+      "dist": -3.9,
+      "limitUp": false
+    },
     {
       "symbol": "2330",
       "name": "台積電",
@@ -16,7 +32,20 @@
         "12/5",
         "12/4"
       ],
-      "mentions": 8,
+      "mentions": 9,
+      "limitUp": false
+    },
+    {
+      "symbol": "2454",
+      "name": "聯發科",
+      "days": 4,
+      "dates": [
+        "12/9",
+        "12/8",
+        "12/5",
+        "12/4"
+      ],
+      "mentions": 6,
       "limitUp": false
     },
     {
@@ -54,18 +83,85 @@
       ]
     },
     {
-      "symbol": "6690",
-      "name": "安碁資訊",
+      "symbol": "7765",
+      "name": "中華資安",
       "days": 4,
       "dates": [
+        "12/9",
+        "12/8",
         "12/7",
-        "12/6",
-        "12/5",
         "12/3"
       ],
       "mentions": 4,
-      "status": "逼近新高",
-      "dist": -1.8,
+      "status": "高檔修正",
+      "dist": -10.8,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/4",
+        "12/3"
+      ]
+    },
+    {
+      "symbol": "6590",
+      "name": "普鴻",
+      "days": 4,
+      "dates": [
+        "12/9",
+        "12/8",
+        "12/7",
+        "12/5"
+      ],
+      "mentions": 4,
+      "status": "創新高",
+      "dist": 0,
+      "limitUp": true,
+      "pct": 9.8,
+      "luw": 5,
+      "luwd": [
+        "12/8",
+        "12/7",
+        "12/4",
+        "12/3",
+        "12/2"
+      ]
+    },
+    {
+      "symbol": "8272",
+      "name": "全景軟體",
+      "days": 4,
+      "dates": [
+        "12/9",
+        "12/8",
+        "12/7",
+        "12/3"
+      ],
+      "mentions": 4,
+      "limitUp": false
+    },
+    {
+      "symbol": "6697",
+      "name": "東捷資訊",
+      "days": 4,
+      "dates": [
+        "12/9",
+        "12/7",
+        "12/6",
+        "12/3"
+      ],
+      "mentions": 4,
+      "limitUp": false
+    },
+    {
+      "symbol": "3529",
+      "name": "力旺",
+      "days": 3,
+      "dates": [
+        "12/9",
+        "12/7",
+        "12/4"
+      ],
+      "mentions": 5,
       "limitUp": false
     },
     {
@@ -78,18 +174,6 @@
         "12/3"
       ],
       "mentions": 5
-    },
-    {
-      "symbol": "2454",
-      "name": "京元電",
-      "days": 3,
-      "dates": [
-        "12/8",
-        "12/5",
-        "12/4"
-      ],
-      "mentions": 5,
-      "limitUp": false
     },
     {
       "symbol": "2327",
@@ -128,13 +212,33 @@
       "limitUp": false
     },
     {
-      "symbol": "3529",
-      "name": "力旺",
+      "symbol": "6865",
+      "name": "偉康科技",
+      "days": 3,
+      "dates": [
+        "12/9",
+        "12/8",
+        "12/7"
+      ],
+      "mentions": 3,
+      "limitUp": false,
+      "luw": 5,
+      "luwd": [
+        "12/8",
+        "12/7",
+        "12/4",
+        "12/3",
+        "12/2"
+      ]
+    },
+    {
+      "symbol": "6148",
+      "name": "驊宏資",
       "days": 3,
       "dates": [
         "12/9",
         "12/7",
-        "12/4"
+        "12/3"
       ],
       "mentions": 3,
       "limitUp": false
@@ -159,37 +263,6 @@
         "12/3",
         "12/2"
       ]
-    },
-    {
-      "symbol": "7765",
-      "name": "中華資安",
-      "days": 3,
-      "dates": [
-        "12/8",
-        "12/7",
-        "12/3"
-      ],
-      "mentions": 3,
-      "status": "高檔修正",
-      "dist": -11.8,
-      "limitUp": false,
-      "luw": 2,
-      "luwd": [
-        "12/4",
-        "12/3"
-      ]
-    },
-    {
-      "symbol": "8272",
-      "name": "全景軟體",
-      "days": 3,
-      "dates": [
-        "12/8",
-        "12/7",
-        "12/3"
-      ],
-      "mentions": 3,
-      "limitUp": false
     },
     {
       "symbol": "3029",
@@ -222,41 +295,6 @@
       "limitUp": false
     },
     {
-      "symbol": "6590",
-      "name": "普鴻",
-      "days": 3,
-      "dates": [
-        "12/8",
-        "12/7",
-        "12/5"
-      ],
-      "mentions": 3,
-      "status": "創新高",
-      "dist": 0,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 5,
-      "luwd": [
-        "12/8",
-        "12/7",
-        "12/4",
-        "12/3",
-        "12/2"
-      ]
-    },
-    {
-      "symbol": "6697",
-      "name": "東捷資訊",
-      "days": 3,
-      "dates": [
-        "12/7",
-        "12/6",
-        "12/3"
-      ],
-      "mentions": 3,
-      "limitUp": false
-    },
-    {
       "symbol": "6672",
       "name": "騰輝-KY",
       "days": 3,
@@ -266,6 +304,17 @@
         "12/3"
       ],
       "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "2317",
+      "name": "鴻海",
+      "days": 2,
+      "dates": [
+        "12/7",
+        "12/3"
+      ],
+      "mentions": 5,
       "limitUp": false
     },
     {
@@ -282,17 +331,6 @@
       "limitUp": false
     },
     {
-      "symbol": "2317",
-      "name": "鴻海",
-      "days": 2,
-      "dates": [
-        "12/7",
-        "12/3"
-      ],
-      "mentions": 4,
-      "limitUp": false
-    },
-    {
       "symbol": "6669",
       "name": "緯穎",
       "days": 2,
@@ -300,67 +338,8 @@
         "12/9",
         "12/7"
       ],
-      "mentions": 2,
+      "mentions": 3,
       "limitUp": false
-    },
-    {
-      "symbol": "2359",
-      "name": "所羅門",
-      "days": 2,
-      "dates": [
-        "12/8",
-        "12/4"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "4576",
-      "name": "大銀微系統",
-      "days": 2,
-      "dates": [
-        "12/8",
-        "12/4"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "3701",
-      "name": "大眾控",
-      "days": 2,
-      "dates": [
-        "12/8",
-        "12/3"
-      ],
-      "mentions": 2,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 2,
-      "luwd": [
-        "12/8",
-        "12/3"
-      ]
-    },
-    {
-      "symbol": "6865",
-      "name": "偉康科技",
-      "days": 2,
-      "dates": [
-        "12/8",
-        "12/7"
-      ],
-      "mentions": 2,
-      "limitUp": true,
-      "pct": 10,
-      "luw": 5,
-      "luwd": [
-        "12/8",
-        "12/7",
-        "12/4",
-        "12/3",
-        "12/2"
-      ]
     },
     {
       "symbol": "3017",
@@ -370,7 +349,7 @@
         "12/7",
         "12/3"
       ],
-      "mentions": 2,
+      "mentions": 3,
       "limitUp": false
     },
     {
@@ -381,52 +360,273 @@
         "12/7",
         "12/3"
       ],
+      "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "7823",
+      "name": "奧義賽博-KY",
+      "days": 2,
+      "dates": [
+        "12/9",
+        "12/5"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/4",
+        "12/3"
+      ]
+    },
+    {
+      "symbol": "2468",
+      "name": "華經",
+      "days": 2,
+      "dates": [
+        "12/9",
+        "12/3"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/3"
+      ]
+    },
+    {
+      "symbol": "7767",
+      "name": "仁大資訊",
+      "days": 2,
+      "dates": [
+        "12/9",
+        "12/8"
+      ],
       "mentions": 2,
       "limitUp": false
     },
     {
-      "symbol": "3026",
-      "name": "禾伸堂",
+      "symbol": "2374",
+      "name": "佳能",
       "days": 2,
       "dates": [
-        "12/7",
-        "12/3"
+        "12/9",
+        "12/8"
       ],
       "mentions": 2,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "12/3"
-      ]
+      "limitUp": false
     },
     {
-      "symbol": "2492",
-      "name": "華新科",
+      "symbol": "3443",
+      "name": "創意",
       "days": 2,
       "dates": [
-        "12/7",
-        "12/3"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "12/3"
-      ]
-    },
-    {
-      "symbol": "6148",
-      "name": "驊宏資",
-      "days": 2,
-      "dates": [
-        "12/7",
-        "12/3"
+        "12/9",
+        "12/8"
       ],
       "mentions": 2,
       "limitUp": false
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxNUl9OaFBnUnA1TVIycTFzd180STlVdkpRcVlJeklwMFZYQ05lNWR3S3VyX215akFLTk04ZHQwRjZZLXp6MEZYOXdhSllFemFGemQtQ1MxeC1FVHNIUzdnWjRoQ2NNZkRFT3U5bXBiNE5Uemt5NmNmZU1WcmdEV18zUDNyUmFVN0hR",
+      "tkey": "熱門族群資安燒不停！PQC當紅力旺月噴5成、2檔飛天",
+      "title": "《熱門族群》資安燒不停！PQC當紅 力旺月噴5成、2檔飛天 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6385374001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Wed, 09 Dec 2026 03:27:00 GMT",
+      "stocks": [
+        {
+          "symbol": "7765",
+          "name": "中華資安",
+          "point": "資安概念股同步閃紅燈",
+          "status": "高檔修正",
+          "dist": -10.8,
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/4",
+            "12/3"
+          ]
+        },
+        {
+          "symbol": "7823",
+          "name": "奧義賽博-KY",
+          "point": "資安概念股強勢上攻",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/4",
+            "12/3"
+          ]
+        },
+        {
+          "symbol": "7721",
+          "name": "微程式",
+          "point": "資安概念股漲停",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/8"
+          ]
+        },
+        {
+          "symbol": "6614",
+          "name": "資拓宏宇",
+          "point": "資安概念股攻漲停",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/4",
+            "12/3"
+          ]
+        },
+        {
+          "symbol": "6690",
+          "name": "安碁資訊",
+          "point": "改寫歷史高價",
+          "status": "逼近新高",
+          "dist": -3.9,
+          "limitUp": false
+        },
+        {
+          "symbol": "6865",
+          "name": "偉康科技",
+          "point": "資安概念股亮燈",
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/8",
+            "12/7",
+            "12/4",
+            "12/3",
+            "12/2"
+          ]
+        },
+        {
+          "symbol": "2468",
+          "name": "華經",
+          "point": "資安概念股漲停",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/3"
+          ]
+        },
+        {
+          "symbol": "6590",
+          "name": "普鴻",
+          "point": "創下天價",
+          "status": "創新高",
+          "dist": 0,
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 5,
+          "luwd": [
+            "12/8",
+            "12/7",
+            "12/4",
+            "12/3",
+            "12/2"
+          ]
+        },
+        {
+          "symbol": "8272",
+          "name": "全景軟體",
+          "point": "資安概念股走強",
+          "limitUp": false
+        },
+        {
+          "symbol": "6148",
+          "name": "驊宏資",
+          "point": "資安概念股漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "7767",
+          "name": "仁大資訊",
+          "point": "資安概念股漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "6697",
+          "name": "東捷資訊",
+          "point": "資安概念股漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "2374",
+          "name": "佳能",
+          "point": "新入列觸及漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "3529",
+          "name": "力旺",
+          "point": "PQC概念加持月噴5成",
+          "limitUp": false
+        },
+        {
+          "symbol": "6423",
+          "name": "億而得",
+          "point": "跟進大漲",
+          "limitUp": false
+        },
+        {
+          "symbol": "2412",
+          "name": "中華電信",
+          "point": "PQC概念同步走強",
+          "status": "逼近新高",
+          "dist": -2.3,
+          "limitUp": false
+        }
+      ],
+      "background": "美國加速推動後量子密碼標準，加上AI帶來資安威脅，推升企業遷移PQC與資安軟體需求。",
+      "themeTags": [
+        "需求驅動",
+        "政策關稅"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxNNXFiTGwxMW9aemlNVHA1ckZPVkI1cVVNeWRaRUpEZUxIWDBoMlZSSmdBS0lLNTFYWS13ekd2c2diNV9CQWpBd0NSZmJtb0RrNzZQckJvSW9UX1c1OWJiMUlDcTlUWTU3a1ZhT09PYzBVVFJGQUtUR2JvZE5HNkpmUlpqVjBtS04t",
+      "tkey": "熱門族群IC設計兩樣情！發哥、世芯-KY、創意領軍狂奔消費IC掉隊",
+      "title": "《熱門族群》IC設計兩樣情！發哥、世芯-KY、創意領軍狂奔 消費IC掉隊 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6385372001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Wed, 09 Dec 2026 03:26:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "point": "資料中心AI ASIC出貨",
+          "limitUp": false
+        },
+        {
+          "symbol": "3661",
+          "name": "世芯-KY",
+          "point": "3奈米AI加速器出貨攀升",
+          "limitUp": false
+        },
+        {
+          "symbol": "3443",
+          "name": "創意",
+          "point": "量產收入增加",
+          "limitUp": false
+        },
+        {
+          "symbol": "3529",
+          "name": "力旺",
+          "point": "導入硬體安全功能受惠",
+          "limitUp": false
+        }
+      ],
+      "background": "AI資料中心擴建需求強勁，帶動ASIC、矽智財與記憶體相關IC營收大增，消費性電子則相對落後。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
     {
       "gid": "CBMi4AJBVV95cUxNQ1JXZFVYWjhHRXltajh6WnNvOThuTlVWVHgwV29DZmtEaDh3UVpIeU5VdXBQbXBDUElhenpkYXYxRE9vSDJKTmlWSjR2c0ZYeWpDWWVqclBpWVpjdFZCcFpXYlc1UU16cHNmSXF4MUl6UDI4N3dqOF9EU3F0dW0xMG54Z1JqbzJJNExOUWJDTVFrMEZzNlBTZjU2cjZPQkoxTHBYRUxKcDNvVEcwOG91UHFseUpYSnBBbE5oVzhxNVpLRG1hbGlqMkRfb0ROTTVieldkNm43SE8tVy1SV1Y3SkdsLVNQTVRkUTllT3ZZQlJDR2dlSEpwek9vcUJnazlfR2gyTlZZNTFqS2JGYmRHMTRxRTlnRzE4bHFZdzhTUGRYdnJ3am44aVV6OGkyM0RoZWdWSk8zRTV4clpKRDFrRjBpMzhKQXpuSFR1ZGtmZjR2ZjlhZmlFMzRRQll6U3J2",
       "tkey": "台股再添4344萬違約交割！5大熱門族群成少年股神墳場",
