@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-09T13:06:25.754+08:00",
-  "generatedAt": "2026-12-09T05:06:25.754Z",
+  "asOf": "2026-12-09T14:02:18.907+08:00",
+  "generatedAt": "2026-12-09T06:02:18.907Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -115,7 +115,8 @@
       "mentions": 4,
       "status": "創新高",
       "dist": 0,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 5,
       "luwd": [
         "12/8",
@@ -136,8 +137,7 @@
         "12/3"
       ],
       "mentions": 4,
-      "limitUp": true,
-      "pct": 10
+      "limitUp": false
     },
     {
       "symbol": "6697",
@@ -221,7 +221,8 @@
         "12/7"
       ],
       "mentions": 3,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 10,
       "luw": 5,
       "luwd": [
         "12/8",
@@ -453,13 +454,15 @@
           "symbol": "1795",
           "name": "美時",
           "point": "11月營收創高、亮燈觸頂",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "6130",
           "name": "上亞科技",
           "point": "生技族群強勢、亮燈攻頂",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.8,
           "luw": 5,
           "luwd": [
             "12/8",
@@ -558,7 +561,8 @@
           "symbol": "7721",
           "name": "微程式",
           "point": "資安概念股漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 1,
           "luwd": [
             "12/8"
@@ -587,7 +591,8 @@
           "symbol": "6865",
           "name": "偉康科技",
           "point": "資安概念股亮燈",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/8",
@@ -613,7 +618,8 @@
           "point": "創下天價",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/8",
@@ -627,8 +633,7 @@
           "symbol": "8272",
           "name": "全景軟體",
           "point": "資安概念股走強",
-          "limitUp": true,
-          "pct": 10
+          "limitUp": false
         },
         {
           "symbol": "6148",
@@ -652,7 +657,8 @@
           "symbol": "2374",
           "name": "佳能",
           "point": "新入列觸及漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "3529",
