@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-09T12:04:36.917+08:00",
-  "generatedAt": "2026-12-09T04:04:36.917Z",
+  "asOf": "2026-12-09T13:06:25.754+08:00",
+  "generatedAt": "2026-12-09T05:06:25.754Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -115,8 +115,7 @@
       "mentions": 4,
       "status": "創新高",
       "dist": 0,
-      "limitUp": true,
-      "pct": 9.8,
+      "limitUp": false,
       "luw": 5,
       "luwd": [
         "12/8",
@@ -137,7 +136,8 @@
         "12/3"
       ],
       "mentions": 4,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 10
     },
     {
       "symbol": "6697",
@@ -318,6 +318,17 @@
       "limitUp": false
     },
     {
+      "symbol": "5274",
+      "name": "信驊",
+      "days": 2,
+      "dates": [
+        "12/9",
+        "12/4"
+      ],
+      "mentions": 4,
+      "limitUp": false
+    },
+    {
       "symbol": "6245",
       "name": "立端",
       "days": 2,
@@ -328,6 +339,17 @@
       "mentions": 4,
       "status": "逼近新高",
       "dist": -6.8,
+      "limitUp": false
+    },
+    {
+      "symbol": "3443",
+      "name": "創意",
+      "days": 2,
+      "dates": [
+        "12/9",
+        "12/8"
+      ],
+      "mentions": 3,
       "limitUp": false
     },
     {
@@ -364,6 +386,17 @@
       "limitUp": false
     },
     {
+      "symbol": "6446",
+      "name": "藥華藥",
+      "days": 2,
+      "dates": [
+        "12/9",
+        "12/7"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
       "symbol": "7823",
       "name": "奧義賽博-KY",
       "days": 2,
@@ -393,42 +426,102 @@
       "luwd": [
         "12/3"
       ]
-    },
-    {
-      "symbol": "7767",
-      "name": "仁大資訊",
-      "days": 2,
-      "dates": [
-        "12/9",
-        "12/8"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "2374",
-      "name": "佳能",
-      "days": 2,
-      "dates": [
-        "12/9",
-        "12/8"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "3443",
-      "name": "創意",
-      "days": 2,
-      "dates": [
-        "12/9",
-        "12/8"
-      ],
-      "mentions": 2,
-      "limitUp": false
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxNd0pxdVlEbnRVUTVGSWdnTmRXanRjR3Iwck1JbEQ5SU56bFo1cUItNWdveFhmUDV3YlpXSEYyazZvT1JtYjFQRnlKai1YdFhEVU1JWko0U0NBTVI0UVFhZ0tfLVpfT3Z4ajdBbFVVWFVDQ2l2akpzeWtZRThSRExIVkVxVFBTajY3",
+      "tkey": "熱門族群生技避風港！5檔閃紅燈浩鼎、美時氣盛",
+      "title": "《熱門族群》生技避風港！5檔閃紅燈 浩鼎、美時氣盛 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6385426001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Wed, 09 Dec 2026 04:12:00 GMT",
+      "stocks": [
+        {
+          "symbol": "4174",
+          "name": "浩鼎",
+          "point": "ADC新藥授權、亮燈漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "4198",
+          "name": "欣大健康",
+          "point": "生技買氣升溫、亮燈攻頂",
+          "limitUp": false
+        },
+        {
+          "symbol": "1795",
+          "name": "美時",
+          "point": "11月營收創高、亮燈觸頂",
+          "limitUp": false
+        },
+        {
+          "symbol": "6130",
+          "name": "上亞科技",
+          "point": "生技族群強勢、亮燈攻頂",
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/8",
+            "12/7",
+            "12/4",
+            "12/3",
+            "12/2"
+          ]
+        },
+        {
+          "symbol": "4167",
+          "name": "松瑞藥",
+          "point": "生技避風港、亮燈攻頂",
+          "limitUp": false
+        },
+        {
+          "symbol": "6919",
+          "name": "康霈*",
+          "point": "多方力挺、生技族群",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/8",
+            "12/4"
+          ]
+        },
+        {
+          "symbol": "1760",
+          "name": "寶齡富錦",
+          "point": "美時帶動、齊步走揚",
+          "limitUp": false
+        },
+        {
+          "symbol": "4133",
+          "name": "亞諾法",
+          "point": "生技醫療買盤進駐",
+          "limitUp": false
+        },
+        {
+          "symbol": "1786",
+          "name": "科妍",
+          "point": "生技防禦股走揚",
+          "limitUp": false
+        },
+        {
+          "symbol": "6472",
+          "name": "保瑞",
+          "point": "生技題材、同步走揚",
+          "limitUp": false
+        },
+        {
+          "symbol": "6446",
+          "name": "藥華藥",
+          "point": "11月營收創高、隨大盤回檔",
+          "limitUp": false
+        }
+      ],
+      "background": "科技股承壓使資金轉往具防禦性與醫療科技展題材的生技族群，新藥授權與亮眼營收成亮點。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxNUl9OaFBnUnA1TVIycTFzd180STlVdkpRcVlJeklwMFZYQ05lNWR3S3VyX215akFLTk04ZHQwRjZZLXp6MEZYOXdhSllFemFGemQtQ1MxeC1FVHNIUzdnWjRoQ2NNZkRFT3U5bXBiNE5Uemt5NmNmZU1WcmdEV18zUDNyUmFVN0hR",
       "tkey": "熱門族群資安燒不停！PQC當紅力旺月噴5成、2檔飛天",
@@ -520,8 +613,7 @@
           "point": "創下天價",
           "status": "創新高",
           "dist": 0,
-          "limitUp": true,
-          "pct": 9.8,
+          "limitUp": false,
           "luw": 5,
           "luwd": [
             "12/8",
@@ -535,7 +627,8 @@
           "symbol": "8272",
           "name": "全景軟體",
           "point": "資安概念股走強",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 10
         },
         {
           "symbol": "6148",
@@ -625,6 +718,44 @@
       "themeTags": [
         "需求驅動",
         "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxNRE9fVXZ6a3BTSk5iUVZUdGIwLWJOSEpFRVBnVkl6MkF1ZF9oUUY0QlJMSjFoM2dMZENwS1JlQjVrbVdtUUZmM0o3MHhKZmNuRC1SU01YeWdNajFHeFp3TDRuMFdIMUxuMnBTQnBXcGh5dGhtT2U5SE5rNWxESFF6YkxqYTR6NlZp",
+      "tkey": "熱門族群股王、股后聯手撐盤大立光翻紅跟進",
+      "title": "《熱門族群》股王、股后聯手撐盤 大立光翻紅跟進 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6385282001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Wed, 09 Dec 2026 02:16:00 GMT",
+      "stocks": [
+        {
+          "symbol": "5274",
+          "name": "信驊",
+          "point": "股王走高翻紅",
+          "limitUp": false
+        },
+        {
+          "symbol": "3443",
+          "name": "創意",
+          "point": "11月營收創高、重返股后",
+          "limitUp": false
+        },
+        {
+          "symbol": "3008",
+          "name": "大立光",
+          "point": "高價股帶動翻紅",
+          "limitUp": false
+        },
+        {
+          "symbol": "3653",
+          "name": "健策",
+          "point": "營收亮眼但股價下跌",
+          "limitUp": false
+        }
+      ],
+      "background": "美國科技與半導體股走弱壓抑大盤，高價IC設計及指標股受營收利多激勵，展現抗跌力道。",
+      "themeTags": [
+        "需求驅動"
       ]
     },
     {
