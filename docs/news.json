@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-09T14:02:18.907+08:00",
-  "generatedAt": "2026-12-09T06:02:18.907Z",
+  "asOf": "2026-12-09T17:41:22.928+08:00",
+  "generatedAt": "2026-12-09T09:41:22.928Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -36,6 +36,23 @@
       "limitUp": false
     },
     {
+      "symbol": "6213",
+      "name": "聯茂",
+      "days": 4,
+      "dates": [
+        "12/9",
+        "12/6",
+        "12/5",
+        "12/4"
+      ],
+      "mentions": 6,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/3"
+      ]
+    },
+    {
       "symbol": "2454",
       "name": "聯發科",
       "days": 4,
@@ -47,23 +64,6 @@
       ],
       "mentions": 6,
       "limitUp": false
-    },
-    {
-      "symbol": "6213",
-      "name": "聯茂",
-      "days": 4,
-      "dates": [
-        "12/9",
-        "12/6",
-        "12/5",
-        "12/4"
-      ],
-      "mentions": 5,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "12/3"
-      ]
     },
     {
       "symbol": "2383",
@@ -81,6 +81,19 @@
       "luwd": [
         "12/3"
       ]
+    },
+    {
+      "symbol": "3491",
+      "name": "昇達科",
+      "days": 4,
+      "dates": [
+        "12/9",
+        "12/8",
+        "12/4",
+        "12/3"
+      ],
+      "mentions": 4,
+      "limitUp": false
     },
     {
       "symbol": "7765",
@@ -116,7 +129,7 @@
       "status": "創新高",
       "dist": 0,
       "limitUp": true,
-      "pct": 9.9,
+      "pct": 9.8,
       "luw": 5,
       "luwd": [
         "12/8",
@@ -137,7 +150,16 @@
         "12/3"
       ],
       "mentions": 4,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 10,
+      "luw": 5,
+      "luwd": [
+        "12/8",
+        "12/7",
+        "12/4",
+        "12/3",
+        "12/2"
+      ]
     },
     {
       "symbol": "6697",
@@ -221,16 +243,7 @@
         "12/7"
       ],
       "mentions": 3,
-      "limitUp": true,
-      "pct": 10,
-      "luw": 5,
-      "luwd": [
-        "12/8",
-        "12/7",
-        "12/4",
-        "12/3",
-        "12/2"
-      ]
+      "limitUp": false
     },
     {
       "symbol": "6148",
@@ -243,27 +256,6 @@
       ],
       "mentions": 3,
       "limitUp": false
-    },
-    {
-      "symbol": "3491",
-      "name": "昇達科",
-      "days": 3,
-      "dates": [
-        "12/8",
-        "12/4",
-        "12/3"
-      ],
-      "mentions": 3,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 5,
-      "luwd": [
-        "12/8",
-        "12/7",
-        "12/4",
-        "12/3",
-        "12/2"
-      ]
     },
     {
       "symbol": "3029",
@@ -431,6 +423,43 @@
   ],
   "news": [
     {
+      "gid": "CBMi3wJBVV95cUxNY1BOcGtGZUNWU3dyMjZTOXpfVDVwU1hOdFE2ZU9ENk5IQWFBSnRvQWVoYkFYUTUzVWdWZUZjMEFGNXFpT2FhNnZsU09UX1FGQWFkcHQyckZiR3l4UzB4VHhYVXRiYnFMTnVhdFctTmRIZzVjbWoyS3JWNkhvblpjUURfYmtVQ1k0MnJRcVJEQWpOdjlDeC0xc2tkZl9fUU9aYThHOXJEUFdZMUdBOW5qREg4TGUzYXdET1NCaUdZcE9NVmZ4aWJoQS1QU2J4UXB1UlN5UGJleGhlRWEtZXVZbkUwR0VjNU9pQ1VQTVlwNUxyZnRiMjhMVTZ1Z3lRTmRzajRyMm9MdG5uVGg1bzc1cDJETTVfQlBYWV9jandZZTVKUk1EWXpmWEZYOFhmeGE1RTVqOEVUU1VyaHB6VVQwalFiUFZwN3dITjFiWHlVdWZPbEo4dEY0WlpoajhQNlE",
+      "tkey": "台股違約交割不停爆！5大熱門族群成少年股神斷頭台",
+      "title": "台股違約交割不停爆！「5大熱門族群」成少年股神斷頭台 - Yahoo新聞",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%81%95%E7%B4%84%E4%BA%A4%E5%89%B2%E4%B8%8D%E5%81%9C%E7%88%86-5%E5%A4%A7%E7%86%B1%E9%96%80%E6%97%8F%E7%BE%A4-%E6%88%90%E5%B0%91%E5%B9%B4%E8%82%A1%E7%A5%9E%E6%96%B7%E9%A0%AD%E5%8F%B0-083900671.html",
+      "source": "Yahoo新聞",
+      "pubDate": "Wed, 09 Dec 2026 08:39:00 GMT",
+      "stocks": [
+        {
+          "symbol": "6510",
+          "name": "精測",
+          "point": "違約交割金額3063萬元",
+          "limitUp": false
+        },
+        {
+          "symbol": "3491",
+          "name": "昇達科",
+          "point": "違約交割金額1280萬元",
+          "limitUp": false
+        },
+        {
+          "symbol": "6213",
+          "name": "聯茂",
+          "point": "單日個股最高違約金額居冠",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/3"
+          ]
+        }
+      ],
+      "background": "台股震盪劇烈，光通訊、PCB／CCL、IC設計等熱門族群成當沖重災區，少年股神操作失利頻爆違約交割。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxNd0pxdVlEbnRVUTVGSWdnTmRXanRjR3Iwck1JbEQ5SU56bFo1cUItNWdveFhmUDV3YlpXSEYyazZvT1JtYjFQRnlKai1YdFhEVU1JWko0U0NBTVI0UVFhZ0tfLVpfT3Z4ajdBbFVVWFVDQ2l2akpzeWtZRThSRExIVkVxVFBTajY3",
       "tkey": "熱門族群生技避風港！5檔閃紅燈浩鼎、美時氣盛",
       "title": "《熱門族群》生技避風港！5檔閃紅燈 浩鼎、美時氣盛 - 富聯網",
@@ -442,13 +471,31 @@
           "symbol": "4174",
           "name": "浩鼎",
           "point": "ADC新藥授權、亮燈漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/8",
+            "12/7",
+            "12/4",
+            "12/3",
+            "12/2"
+          ]
         },
         {
           "symbol": "4198",
           "name": "欣大健康",
           "point": "生技買氣升溫、亮燈攻頂",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 5,
+          "luwd": [
+            "12/8",
+            "12/7",
+            "12/4",
+            "12/3",
+            "12/2"
+          ]
         },
         {
           "symbol": "1795",
@@ -461,16 +508,7 @@
           "symbol": "6130",
           "name": "上亞科技",
           "point": "生技族群強勢、亮燈攻頂",
-          "limitUp": true,
-          "pct": 9.8,
-          "luw": 5,
-          "luwd": [
-            "12/8",
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "4167",
@@ -591,16 +629,7 @@
           "symbol": "6865",
           "name": "偉康科技",
           "point": "資安概念股亮燈",
-          "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/8",
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "2468",
@@ -619,7 +648,7 @@
           "status": "創新高",
           "dist": 0,
           "limitUp": true,
-          "pct": 9.9,
+          "pct": 9.8,
           "luw": 5,
           "luwd": [
             "12/8",
@@ -633,7 +662,16 @@
           "symbol": "8272",
           "name": "全景軟體",
           "point": "資安概念股走強",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/8",
+            "12/7",
+            "12/4",
+            "12/3",
+            "12/2"
+          ]
         },
         {
           "symbol": "6148",
@@ -670,7 +708,16 @@
           "symbol": "6423",
           "name": "億而得",
           "point": "跟進大漲",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/8",
+            "12/7",
+            "12/4",
+            "12/3",
+            "12/2"
+          ]
         },
         {
           "symbol": "2412",
@@ -966,15 +1013,7 @@
           "name": "新漢",
           "point": "機器人族群接力攻頂",
           "limitUp": true,
-          "pct": 9.8,
-          "luw": 5,
-          "luwd": [
-            "12/8",
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2"
-          ]
+          "pct": 9.8
         },
         {
           "symbol": "2395",
@@ -1105,15 +1144,7 @@
           "name": "昇達科",
           "point": "強攻漲停領漲",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/8",
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "3105",
@@ -1122,15 +1153,7 @@
           "status": "逼近新高",
           "dist": -8.9,
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/8",
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "3701",
@@ -1212,7 +1235,15 @@
           "symbol": "8272",
           "name": "全景軟體",
           "point": "同步下探跌停",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/8",
+            "12/7",
+            "12/4",
+            "12/3",
+            "12/2"
+          ]
         },
         {
           "symbol": "3029",
@@ -1243,15 +1274,7 @@
           "name": "偉康科技",
           "point": "無密碼身分認證強勢",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/8",
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2"
-          ]
+          "pct": 10
         },
         {
           "symbol": "6590",
@@ -1289,15 +1312,7 @@
           "name": "新漢",
           "point": "營收倍增、高鎖漲停",
           "limitUp": true,
-          "pct": 9.8,
-          "luw": 5,
-          "luwd": [
-            "12/8",
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2"
-          ]
+          "pct": 9.8
         },
         {
           "symbol": "6245",
@@ -1312,15 +1327,7 @@
           "name": "廣積",
           "point": "逆勢強漲半根停",
           "limitUp": true,
-          "pct": 9.6,
-          "luw": 5,
-          "luwd": [
-            "12/8",
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2"
-          ]
+          "pct": 9.6
         },
         {
           "symbol": "3022",

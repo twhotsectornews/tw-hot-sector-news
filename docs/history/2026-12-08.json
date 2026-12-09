@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-09T06:02:18.904Z",
+  "updatedAt": "2026-12-09T09:41:22.924Z",
   "news": [
     {
       "gid": "CBMiakFVX3lxTE9NLWtoV0hJdUpFYXZVb0o0eFY5TnZhLUJIWHFYWlN1YTNBZllDTGE4d1lsaDMxb00tZ1ZLamRlUDd1Y1hjLVozNlg1RmMwSjAzSmU1RGttLV9SZ1FoMFF2WllYWmF0WS1hS1E",
@@ -128,15 +128,7 @@
           "name": "新漢",
           "point": "機器人族群接力攻頂",
           "limitUp": true,
-          "pct": 9.8,
-          "luw": 5,
-          "luwd": [
-            "12/8",
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2"
-          ]
+          "pct": 9.8
         },
         {
           "symbol": "2395",
@@ -267,15 +259,7 @@
           "name": "昇達科",
           "point": "強攻漲停領漲",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/8",
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "3105",
@@ -284,15 +268,7 @@
           "status": "逼近新高",
           "dist": -8.9,
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/8",
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "3701",
@@ -374,7 +350,15 @@
           "symbol": "8272",
           "name": "全景軟體",
           "point": "同步下探跌停",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/8",
+            "12/7",
+            "12/4",
+            "12/3",
+            "12/2"
+          ]
         },
         {
           "symbol": "3029",
@@ -405,15 +389,7 @@
           "name": "偉康科技",
           "point": "無密碼身分認證強勢",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/8",
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2"
-          ]
+          "pct": 10
         },
         {
           "symbol": "6590",
@@ -451,15 +427,7 @@
           "name": "新漢",
           "point": "營收倍增、高鎖漲停",
           "limitUp": true,
-          "pct": 9.8,
-          "luw": 5,
-          "luwd": [
-            "12/8",
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2"
-          ]
+          "pct": 9.8
         },
         {
           "symbol": "6245",
@@ -474,15 +442,7 @@
           "name": "廣積",
           "point": "逆勢強漲半根停",
           "limitUp": true,
-          "pct": 9.6,
-          "luw": 5,
-          "luwd": [
-            "12/8",
-            "12/7",
-            "12/4",
-            "12/3",
-            "12/2"
-          ]
+          "pct": 9.6
         },
         {
           "symbol": "3022",
