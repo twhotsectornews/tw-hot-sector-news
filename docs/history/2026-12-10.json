@@ -1,0 +1,369 @@
+{
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-10T17:26:35.052Z",
+  "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxQQ1lQRk5MeGhZTjZUano2NmxRZzJnWTVBcjRTenNyMU5ySXJTMjNTNndjZFJZUzZjcTh3Y3ZwM0ZRQWRnR1lOQ2xUQkZhVlBKQk1qVzZWeXhpaHpmNkF2amhpc0NBZ2VRTEhhX1V6QWEycnFGLVVOV2ZxRnQ5QngzTnh4bUJYSzVS",
+      "tkey": "熱門族群台積電第3季營收市占衝74％世界先進遭陸廠超車退居第9",
+      "title": "《熱門族群》台積電第3季營收市占衝74％ 世界先進遭陸廠超車退居第9 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6387466001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Thu, 10 Dec 2026 06:51:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "第3季營收市占衝74％",
+          "limitUp": false
+        },
+        {
+          "symbol": "8110",
+          "name": "世界先進",
+          "point": "遭陸廠超車退居第9",
+          "limitUp": false
+        },
+        {
+          "symbol": "6770",
+          "name": "力積電",
+          "point": "守住第10名",
+          "limitUp": false
+        },
+        {
+          "symbol": "2303",
+          "name": "聯電",
+          "point": "穩坐全球第4",
+          "limitUp": false
+        }
+      ],
+      "background": "受惠iPhone新機備貨與AI晶片放量，全球晶圓代工產值創新高，國際指標大廠台積電穩居龍頭，台廠表現分歧。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxPZ1kwTUk4TmZrR3pxYjQ0R0N4M2lnYm9KZk9sMDZoYm9jS1ZxamNlWHdGYm1BekRKVzJwdVNUMUFDYVlVUHVHTGxMdDl5WGlnQmExTHFzZVd0b1JZZWpfTmlJMWV1c210S21vX3RCdTkyQ0xfQ0N4c1gwWTVQaXlhMmE0dDNoV2NZ",
+      "tkey": "熱門族群博通財報報喜！聯發科漲近6％領軍概念股力旺黑翻紅",
+      "title": "《熱門族群》博通財報報喜！聯發科漲近6％領軍概念股 力旺黑翻紅 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6387146001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Thu, 10 Dec 2026 05:50:00 GMT",
+      "stocks": [
+        {
+          "symbol": "3264",
+          "name": "欣銓",
+          "point": "博通財報報喜概念股帶頭衝",
+          "limitUp": false
+        },
+        {
+          "symbol": "3380",
+          "name": "明泰",
+          "point": "博通財報報喜概念股帶頭衝",
+          "limitUp": false
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "point": "漲近6％領軍概念股",
+          "limitUp": false
+        },
+        {
+          "symbol": "3529",
+          "name": "力旺",
+          "point": "股價由黑翻紅",
+          "limitUp": false
+        }
+      ],
+      "background": "網通晶片大廠博通財報釋出強勁AI晶片展望並上修營收目標，帶動台灣ASIC與網通概念股走揚，產業需求由AI題材強力驅動。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxOU29YckpadURDenRSdlljVWV3R2wtZ2JaNDNGTUlfUXBxVW9zU2xDTndGWlRnZ05KMUJhcXM1eThxdEpMNjZMbW1GZmRIUU52VHJVejVYUUR0aHlscEVzSE14SmpkX1RGd2xHTzdEVkdMMWVYUUxCc0pmWVpKSDd5R2NLVERxUUY5",
+      "tkey": "熱門族群玻纖布四雄點火！台玻成交量衝個股第一、德宏鎖漲停",
+      "title": "《熱門族群》玻纖布四雄點火！台玻成交量衝個股第一、德宏鎖漲停 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6386994001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Thu, 10 Dec 2026 04:14:00 GMT",
+      "stocks": [
+        {
+          "symbol": "1802",
+          "name": "台玻",
+          "point": "成交量第一、漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "1815",
+          "name": "富喬",
+          "point": "放量勁揚半根漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "5340",
+          "name": "建榮",
+          "point": "強勢上漲6-8%",
+          "limitUp": false
+        },
+        {
+          "symbol": "5475",
+          "name": "德宏",
+          "point": "漲停鎖死",
+          "limitUp": true,
+          "pct": 9.7,
+          "luw": 5,
+          "luwd": [
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7",
+            "12/4"
+          ]
+        }
+      ],
+      "background": "AI伺服器與高速傳輸需求帶動高階玻纖布規格升級，Low Dk與Low CTE需求大增，產業迎來新一波成長契機。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxNYWxPcDBiVWZQb0txTUkyZXdMOVlpWGtWaE5wTHFqOWVCcUswVm5OeXpGVXRNdHd4a2VaVXI5WGJRRVhQN1dtUWpKV3FXMWNvS1ZOSTdwVF9YXzlvaXpvNmJzTjBiaXFCMTB6U096dVo4c1owTm16WXhxQjU4cnU3TEhLTGNqVU5B",
+      "tkey": "熱門族群馬斯克盛讚！機器人來真的10檔噴頂卡C位",
+      "title": "《熱門族群》馬斯克盛讚！機器人來真的 10檔噴頂卡C位 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealTimeNews/NewsContent.aspx?SN=6386950001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Thu, 10 Dec 2026 03:41:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2359",
+          "name": "所羅門",
+          "point": "機器人族群亮燈漲停",
+          "limitUp": true,
+          "pct": 9.6,
+          "luw": 1,
+          "luwd": [
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "4576",
+          "name": "大銀微系統",
+          "point": "11月營收改寫單月新高",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "4562",
+          "name": "穎漢",
+          "point": "機器人概念股強勢攻頂",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 1,
+          "luwd": [
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "3379",
+          "name": "彬台",
+          "point": "機器人概念股亮燈",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7",
+            "12/4"
+          ]
+        },
+        {
+          "symbol": "5474",
+          "name": "聰泰",
+          "point": "機器人概念股亮燈",
+          "limitUp": true,
+          "pct": 9.7,
+          "luw": 5,
+          "luwd": [
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7",
+            "12/4"
+          ]
+        },
+        {
+          "symbol": "7750",
+          "name": "新代",
+          "point": "機器人概念股強勢攻頂",
+          "limitUp": true,
+          "pct": 9.7,
+          "luw": 1,
+          "luwd": [
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "8374",
+          "name": "羅昇",
+          "point": "機器人概念股亮燈",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 1,
+          "luwd": [
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "4561",
+          "name": "健椿",
+          "point": "機器人概念股強勢攻頂",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7",
+            "12/4"
+          ]
+        },
+        {
+          "symbol": "2233",
+          "name": "宇隆",
+          "point": "機器人概念股亮燈",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "3564",
+          "name": "其陽",
+          "point": "機器人概念股強勢攻頂",
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 5,
+          "luwd": [
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7",
+            "12/4"
+          ]
+        },
+        {
+          "symbol": "4585",
+          "name": "達明",
+          "point": "獲國際大廠全球供應商名單",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "開盤秒填息挹注多方",
+          "limitUp": false
+        }
+      ],
+      "background": "馬斯克看好未來機器人普及，特斯拉Optimus展示帶動全球人形機器人及零組件需求升溫。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
+    {
+      "gid": "CBMiTEFVX3lxTE5UaGhKbndFYkFGVUt1V25iNkxpeVdvb3FpRzlYZ0txM0tib1ZoVUNOaHVXMEVTLW9aY2NmWUstYUJPei1lQXlPSHFvTDI",
+      "tkey": "1210台股熱門族群與個股分析_量縮資金挑營收，智邦、健鼎、創意突圍，生技個股接棒",
+      "title": "1210 台股熱門族群與個股分析_量縮資金挑營收，智邦、健鼎、創意突圍，生技個股接棒 - 聚財網",
+      "url": "https://news.wearn.com/c2164662.html",
+      "source": "聚財網",
+      "pubDate": "Thu, 10 Dec 2026 02:06:25 GMT",
+      "stocks": [
+        {
+          "symbol": "2345",
+          "name": "智邦",
+          "point": "資金挑營收突圍",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/9"
+          ]
+        },
+        {
+          "symbol": "2368",
+          "name": "金像電",
+          "point": "量縮資金點名",
+          "limitUp": false
+        },
+        {
+          "symbol": "3665",
+          "name": "創意",
+          "point": "量縮資金點名",
+          "limitUp": false
+        }
+      ],
+      "background": "台股受國際總經與美股波動影響震盪，資金轉向挑選具有實際營收支撐的個股與族群突圍。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxPSG9sZHd5SGlsb0tiSmQxLXU3Y3NsRHBBazJlVlJCXzc0cFNrVV9QcjR0N0pnRFZ2WHVfYi04WHFvREJuODdXaVFqUmRObHVGVlJpWWFzNE5EREtXSWU0cnozc2FHUElqdDd5R1M3dXRhejhEMWw1YVk5NFBmaU5WVWtBQXZ3Skwz",
+      "tkey": "熱門族群強固型電腦三雄前11月業績告捷",
+      "title": "《熱門族群》強固型電腦三雄 前11月業績告捷 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6386570001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Thu, 10 Dec 2026 00:11:00 GMT",
+      "stocks": [
+        {
+          "symbol": "3005",
+          "name": "神基",
+          "point": "前11月營收年增雙位數創高",
+          "limitUp": false
+        },
+        {
+          "symbol": "2364",
+          "name": "倫飛",
+          "point": "前11月累計營收創18年同期新高",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "3213",
+          "name": "茂訊",
+          "point": "全年業績拚創新高目標提前達陣",
+          "limitUp": false
+        }
+      ],
+      "background": "強固型電腦受惠歐美聯邦政府及國防預算持續投入，軍工警用與公共事業升級汰換需求增溫，產業景氣穩健成長。",
+      "themeTags": [
+        "需求驅動",
+        "政策關稅"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-10T10:42:08.145Z",
+  "updatedAt": "2026-12-10T17:26:35.053Z",
   "news": [
     {
       "gid": "CBMi3wJBVV95cUxNY1BOcGtGZUNWU3dyMjZTOXpfVDVwU1hOdFE2ZU9ENk5IQWFBSnRvQWVoYkFYUTUzVWdWZUZjMEFGNXFpT2FhNnZsU09UX1FGQWFkcHQyckZiR3l4UzB4VHhYVXRiYnFMTnVhdFctTmRIZzVjbWoyS3JWNkhvblpjUURfYmtVQ1k0MnJRcVJEQWpOdjlDeC0xc2tkZl9fUU9aYThHOXJEUFdZMUdBOW5qREg4TGUzYXdET1NCaUdZcE9NVmZ4aWJoQS1QU2J4UXB1UlN5UGJleGhlRWEtZXVZbkUwR0VjNU9pQ1VQTVlwNUxyZnRiMjhMVTZ1Z3lRTmRzajRyMm9MdG5uVGg1bzc1cDJETTVfQlBYWV9jandZZTVKUk1EWXpmWEZYOFhmeGE1RTVqOEVUU1VyaHB6VVQwalFiUFZwN3dITjFiWHlVdWZPbEo4dEY0WlpoajhQNlE",
@@ -26,11 +26,7 @@
           "symbol": "6213",
           "name": "聯茂",
           "point": "單日個股最高違約金額居冠",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "12/3"
-          ]
+          "limitUp": false
         }
       ],
       "background": "台股震盪劇烈，光通訊、PCB／CCL、IC設計等熱門族群成當沖重災區，少年股神操作失利頻爆違約交割。",
@@ -55,11 +51,11 @@
           "pct": 10,
           "luw": 5,
           "luwd": [
+            "12/10",
             "12/9",
             "12/8",
             "12/7",
-            "12/4",
-            "12/3"
+            "12/4"
           ]
         },
         {
@@ -156,8 +152,8 @@
           "limitUp": false,
           "luw": 2,
           "luwd": [
-            "12/4",
-            "12/3"
+            "12/10",
+            "12/4"
           ]
         },
         {
@@ -167,8 +163,8 @@
           "limitUp": false,
           "luw": 2,
           "luwd": [
-            "12/4",
-            "12/3"
+            "12/10",
+            "12/4"
           ]
         },
         {
@@ -188,10 +184,9 @@
           "name": "資拓宏宇",
           "point": "資安概念股攻漲停",
           "limitUp": false,
-          "luw": 2,
+          "luw": 1,
           "luwd": [
-            "12/4",
-            "12/3"
+            "12/4"
           ]
         },
         {
@@ -214,11 +209,7 @@
           "point": "資安概念股漲停",
           "limitUp": false,
           "status": "高檔修正",
-          "dist": -11.7,
-          "luw": 1,
-          "luwd": [
-            "12/3"
-          ]
+          "dist": -11.7
         },
         {
           "symbol": "6590",
@@ -230,11 +221,11 @@
           "pct": 9.8,
           "luw": 5,
           "luwd": [
+            "12/10",
             "12/9",
             "12/8",
             "12/7",
-            "12/4",
-            "12/3"
+            "12/4"
           ]
         },
         {
@@ -259,11 +250,11 @@
           "dist": -13.1,
           "luw": 5,
           "luwd": [
+            "12/10",
             "12/9",
             "12/8",
             "12/7",
-            "12/4",
-            "12/3"
+            "12/4"
           ]
         },
         {
@@ -278,8 +269,9 @@
           "point": "新入列觸及漲停",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 1,
+          "luw": 2,
           "luwd": [
+            "12/10",
             "12/9"
           ]
         },
@@ -297,11 +289,11 @@
           "pct": 10,
           "luw": 5,
           "luwd": [
+            "12/10",
             "12/9",
             "12/8",
             "12/7",
-            "12/4",
-            "12/3"
+            "12/4"
           ]
         },
         {
@@ -388,7 +380,11 @@
           "symbol": "3653",
           "name": "健策",
           "point": "營收亮眼但股價下跌",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/10"
+          ]
         }
       ],
       "background": "美國科技與半導體股走弱壓抑大盤，高價IC設計及指標股受營收利多激勵，展現抗跌力道。",
@@ -414,11 +410,7 @@
           "symbol": "6213",
           "name": "聯茂",
           "point": "單筆違約最高紀錄",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "12/3"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "2377",
