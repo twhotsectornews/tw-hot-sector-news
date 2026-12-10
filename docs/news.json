@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-10T14:03:45.290+08:00",
-  "generatedAt": "2026-12-10T06:03:45.290Z",
+  "asOf": "2026-12-10T17:42:15.587+08:00",
+  "generatedAt": "2026-12-10T09:42:15.587Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -17,7 +17,34 @@
         "12/5",
         "12/4"
       ],
-      "mentions": 10,
+      "mentions": 11,
+      "limitUp": false
+    },
+    {
+      "symbol": "2454",
+      "name": "聯發科",
+      "days": 5,
+      "dates": [
+        "12/10",
+        "12/9",
+        "12/8",
+        "12/5",
+        "12/4"
+      ],
+      "mentions": 7,
+      "limitUp": false
+    },
+    {
+      "symbol": "3529",
+      "name": "力旺",
+      "days": 4,
+      "dates": [
+        "12/10",
+        "12/9",
+        "12/7",
+        "12/4"
+      ],
+      "mentions": 6,
       "limitUp": false
     },
     {
@@ -36,19 +63,6 @@
       "luwd": [
         "12/3"
       ]
-    },
-    {
-      "symbol": "2454",
-      "name": "聯發科",
-      "days": 4,
-      "dates": [
-        "12/9",
-        "12/8",
-        "12/5",
-        "12/4"
-      ],
-      "mentions": 6,
-      "limitUp": false
     },
     {
       "symbol": "6590",
@@ -87,18 +101,6 @@
       "mentions": 4,
       "status": "逼近新高",
       "dist": -3.9,
-      "limitUp": false
-    },
-    {
-      "symbol": "3529",
-      "name": "力旺",
-      "days": 3,
-      "dates": [
-        "12/9",
-        "12/7",
-        "12/4"
-      ],
-      "mentions": 5,
       "limitUp": false
     },
     {
@@ -155,15 +157,7 @@
       ],
       "mentions": 4,
       "limitUp": true,
-      "pct": 10,
-      "luw": 5,
-      "luwd": [
-        "12/9",
-        "12/8",
-        "12/7",
-        "12/4",
-        "12/3"
-      ]
+      "pct": 10
     },
     {
       "symbol": "3029",
@@ -295,6 +289,28 @@
       "dist": -5.3
     },
     {
+      "symbol": "2303",
+      "name": "聯電",
+      "days": 2,
+      "dates": [
+        "12/10",
+        "12/4"
+      ],
+      "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "3380",
+      "name": "明泰",
+      "days": 2,
+      "dates": [
+        "12/10",
+        "12/8"
+      ],
+      "mentions": 3,
+      "limitUp": false
+    },
+    {
       "symbol": "7767",
       "name": "仁大資訊",
       "days": 2,
@@ -305,7 +321,15 @@
       "mentions": 3,
       "status": "高檔修正",
       "dist": -13.1,
-      "limitUp": false
+      "limitUp": false,
+      "luw": 5,
+      "luwd": [
+        "12/9",
+        "12/8",
+        "12/7",
+        "12/4",
+        "12/3"
+      ]
     },
     {
       "symbol": "3443",
@@ -389,36 +413,87 @@
       ],
       "mentions": 2,
       "limitUp": false
-    },
-    {
-      "symbol": "2374",
-      "name": "佳能",
-      "days": 2,
-      "dates": [
-        "12/9",
-        "12/8"
-      ],
-      "mentions": 2,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 1,
-      "luwd": [
-        "12/9"
-      ]
-    },
-    {
-      "symbol": "3653",
-      "name": "健策",
-      "days": 2,
-      "dates": [
-        "12/9",
-        "12/7"
-      ],
-      "mentions": 2,
-      "limitUp": false
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxQQ1lQRk5MeGhZTjZUano2NmxRZzJnWTVBcjRTenNyMU5ySXJTMjNTNndjZFJZUzZjcTh3Y3ZwM0ZRQWRnR1lOQ2xUQkZhVlBKQk1qVzZWeXhpaHpmNkF2amhpc0NBZ2VRTEhhX1V6QWEycnFGLVVOV2ZxRnQ5QngzTnh4bUJYSzVS",
+      "tkey": "熱門族群台積電第3季營收市占衝74％世界先進遭陸廠超車退居第9",
+      "title": "《熱門族群》台積電第3季營收市占衝74％ 世界先進遭陸廠超車退居第9 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6387466001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Thu, 10 Dec 2026 06:51:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "第3季營收市占衝74％",
+          "limitUp": false
+        },
+        {
+          "symbol": "8110",
+          "name": "世界先進",
+          "point": "遭陸廠超車退居第9",
+          "limitUp": false
+        },
+        {
+          "symbol": "6770",
+          "name": "力積電",
+          "point": "守住第10名",
+          "limitUp": false
+        },
+        {
+          "symbol": "2303",
+          "name": "聯電",
+          "point": "穩坐全球第4",
+          "limitUp": false
+        }
+      ],
+      "background": "受惠iPhone新機備貨與AI晶片放量，全球晶圓代工產值創新高，國際指標大廠台積電穩居龍頭，台廠表現分歧。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxPZ1kwTUk4TmZrR3pxYjQ0R0N4M2lnYm9KZk9sMDZoYm9jS1ZxamNlWHdGYm1BekRKVzJwdVNUMUFDYVlVUHVHTGxMdDl5WGlnQmExTHFzZVd0b1JZZWpfTmlJMWV1c210S21vX3RCdTkyQ0xfQ0N4c1gwWTVQaXlhMmE0dDNoV2NZ",
+      "tkey": "熱門族群博通財報報喜！聯發科漲近6％領軍概念股力旺黑翻紅",
+      "title": "《熱門族群》博通財報報喜！聯發科漲近6％領軍概念股 力旺黑翻紅 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6387146001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Thu, 10 Dec 2026 05:50:00 GMT",
+      "stocks": [
+        {
+          "symbol": "3264",
+          "name": "欣銓",
+          "point": "博通財報報喜概念股帶頭衝",
+          "limitUp": false
+        },
+        {
+          "symbol": "3380",
+          "name": "明泰",
+          "point": "博通財報報喜概念股帶頭衝",
+          "limitUp": false
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "point": "漲近6％領軍概念股",
+          "limitUp": false
+        },
+        {
+          "symbol": "3529",
+          "name": "力旺",
+          "point": "股價由黑翻紅",
+          "limitUp": false
+        }
+      ],
+      "background": "網通晶片大廠博通財報釋出強勁AI晶片展望並上修營收目標，帶動台灣ASIC與網通概念股走揚，產業需求由AI題材強力驅動。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxOU29YckpadURDenRSdlljVWV3R2wtZ2JaNDNGTUlfUXBxVW9zU2xDTndGWlRnZ05KMUJhcXM1eThxdEpMNjZMbW1GZmRIUU52VHJVejVYUUR0aHlscEVzSE14SmpkX1RGd2xHTzdEVkdMMWVYUUxCc0pmWVpKSDd5R2NLVERxUUY5",
       "tkey": "熱門族群玻纖布四雄點火！台玻成交量衝個股第一、德宏鎖漲停",
@@ -451,7 +526,15 @@
           "name": "德宏",
           "point": "漲停鎖死",
           "limitUp": true,
-          "pct": 9.7
+          "pct": 9.7,
+          "luw": 5,
+          "luwd": [
+            "12/9",
+            "12/8",
+            "12/7",
+            "12/4",
+            "12/3"
+          ]
         }
       ],
       "background": "AI伺服器與高速傳輸需求帶動高階玻纖布規格升級，Low Dk與Low CTE需求大增，產業迎來新一波成長契機。",
@@ -493,14 +576,31 @@
           "symbol": "3379",
           "name": "彬台",
           "point": "機器人概念股亮燈",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/9",
+            "12/8",
+            "12/7",
+            "12/4",
+            "12/3"
+          ]
         },
         {
           "symbol": "5474",
           "name": "聰泰",
           "point": "機器人概念股亮燈",
           "limitUp": true,
-          "pct": 9.7
+          "pct": 9.7,
+          "luw": 5,
+          "luwd": [
+            "12/9",
+            "12/8",
+            "12/7",
+            "12/4",
+            "12/3"
+          ]
         },
         {
           "symbol": "7750",
@@ -521,7 +621,15 @@
           "name": "健椿",
           "point": "機器人概念股強勢攻頂",
           "limitUp": true,
-          "pct": 9.9
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/9",
+            "12/8",
+            "12/7",
+            "12/4",
+            "12/3"
+          ]
         },
         {
           "symbol": "2233",
@@ -700,15 +808,7 @@
           "name": "欣大健康",
           "point": "生技買氣升溫、亮燈攻頂",
           "limitUp": true,
-          "pct": 9.8,
-          "luw": 5,
-          "luwd": [
-            "12/9",
-            "12/8",
-            "12/7",
-            "12/4",
-            "12/3"
-          ]
+          "pct": 9.8
         },
         {
           "symbol": "1795",
@@ -883,15 +983,7 @@
           "name": "全景軟體",
           "point": "資安概念股走強",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/9",
-            "12/8",
-            "12/7",
-            "12/4",
-            "12/3"
-          ]
+          "pct": 10
         },
         {
           "symbol": "6148",
@@ -905,7 +997,15 @@
           "point": "資安概念股漲停",
           "limitUp": false,
           "status": "高檔修正",
-          "dist": -13.1
+          "dist": -13.1,
+          "luw": 5,
+          "luwd": [
+            "12/9",
+            "12/8",
+            "12/7",
+            "12/4",
+            "12/3"
+          ]
         },
         {
           "symbol": "6697",

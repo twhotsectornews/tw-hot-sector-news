@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-10T06:03:45.286Z",
+  "updatedAt": "2026-12-10T09:42:15.584Z",
   "news": [
     {
       "gid": "CBMi3wJBVV95cUxNY1BOcGtGZUNWU3dyMjZTOXpfVDVwU1hOdFE2ZU9ENk5IQWFBSnRvQWVoYkFYUTUzVWdWZUZjMEFGNXFpT2FhNnZsU09UX1FGQWFkcHQyckZiR3l4UzB4VHhYVXRiYnFMTnVhdFctTmRIZzVjbWoyS3JWNkhvblpjUURfYmtVQ1k0MnJRcVJEQWpOdjlDeC0xc2tkZl9fUU9aYThHOXJEUFdZMUdBOW5qREg4TGUzYXdET1NCaUdZcE9NVmZ4aWJoQS1QU2J4UXB1UlN5UGJleGhlRWEtZXVZbkUwR0VjNU9pQ1VQTVlwNUxyZnRiMjhMVTZ1Z3lRTmRzajRyMm9MdG5uVGg1bzc1cDJETTVfQlBYWV9jandZZTVKUk1EWXpmWEZYOFhmeGE1RTVqOEVUU1VyaHB6VVQwalFiUFZwN3dITjFiWHlVdWZPbEo4dEY0WlpoajhQNlE",
@@ -67,15 +67,7 @@
           "name": "欣大健康",
           "point": "生技買氣升溫、亮燈攻頂",
           "limitUp": true,
-          "pct": 9.8,
-          "luw": 5,
-          "luwd": [
-            "12/9",
-            "12/8",
-            "12/7",
-            "12/4",
-            "12/3"
-          ]
+          "pct": 9.8
         },
         {
           "symbol": "1795",
@@ -250,15 +242,7 @@
           "name": "全景軟體",
           "point": "資安概念股走強",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/9",
-            "12/8",
-            "12/7",
-            "12/4",
-            "12/3"
-          ]
+          "pct": 10
         },
         {
           "symbol": "6148",
@@ -272,7 +256,15 @@
           "point": "資安概念股漲停",
           "limitUp": false,
           "status": "高檔修正",
-          "dist": -13.1
+          "dist": -13.1,
+          "luw": 5,
+          "luwd": [
+            "12/9",
+            "12/8",
+            "12/7",
+            "12/4",
+            "12/3"
+          ]
         },
         {
           "symbol": "6697",
