@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-10T03:04:14.863Z",
+  "updatedAt": "2026-12-10T04:04:15.315Z",
   "news": [
     {
       "gid": "CBMiakFVX3lxTE9NLWtoV0hJdUpFYXZVb0o0eFY5TnZhLUJIWHFYWlN1YTNBZllDTGE4d1lsaDMxb00tZ1ZLamRlUDd1Y1hjLVozNlg1RmMwSjAzSmU1RGttLV9SZ1FoMFF2WllYWmF0WS1hS1E",
@@ -13,25 +13,25 @@
         {
           "symbol": "1303",
           "name": "南亞",
-          "point": "AI材料供不應求"
+          "point": "AI材料供不應求帶動營收"
         },
         {
           "symbol": "1301",
           "name": "台塑",
-          "point": "傳統旺季需求增"
+          "point": "第四季營收季增"
         },
         {
           "symbol": "1326",
           "name": "台化",
-          "point": "低庫存降載因應"
+          "point": "低庫存降載力守獲利"
         },
         {
           "symbol": "6505",
           "name": "台塑化",
-          "point": "油價震盪產能低"
+          "point": "油價高檔震盪輕裂廠降載"
         }
       ],
-      "background": "台塑四寶展望呈現兩樣情，AI電子材料需求熱絡推升南亞營運，傳統石化面臨油價震盪與需求低迷。",
+      "background": "傳統石化面臨油價下跌與需求低迷，唯台塑四寶中南亞受惠AI電子材料供不應求，產業呈兩樣情。",
       "themeTags": [
         "需求驅動",
         "循環位置"
@@ -85,27 +85,27 @@
       "pubDate": "Tue, 08 Dec 2026 06:27:43 GMT",
       "stocks": [
         {
-          "symbol": "1301",
-          "name": "台塑",
-          "point": "11月營收月減"
-        },
-        {
           "symbol": "1303",
           "name": "南亞",
-          "point": "AI材料助攻創高"
+          "point": "AI需求帶動11月營收創新高"
+        },
+        {
+          "symbol": "1301",
+          "name": "台塑",
+          "point": "11月營收月減年增"
         },
         {
           "symbol": "1326",
           "name": "台化",
-          "point": "原料成本支撐不足"
+          "point": "下游觀望導致11月營收衰退"
         },
         {
           "symbol": "6505",
           "name": "台塑化",
-          "point": "油價大跌營收衰退"
+          "point": "原油下跌致11月營收下滑"
         }
       ],
-      "background": "國際原油價格大跌與下游採購保守影響傳統石化表現，唯獨南亞受惠AI電子材料需求強勁逆勢創高。",
+      "background": "國際原油價格大跌與下游採購保守，使台塑四寶呈現三衰一增的格局，唯南亞靠AI電子材料創高。",
       "themeTags": [
         "需求驅動",
         "循環位置"
@@ -122,19 +122,19 @@
         {
           "symbol": "8234",
           "name": "新漢",
-          "point": "亮燈強攻漲停"
+          "point": "工業電腦與機器人概念鎖漲停"
         },
         {
           "symbol": "2395",
           "name": "研華",
-          "point": "11月營收創新高",
+          "point": "11月營收創歷史新高",
           "status": "逼近新高",
-          "dist": -9.8
+          "dist": -9.5
         },
         {
           "symbol": "6166",
           "name": "凌華",
-          "point": "單月營收改寫新猷",
+          "point": "11月營收改寫新猷",
           "luw": 1,
           "luwd": [
             "12/8"
@@ -143,12 +143,12 @@
         {
           "symbol": "2359",
           "name": "所羅門",
-          "point": "布局3D視覺強勢"
+          "point": "布局3D視覺與工業AI"
         },
         {
           "symbol": "6658",
           "name": "聯策",
-          "point": "機器人族群點名",
+          "point": "機器人概念強勢攻頂",
           "luw": 1,
           "luwd": [
             "12/8"
@@ -157,7 +157,7 @@
         {
           "symbol": "2405",
           "name": "輔信",
-          "point": "機器人族群點名",
+          "point": "機器人概念股亮燈",
           "luw": 1,
           "luwd": [
             "12/8"
@@ -166,7 +166,7 @@
         {
           "symbol": "3022",
           "name": "威強電",
-          "point": "營收亮眼逆勢強漲",
+          "point": "IPC族群逆勢強漲",
           "luw": 2,
           "luwd": [
             "12/8",
@@ -176,22 +176,22 @@
         {
           "symbol": "2417",
           "name": "圓剛",
-          "point": "多方力挺群起"
+          "point": "機器人族群群起攻之"
         },
         {
           "symbol": "3498",
           "name": "陽程",
-          "point": "多方力挺群起"
+          "point": "機器人族群群起攻之"
         },
         {
           "symbol": "6188",
           "name": "廣明",
-          "point": "多方力挺群起"
+          "point": "機器人族群群起攻之"
         },
         {
           "symbol": "2374",
           "name": "佳能",
-          "point": "多方力挺群起",
+          "point": "機器人族群群起攻之",
           "luw": 1,
           "luwd": [
             "12/9"
@@ -200,29 +200,29 @@
         {
           "symbol": "4576",
           "name": "大銀微系統",
-          "point": "漲多進行整理"
+          "point": "漲多進行震盪整理"
         },
         {
           "symbol": "6245",
           "name": "立端",
           "point": "資安題材觸頂",
           "status": "逼近新高",
-          "dist": -6.9
+          "dist": -5.3
         },
         {
           "symbol": "3088",
           "name": "艾訊",
-          "point": "逆勢強漲半根"
+          "point": "IPC族群逆勢強漲"
         },
         {
           "symbol": "6922",
           "name": "宸曜",
-          "point": "漲多震盪表現",
+          "point": "營收倍增漲多震盪",
           "status": "逼近新高",
-          "dist": -8.9
+          "dist": -8.3
         }
       ],
-      "background": "輝達與特斯拉等國際大廠看好實體AI與人形機器人商機，推升邊緣AI及工業電腦需求多頭並進。",
+      "background": "邊緣AI與實體AI需求多頭並進，輝達與特斯拉看好AI機器人商機，推動IPC與機器人供應鏈強彈。",
       "themeTags": [
         "需求驅動",
         "國際大廠"
