@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-10T05:04:53.790Z",
+  "updatedAt": "2026-12-10T06:03:45.287Z",
   "news": [
     {
       "gid": "CBMiakFVX3lxTE9NLWtoV0hJdUpFYXZVb0o0eFY5TnZhLUJIWHFYWlN1YTNBZllDTGE4d1lsaDMxb00tZ1ZLamRlUDd1Y1hjLVozNlg1RmMwSjAzSmU1RGttLV9SZ1FoMFF2WllYWmF0WS1hS1E",
@@ -13,25 +13,40 @@
         {
           "symbol": "1303",
           "name": "南亞",
-          "point": "AI材料供不應求營收看旺"
+          "point": "AI材料供不應求，營收攀高峰"
         },
         {
           "symbol": "1301",
           "name": "台塑",
-          "point": "受歲修及春節因素影響"
+          "point": "第四季營收季增，明年首季轉減"
         },
         {
           "symbol": "1326",
           "name": "台化",
-          "point": "降載減產以因應需求低迷"
+          "point": "低庫存降載因應，力守全年獲利"
         },
         {
           "symbol": "6505",
           "name": "台塑化",
-          "point": "輕油裂解廠產能利用率僅40%"
+          "point": "油價高檔震盪，輕裂廠產能低"
+        },
+        {
+          "symbol": "2408",
+          "name": "南亞科",
+          "point": "記憶體大反攻，股價飆漲5％"
+        },
+        {
+          "symbol": "8042",
+          "name": "品安",
+          "point": "記憶體族群強勢，亮燈漲停"
+        },
+        {
+          "symbol": "2344",
+          "name": "華邦電",
+          "point": "記憶體漲價反攻中卡關"
         }
       ],
-      "background": "中東地緣政治影響油價高檔震盪，AI電子材料需求持續強絡，傳統石化面臨庫存控管與減產壓力。",
+      "background": "台塑四寶營運展望兩樣情，傳統石化面臨油價震盪與需求低迷，南亞則受惠AI電子材料供不應求帶動成長，整體產業處於庫存調整與分化階段。",
       "themeTags": [
         "需求驅動",
         "循環位置"
@@ -85,27 +100,37 @@
       "pubDate": "Tue, 08 Dec 2026 06:27:43 GMT",
       "stocks": [
         {
-          "symbol": "1301",
-          "name": "台塑",
-          "point": "營收月減年增"
-        },
-        {
           "symbol": "1303",
           "name": "南亞",
-          "point": "AI材料助攻營收創新高"
+          "point": "AI需求強勁，創單月歷史新高"
+        },
+        {
+          "symbol": "1301",
+          "name": "台塑",
+          "point": "原油大跌影響，11月營收月減"
         },
         {
           "symbol": "1326",
           "name": "台化",
-          "point": "原料成本支撐不足營收減"
+          "point": "原料成本支撐不足，營收衰退"
         },
         {
           "symbol": "6505",
           "name": "台塑化",
-          "point": "原油下跌致營收衰退"
+          "point": "定檢與油價下跌，營收呈月減"
+        },
+        {
+          "symbol": "2408",
+          "name": "南亞科",
+          "point": "記憶體回購題材，股價強漲"
+        },
+        {
+          "symbol": "8042",
+          "name": "品安",
+          "point": "受記憶體題材激勵，亮燈漲停"
         }
       ],
-      "background": "台塑四寶11月營收表現分化，傳統石化面臨油價下跌與下游觀望，僅南亞因AI電子材料需求強勁而逆勢創高。",
+      "background": "受國際原油價格大幅下跌及下游客戶採購保守影響，台塑四寶11月營收普遍呈現衰退，僅南亞因AI電子材料需求逆勢創高。",
       "themeTags": [
         "需求驅動",
         "循環位置"

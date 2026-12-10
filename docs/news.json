@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-10T13:04:53.794+08:00",
-  "generatedAt": "2026-12-10T05:04:53.794Z",
+  "asOf": "2026-12-10T14:03:45.290+08:00",
+  "generatedAt": "2026-12-10T06:03:45.290Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -233,7 +233,8 @@
         "12/4"
       ],
       "mentions": 3,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 9.6
     },
     {
       "symbol": "4576",
@@ -449,7 +450,8 @@
           "symbol": "5475",
           "name": "德宏",
           "point": "漲停鎖死",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.7
         }
       ],
       "background": "AI伺服器與高速傳輸需求帶動高階玻纖布規格升級，Low Dk與Low CTE需求大增，產業迎來新一波成長契機。",
@@ -470,7 +472,8 @@
           "symbol": "2359",
           "name": "所羅門",
           "point": "機器人族群亮燈漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.6
         },
         {
           "symbol": "4576",
@@ -496,37 +499,43 @@
           "symbol": "5474",
           "name": "聰泰",
           "point": "機器人概念股亮燈",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.7
         },
         {
           "symbol": "7750",
           "name": "新代",
           "point": "機器人概念股強勢攻頂",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.7
         },
         {
           "symbol": "8374",
           "name": "羅昇",
           "point": "機器人概念股亮燈",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 10
         },
         {
           "symbol": "4561",
           "name": "健椿",
           "point": "機器人概念股強勢攻頂",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "2233",
           "name": "宇隆",
           "point": "機器人概念股亮燈",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "3564",
           "name": "其陽",
           "point": "機器人概念股強勢攻頂",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.8,
           "luw": 5,
           "luwd": [
             "12/9",
@@ -540,7 +549,8 @@
           "symbol": "4585",
           "name": "達明",
           "point": "獲國際大廠全球供應商名單",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "2330",
@@ -609,7 +619,8 @@
           "symbol": "2364",
           "name": "倫飛",
           "point": "前11月累計營收創18年同期新高",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "3213",
@@ -843,6 +854,8 @@
           "name": "華經",
           "point": "資安概念股漲停",
           "limitUp": false,
+          "status": "高檔修正",
+          "dist": -11.7,
           "luw": 1,
           "luwd": [
             "12/3"
