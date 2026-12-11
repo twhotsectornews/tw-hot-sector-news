@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-11T06:02:09.208Z",
+  "updatedAt": "2026-12-11T09:42:28.208Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQQ1lQRk5MeGhZTjZUano2NmxRZzJnWTVBcjRTenNyMU5ySXJTMjNTNndjZFJZUzZjcTh3Y3ZwM0ZRQWRnR1lOQ2xUQkZhVlBKQk1qVzZWeXhpaHpmNkF2amhpc0NBZ2VRTEhhX1V6QWEycnFGLVVOV2ZxRnQ5QngzTnh4bUJYSzVS",
@@ -116,15 +116,7 @@
           "name": "德宏",
           "point": "漲停鎖死",
           "limitUp": true,
-          "pct": 9.7,
-          "luw": 5,
-          "luwd": [
-            "12/10",
-            "12/9",
-            "12/8",
-            "12/7",
-            "12/4"
-          ]
+          "pct": 9.7
         }
       ],
       "background": "AI伺服器與高速傳輸需求帶動高階玻纖布規格升級，Low Dk與Low CTE需求大增，產業迎來新一波成長契機。",
@@ -179,30 +171,14 @@
           "name": "彬台",
           "point": "機器人概念股亮燈",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/10",
-            "12/9",
-            "12/8",
-            "12/7",
-            "12/4"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "5474",
           "name": "聰泰",
           "point": "機器人概念股亮燈",
           "limitUp": true,
-          "pct": 9.7,
-          "luw": 5,
-          "luwd": [
-            "12/10",
-            "12/9",
-            "12/8",
-            "12/7",
-            "12/4"
-          ]
+          "pct": 9.7
         },
         {
           "symbol": "7750",
@@ -231,15 +207,7 @@
           "name": "健椿",
           "point": "機器人概念股強勢攻頂",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/10",
-            "12/9",
-            "12/8",
-            "12/7",
-            "12/4"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "2233",

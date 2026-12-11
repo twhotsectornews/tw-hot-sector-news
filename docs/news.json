@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-11T14:02:09.213+08:00",
-  "generatedAt": "2026-12-11T06:02:09.214Z",
+  "asOf": "2026-12-11T17:42:28.212+08:00",
+  "generatedAt": "2026-12-11T09:42:28.212Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -47,7 +47,7 @@
       "status": "創新高",
       "dist": 0,
       "limitUp": true,
-      "pct": 10,
+      "pct": 9.7,
       "luw": 5,
       "luwd": [
         "12/10",
@@ -162,6 +162,17 @@
       "limitUp": false
     },
     {
+      "symbol": "2317",
+      "name": "鴻海",
+      "days": 2,
+      "dates": [
+        "12/11",
+        "12/7"
+      ],
+      "mentions": 4,
+      "limitUp": false
+    },
+    {
       "symbol": "3491",
       "name": "昇達科",
       "days": 2,
@@ -170,6 +181,61 @@
         "12/8"
       ],
       "mentions": 4
+    },
+    {
+      "symbol": "2382",
+      "name": "廣達",
+      "days": 2,
+      "dates": [
+        "12/11",
+        "12/7"
+      ],
+      "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "3231",
+      "name": "緯創",
+      "days": 2,
+      "dates": [
+        "12/11",
+        "12/7"
+      ],
+      "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "2376",
+      "name": "技嘉",
+      "days": 2,
+      "dates": [
+        "12/11",
+        "12/7"
+      ],
+      "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "2324",
+      "name": "仁寶",
+      "days": 2,
+      "dates": [
+        "12/11",
+        "12/7"
+      ],
+      "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "2357",
+      "name": "華碩",
+      "days": 2,
+      "dates": [
+        "12/11",
+        "12/7"
+      ],
+      "mentions": 3,
+      "limitUp": false
     },
     {
       "symbol": "3380",
@@ -262,7 +328,7 @@
       ],
       "mentions": 2,
       "limitUp": true,
-      "pct": 9.8,
+      "pct": 9.9,
       "luw": 5,
       "luwd": [
         "12/10",
@@ -337,53 +403,66 @@
       ],
       "mentions": 2,
       "limitUp": false
-    },
-    {
-      "symbol": "3711",
-      "name": "日月光投控",
-      "days": 2,
-      "dates": [
-        "12/8",
-        "12/7"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "6697",
-      "name": "東捷資訊",
-      "days": 2,
-      "dates": [
-        "12/7",
-        "12/6"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "6811",
-      "name": "宏碁資訊",
-      "days": 2,
-      "dates": [
-        "12/7",
-        "12/6"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "7714",
-      "name": "創泓科技",
-      "days": 2,
-      "dates": [
-        "12/7",
-        "12/5"
-      ],
-      "mentions": 2,
-      "limitUp": false
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxObTBudVd0VjFCS0hnblhRb2hLc1E0Q2RMSU5lb0xrSUQza1dRYUFJVU1LY2xnQkV4YjhWWjVwMDdRc1cwbWxnR0I2QlNLa21qdUVkZXp1Zlc4b2d4bkh2NWVMMEVkRDZVLXRXOXNhYU50SnFlZDdJZXVKRFBKZ2VTWVFPY1lHRmRE",
+      "tkey": "熱門族群輝達爆台灣出貨恐挨罰5大代工廠股價全下殺",
+      "title": "《熱門族群》輝達爆台灣出貨恐挨罰 5大代工廠股價全下殺 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6389090001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Fri, 11 Dec 2026 07:03:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2317",
+          "name": "鴻海",
+          "point": "輝達出貨恐挨罰波及",
+          "limitUp": false
+        },
+        {
+          "symbol": "2382",
+          "name": "廣達",
+          "point": "輝達出貨恐挨罰波及",
+          "limitUp": false
+        },
+        {
+          "symbol": "3231",
+          "name": "緯創",
+          "point": "輝達出貨恐挨罰波及",
+          "limitUp": false
+        },
+        {
+          "symbol": "2356",
+          "name": "英業達",
+          "point": "輝達出貨恐挨罰波及",
+          "limitUp": false
+        },
+        {
+          "symbol": "2376",
+          "name": "技嘉",
+          "point": "輝達出貨恐挨罰波及",
+          "limitUp": false
+        },
+        {
+          "symbol": "2324",
+          "name": "仁寶",
+          "point": "遭點名暫停供貨",
+          "limitUp": false
+        },
+        {
+          "symbol": "2357",
+          "name": "華碩",
+          "point": "遭點名暫停供貨",
+          "limitUp": false
+        }
+      ],
+      "background": "輝達季報提及台灣出貨恐面臨罰款，市場擔憂地緣政治與合規風險，拖累台系AI代工廠股價下殺。",
+      "themeTags": [
+        "國際大廠",
+        "政策關稅"
+      ]
+    },
     {
       "gid": "CBMiTEFVX3lxTE11WG1qczFvVlpYYldUSGYwZmpfRjVvRlRQemJkdWp6M2p4M25UclVJdG8wUHFvMmNVV2RhYVdoMW5HX0lhamdaU1FvUnY",
       "tkey": "1211台股熱門族群與個股分析_重挫考驗反彈成色，玻纖布漲價與ASIC出貨成焦點",
@@ -446,7 +525,7 @@
           "name": "其陽",
           "point": "強升近4%",
           "limitUp": true,
-          "pct": 9.8,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/10",
@@ -487,7 +566,7 @@
           "status": "創新高",
           "dist": 0,
           "limitUp": true,
-          "pct": 10,
+          "pct": 9.7,
           "luw": 5,
           "luwd": [
             "12/10",
@@ -761,15 +840,7 @@
           "name": "德宏",
           "point": "漲停鎖死",
           "limitUp": true,
-          "pct": 9.7,
-          "luw": 5,
-          "luwd": [
-            "12/10",
-            "12/9",
-            "12/8",
-            "12/7",
-            "12/4"
-          ]
+          "pct": 9.7
         }
       ],
       "background": "AI伺服器與高速傳輸需求帶動高階玻纖布規格升級，Low Dk與Low CTE需求大增，產業迎來新一波成長契機。",
@@ -824,30 +895,14 @@
           "name": "彬台",
           "point": "機器人概念股亮燈",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/10",
-            "12/9",
-            "12/8",
-            "12/7",
-            "12/4"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "5474",
           "name": "聰泰",
           "point": "機器人概念股亮燈",
           "limitUp": true,
-          "pct": 9.7,
-          "luw": 5,
-          "luwd": [
-            "12/10",
-            "12/9",
-            "12/8",
-            "12/7",
-            "12/4"
-          ]
+          "pct": 9.7
         },
         {
           "symbol": "7750",
@@ -876,15 +931,7 @@
           "name": "健椿",
           "point": "機器人概念股強勢攻頂",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/10",
-            "12/9",
-            "12/8",
-            "12/7",
-            "12/4"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "2233",
