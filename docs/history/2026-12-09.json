@@ -1,17 +1,36 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-11T04:04:54.605Z",
+  "updatedAt": "2026-12-11T05:04:05.059Z",
   "news": [
     {
       "gid": "CBMiS0FVX3lxTFBveUt2QnZmZEZMRG9ybHl5OFFoSHpnQjZhSGlIUFJkdnlBUkxHYkNoSm5IRmpXWUg0RHRrd0FZd0QyaW1kcEl3QkVZQQ",
       "tkey": "台股違約交割不停爆！5大熱門族群成少年股神斷頭台",
       "title": "台股違約交割不停爆！「5大熱門族群」成少年股神斷頭台 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBveUt2QnZmZEZMRG9ybHl5OFFoSHpnQjZhSGlIUFJkdnlBUkxHYkNoSm5IRmpXWUg0RHRrd0FZd0QyaW1kcEl3QkVZQQ?oc=5",
+      "url": "https://inews.setn.com/news/1952178",
       "source": "三立新聞",
       "pubDate": "Wed, 09 Dec 2026 08:46:09 GMT",
-      "stocks": [],
-      "background": "台股融資槓桿過高引發斷頭潮，少年股神追高熱門族群遭違約交割。",
-      "themeTags": []
+      "stocks": [
+        {
+          "symbol": "6515",
+          "name": "精測",
+          "point": "違約交割逾三千萬"
+        },
+        {
+          "symbol": "3491",
+          "name": "昇達科",
+          "point": "違約交割千萬打跌停"
+        },
+        {
+          "symbol": "6213",
+          "name": "聯茂",
+          "point": "單日違約金額居冠"
+        }
+      ],
+      "background": "台股盤勢震盪使當沖違約交割頻傳，光通訊、PCB及IC設計等熱門族群成斷頭重災區。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
     },
     {
       "gid": "CBMi3wJBVV95cUxNY1BOcGtGZUNWU3dyMjZTOXpfVDVwU1hOdFE2ZU9ENk5IQWFBSnRvQWVoYkFYUTUzVWdWZUZjMEFGNXFpT2FhNnZsU09UX1FGQWFkcHQyckZiR3l4UzB4VHhYVXRiYnFMTnVhdFctTmRIZzVjbWoyS3JWNkhvblpjUURfYmtVQ1k0MnJRcVJEQWpOdjlDeC0xc2tkZl9fUU9aYThHOXJEUFdZMUdBOW5qREg4TGUzYXdET1NCaUdZcE9NVmZ4aWJoQS1QU2J4UXB1UlN5UGJleGhlRWEtZXVZbkUwR0VjNU9pQ1VQTVlwNUxyZnRiMjhMVTZ1Z3lRTmRzajRyMm9MdG5uVGg1bzc1cDJETTVfQlBYWV9jandZZTVKUk1EWXpmWEZYOFhmeGE1RTVqOEVUU1VyaHB6VVQwalFiUFZwN3dITjFiWHlVdWZPbEo4dEY0WlpoajhQNlE",
