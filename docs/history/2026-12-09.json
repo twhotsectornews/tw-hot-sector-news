@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-11T05:04:05.059Z",
+  "updatedAt": "2026-12-11T06:02:09.210Z",
   "news": [
     {
       "gid": "CBMiS0FVX3lxTFBveUt2QnZmZEZMRG9ybHl5OFFoSHpnQjZhSGlIUFJkdnlBUkxHYkNoSm5IRmpXWUg0RHRrd0FZd0QyaW1kcEl3QkVZQQ",
@@ -13,20 +13,20 @@
         {
           "symbol": "6515",
           "name": "精測",
-          "point": "違約交割逾三千萬"
+          "point": "違約金額擴大至三千萬"
         },
         {
           "symbol": "3491",
           "name": "昇達科",
-          "point": "違約交割千萬打跌停"
+          "point": "殺至跌停後漲停鎖死"
         },
         {
           "symbol": "6213",
           "name": "聯茂",
-          "point": "單日違約金額居冠"
+          "point": "單筆違約交割金額最高"
         }
       ],
-      "background": "台股盤勢震盪使當沖違約交割頻傳，光通訊、PCB及IC設計等熱門族群成斷頭重災區。",
+      "background": "大盤劇烈震盪下，光通訊、PCB、IC設計等熱門族群當沖追高風險高，少年股神斷頭釀違約交割頻傳。",
       "themeTags": [
         "需求驅動",
         "循環位置"

@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-11T13:04:05.062+08:00",
-  "generatedAt": "2026-12-11T05:04:05.062Z",
+  "asOf": "2026-12-11T14:02:09.213+08:00",
+  "generatedAt": "2026-12-11T06:02:09.214Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -21,6 +21,19 @@
       "limitUp": false
     },
     {
+      "symbol": "6213",
+      "name": "聯茂",
+      "days": 4,
+      "dates": [
+        "12/11",
+        "12/9",
+        "12/6",
+        "12/5"
+      ],
+      "mentions": 7,
+      "limitUp": false
+    },
+    {
       "symbol": "6590",
       "name": "普鴻",
       "days": 4,
@@ -33,7 +46,8 @@
       "mentions": 5,
       "status": "創新高",
       "dist": 0,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 10,
       "luw": 5,
       "luwd": [
         "12/10",
@@ -55,17 +69,6 @@
       ],
       "mentions": 5,
       "limitUp": false
-    },
-    {
-      "symbol": "6213",
-      "name": "聯茂",
-      "days": 3,
-      "dates": [
-        "12/9",
-        "12/6",
-        "12/5"
-      ],
-      "mentions": 6
     },
     {
       "symbol": "3529",
@@ -258,7 +261,8 @@
         "12/10"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.8,
       "luw": 5,
       "luwd": [
         "12/10",
@@ -381,6 +385,27 @@
   ],
   "news": [
     {
+      "gid": "CBMiTEFVX3lxTE11WG1qczFvVlpYYldUSGYwZmpfRjVvRlRQemJkdWp6M2p4M25UclVJdG8wUHFvMmNVV2RhYVdoMW5HX0lhamdaU1FvUnY",
+      "tkey": "1211台股熱門族群與個股分析_重挫考驗反彈成色，玻纖布漲價與ASIC出貨成焦點",
+      "title": "1211 台股熱門族群與個股分析_重挫考驗反彈成色，玻纖布漲價與ASIC出貨成焦點 - 聚財網",
+      "url": "https://news.wearn.com/c2165680.html",
+      "source": "聚財網",
+      "pubDate": "Fri, 11 Dec 2026 05:11:27 GMT",
+      "stocks": [
+        {
+          "symbol": "6213",
+          "name": "聯茂",
+          "point": "單筆違約交割金額居冠",
+          "limitUp": false
+        }
+      ],
+      "background": "AI 伺服器與高速運算需求帶動 PCB 及高階 CCL 升級，上游玻纖布漲價與 ASIC 出貨成焦點，產業景氣復甦。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxPVF9vVTUxcVFqRGtIZjNYR3JyWW9STFFPWkJYOFVFSWVyNXQ1bnhLcHZIZ0t5aFQzMW1BMFJTUXlZUUt1WmVmMndFVFhQYnhuaG0yZ3JGaHZydV9jVmNGRTFhdXJSNHFkWElydEZTN3VsbV9wTmNidDlPbng1bWM5OGpJVDR3cXdx",
       "tkey": "熱門族群機器人、PQC孤軍奮戰所羅門逆強2檔噴飛、它月飆100%",
       "title": "《熱門族群》機器人、PQC孤軍奮戰 所羅門逆強 2檔噴飛、它月飆100% - 富聯網",
@@ -420,7 +445,8 @@
           "symbol": "3564",
           "name": "其陽",
           "point": "強升近4%",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.8,
           "luw": 5,
           "luwd": [
             "12/10",
@@ -460,7 +486,8 @@
           "point": "連飆6根漲停創天價",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/10",
