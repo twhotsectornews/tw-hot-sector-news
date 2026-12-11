@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-11T11:04:06.631+08:00",
-  "generatedAt": "2026-12-11T03:04:06.631Z",
+  "asOf": "2026-12-11T11:51:57.798+08:00",
+  "generatedAt": "2026-12-11T03:51:57.798Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -9,15 +9,73 @@
     {
       "symbol": "2330",
       "name": "台積電",
-      "days": 5,
+      "days": 6,
       "dates": [
+        "12/11",
         "12/10",
         "12/9",
         "12/8",
         "12/7",
         "12/5"
       ],
-      "mentions": 10,
+      "mentions": 11,
+      "limitUp": false
+    },
+    {
+      "symbol": "6590",
+      "name": "普鴻",
+      "days": 5,
+      "dates": [
+        "12/11",
+        "12/9",
+        "12/8",
+        "12/7",
+        "12/5"
+      ],
+      "mentions": 6,
+      "status": "創新高",
+      "dist": 0,
+      "limitUp": false,
+      "luw": 5,
+      "luwd": [
+        "12/10",
+        "12/9",
+        "12/8",
+        "12/7",
+        "12/4"
+      ]
+    },
+    {
+      "symbol": "7765",
+      "name": "中華資安",
+      "days": 4,
+      "dates": [
+        "12/11",
+        "12/9",
+        "12/8",
+        "12/7"
+      ],
+      "mentions": 5,
+      "status": "逼近新高",
+      "dist": -2.9,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/10",
+        "12/4"
+      ]
+    },
+    {
+      "symbol": "8272",
+      "name": "全景軟體",
+      "days": 4,
+      "dates": [
+        "12/11",
+        "12/9",
+        "12/8",
+        "12/7"
+      ],
+      "mentions": 5,
       "limitUp": false
     },
     {
@@ -34,28 +92,6 @@
       "limitUp": false
     },
     {
-      "symbol": "6590",
-      "name": "普鴻",
-      "days": 4,
-      "dates": [
-        "12/9",
-        "12/8",
-        "12/7",
-        "12/5"
-      ],
-      "mentions": 5,
-      "status": "創新高",
-      "dist": -0.3,
-      "luw": 5,
-      "luwd": [
-        "12/10",
-        "12/9",
-        "12/8",
-        "12/7",
-        "12/4"
-      ]
-    },
-    {
       "symbol": "6690",
       "name": "安碁資訊",
       "days": 4,
@@ -67,7 +103,7 @@
       ],
       "mentions": 4,
       "status": "逼近新高",
-      "dist": -5.8
+      "dist": -2.8
     },
     {
       "symbol": "6213",
@@ -93,37 +129,8 @@
       "limitUp": false
     },
     {
-      "symbol": "7765",
-      "name": "中華資安",
-      "days": 3,
-      "dates": [
-        "12/9",
-        "12/8",
-        "12/7"
-      ],
-      "mentions": 4,
-      "status": "逼近新高",
-      "dist": -2.4,
-      "luw": 2,
-      "luwd": [
-        "12/10",
-        "12/4"
-      ]
-    },
-    {
       "symbol": "6865",
       "name": "偉康科技",
-      "days": 3,
-      "dates": [
-        "12/9",
-        "12/8",
-        "12/7"
-      ],
-      "mentions": 4
-    },
-    {
-      "symbol": "8272",
-      "name": "全景軟體",
       "days": 3,
       "dates": [
         "12/9",
@@ -151,6 +158,22 @@
       ]
     },
     {
+      "symbol": "2359",
+      "name": "所羅門",
+      "days": 3,
+      "dates": [
+        "12/11",
+        "12/10",
+        "12/8"
+      ],
+      "mentions": 3,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/10"
+      ]
+    },
+    {
       "symbol": "6697",
       "name": "東捷資訊",
       "days": 3,
@@ -162,24 +185,14 @@
       "mentions": 3
     },
     {
-      "symbol": "3491",
-      "name": "昇達科",
-      "days": 2,
-      "dates": [
-        "12/9",
-        "12/8"
-      ],
-      "mentions": 4
-    },
-    {
       "symbol": "2412",
-      "name": "中華電",
+      "name": "中華電信",
       "days": 2,
       "dates": [
         "12/11",
         "12/9"
       ],
-      "mentions": 3,
+      "mentions": 4,
       "status": "逼近新高",
       "dist": -1.2,
       "limitUp": false
@@ -196,14 +209,15 @@
       "limitUp": false
     },
     {
-      "symbol": "8234",
-      "name": "精測",
+      "symbol": "3491",
+      "name": "昇達科",
       "days": 2,
       "dates": [
         "12/9",
         "12/8"
       ],
-      "mentions": 3
+      "mentions": 3,
+      "limitUp": false
     },
     {
       "symbol": "7767",
@@ -215,7 +229,7 @@
       ],
       "mentions": 3,
       "status": "逼近新高",
-      "dist": -7.3,
+      "dist": -5.6,
       "luw": 5,
       "luwd": [
         "12/10",
@@ -284,6 +298,36 @@
       "limitUp": false
     },
     {
+      "symbol": "3564",
+      "name": "其陽",
+      "days": 2,
+      "dates": [
+        "12/11",
+        "12/10"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 5,
+      "luwd": [
+        "12/10",
+        "12/9",
+        "12/8",
+        "12/7",
+        "12/4"
+      ]
+    },
+    {
+      "symbol": "3498",
+      "name": "陽程",
+      "days": 2,
+      "dates": [
+        "12/11",
+        "12/8"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
       "symbol": "6214",
       "name": "精誠資訊",
       "days": 2,
@@ -295,22 +339,6 @@
       "status": "高檔修正",
       "dist": -12.7,
       "limitUp": false
-    },
-    {
-      "symbol": "2359",
-      "name": "所羅門",
-      "days": 2,
-      "dates": [
-        "12/10",
-        "12/8"
-      ],
-      "mentions": 2,
-      "limitUp": true,
-      "pct": 9.6,
-      "luw": 1,
-      "luwd": [
-        "12/10"
-      ]
     },
     {
       "symbol": "4576",
@@ -330,7 +358,7 @@
     },
     {
       "symbol": "7823",
-      "name": "奧義賽博-KY",
+      "name": "奧義賽博-KY創",
       "days": 2,
       "dates": [
         "12/9",
@@ -392,20 +420,133 @@
       "luwd": [
         "12/10"
       ]
-    },
-    {
-      "symbol": "2327",
-      "name": "國巨",
-      "days": 2,
-      "dates": [
-        "12/9",
-        "12/7"
-      ],
-      "mentions": 2,
-      "limitUp": false
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxPVF9vVTUxcVFqRGtIZjNYR3JyWW9STFFPWkJYOFVFSWVyNXQ1bnhLcHZIZ0t5aFQzMW1BMFJTUXlZUUt1WmVmMndFVFhQYnhuaG0yZ3JGaHZydV9jVmNGRTFhdXJSNHFkWElydEZTN3VsbV9wTmNidDlPbng1bWM5OGpJVDR3cXdx",
+      "tkey": "熱門族群機器人、PQC孤軍奮戰所羅門逆強2檔噴飛、它月飆100%",
+      "title": "《熱門族群》機器人、PQC孤軍奮戰 所羅門逆強 2檔噴飛、它月飆100% - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6388863001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Fri, 11 Dec 2026 03:13:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "11月營收同期高、ADR重挫",
+          "limitUp": false
+        },
+        {
+          "symbol": "2359",
+          "name": "所羅門",
+          "point": "逆勢走高強守百元大關",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "4563",
+          "name": "百德",
+          "point": "強升近4%",
+          "limitUp": false
+        },
+        {
+          "symbol": "3594",
+          "name": "磐儀",
+          "point": "強升近4%",
+          "limitUp": false
+        },
+        {
+          "symbol": "3564",
+          "name": "其陽",
+          "point": "強升近4%",
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7",
+            "12/4"
+          ]
+        },
+        {
+          "symbol": "2464",
+          "name": "盟立",
+          "point": "鎖綠燈回檔",
+          "limitUp": false
+        },
+        {
+          "symbol": "2049",
+          "name": "上銀",
+          "point": "鎖綠燈回檔",
+          "limitUp": false
+        },
+        {
+          "symbol": "6609",
+          "name": "瀧澤科",
+          "point": "鎖綠燈回檔",
+          "limitUp": false
+        },
+        {
+          "symbol": "3498",
+          "name": "陽程",
+          "point": "鎖綠燈回檔",
+          "limitUp": false
+        },
+        {
+          "symbol": "6590",
+          "name": "普鴻",
+          "point": "連飆6根漲停創天價",
+          "status": "創新高",
+          "dist": 0,
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7",
+            "12/4"
+          ]
+        },
+        {
+          "symbol": "2412",
+          "name": "中華電信",
+          "point": "子公司中華資安改寫歷史高",
+          "status": "逼近新高",
+          "dist": -1.2,
+          "limitUp": false
+        },
+        {
+          "symbol": "7765",
+          "name": "中華資安",
+          "point": "改寫歷史高、月彈45%",
+          "status": "逼近新高",
+          "dist": -2.9,
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/10",
+            "12/4"
+          ]
+        },
+        {
+          "symbol": "8272",
+          "name": "全景軟體",
+          "point": "衝上波段高",
+          "limitUp": false
+        }
+      ],
+      "background": "馬斯克預言機器人商機爆發，加上行政院推動後量子密碼（PQC）遷移政策，帶動機器人與資安族群成為盤面避風港。",
+      "themeTags": [
+        "需求驅動",
+        "政策關稅"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxQNXhlVElOTjRqcUlOVEt2OHBuQ0ZkM1BDczFfcmdEOHN5Z29vVkpzd0xRZVdxbXZZMTRoZjRmeVdZaEdaM1RPVWpSWC1WNnJBY0x1RmhqRFpMN1A3U3otQUpUeTZKSEoyQ2FuNnRueEh5bUpyNzVjSzRaNjc0SFJuemt0SUVkM3Z6",
       "tkey": "熱門族群AI基建融資疑慮引爆賣壓ABF載板四雄全數跌停",
