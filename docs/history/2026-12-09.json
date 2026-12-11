@@ -1,7 +1,36 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-11T02:37:15.482Z",
+  "updatedAt": "2026-12-11T03:04:06.628Z",
   "news": [
+    {
+      "gid": "CBMiS0FVX3lxTFBveUt2QnZmZEZMRG9ybHl5OFFoSHpnQjZhSGlIUFJkdnlBUkxHYkNoSm5IRmpXWUg0RHRrd0FZd0QyaW1kcEl3QkVZQQ",
+      "tkey": "台股違約交割不停爆！5大熱門族群成少年股神斷頭台",
+      "title": "台股違約交割不停爆！「5大熱門族群」成少年股神斷頭台 - 三立新聞",
+      "url": "https://inews.setn.com/news/1952178",
+      "source": "三立新聞",
+      "pubDate": "Wed, 09 Dec 2026 08:46:09 GMT",
+      "stocks": [
+        {
+          "symbol": "6213",
+          "name": "聯茂",
+          "point": "單日個股最高違約金額"
+        },
+        {
+          "symbol": "8234",
+          "name": "精測",
+          "point": "違約交割金額逾3000萬元"
+        },
+        {
+          "symbol": "3491",
+          "name": "昇達科",
+          "point": "面臨違約交割與股價震盪"
+        }
+      ],
+      "background": "台股盤勢劇烈震盪，追高殺低使當沖客頻傳違約交割，熱門族群波動加劇。",
+      "themeTags": [
+        "循環位置"
+      ]
+    },
     {
       "gid": "CBMi3wJBVV95cUxNY1BOcGtGZUNWU3dyMjZTOXpfVDVwU1hOdFE2ZU9ENk5IQWFBSnRvQWVoYkFYUTUzVWdWZUZjMEFGNXFpT2FhNnZsU09UX1FGQWFkcHQyckZiR3l4UzB4VHhYVXRiYnFMTnVhdFctTmRIZzVjbWoyS3JWNkhvblpjUURfYmtVQ1k0MnJRcVJEQWpOdjlDeC0xc2tkZl9fUU9aYThHOXJEUFdZMUdBOW5qREg4TGUzYXdET1NCaUdZcE9NVmZ4aWJoQS1QU2J4UXB1UlN5UGJleGhlRWEtZXVZbkUwR0VjNU9pQ1VQTVlwNUxyZnRiMjhMVTZ1Z3lRTmRzajRyMm9MdG5uVGg1bzc1cDJETTVfQlBYWV9jandZZTVKUk1EWXpmWEZYOFhmeGE1RTVqOEVUU1VyaHB6VVQwalFiUFZwN3dITjFiWHlVdWZPbEo4dEY0WlpoajhQNlE",
       "tkey": "台股違約交割不停爆！5大熱門族群成少年股神斷頭台",
@@ -36,120 +65,24 @@
       ]
     },
     {
-      "gid": "CBMiiAFBVV95cUxNd0pxdVlEbnRVUTVGSWdnTmRXanRjR3Iwck1JbEQ5SU56bFo1cUItNWdveFhmUDV3YlpXSEYyazZvT1JtYjFQRnlKai1YdFhEVU1JWko0U0NBTVI0UVFhZ0tfLVpfT3Z4ajdBbFVVWFVDQ2l2akpzeWtZRThSRExIVkVxVFBTajY3",
-      "tkey": "熱門族群生技避風港！5檔閃紅燈浩鼎、美時氣盛",
-      "title": "《熱門族群》生技避風港！5檔閃紅燈 浩鼎、美時氣盛 - 富聯網",
-      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6385426001&PU=1002",
-      "source": "富聯網",
-      "pubDate": "Wed, 09 Dec 2026 04:12:00 GMT",
-      "stocks": [
-        {
-          "symbol": "4174",
-          "name": "浩鼎",
-          "point": "ADC新藥授權、亮燈漲停",
-          "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/10",
-            "12/9",
-            "12/8",
-            "12/7",
-            "12/4"
-          ]
-        },
-        {
-          "symbol": "4198",
-          "name": "欣大健康",
-          "point": "生技買氣升溫、亮燈攻頂",
-          "limitUp": true,
-          "pct": 9.8
-        },
-        {
-          "symbol": "1795",
-          "name": "美時",
-          "point": "11月營收創高、亮燈觸頂",
-          "limitUp": true,
-          "pct": 9.9,
-          "luw": 1,
-          "luwd": [
-            "12/9"
-          ]
-        },
-        {
-          "symbol": "6130",
-          "name": "上亞科技",
-          "point": "生技族群強勢、亮燈攻頂",
-          "limitUp": false
-        },
-        {
-          "symbol": "4167",
-          "name": "松瑞藥",
-          "point": "生技避風港、亮燈攻頂",
-          "limitUp": false
-        },
-        {
-          "symbol": "6919",
-          "name": "康霈*",
-          "point": "多方力挺、生技族群",
-          "limitUp": false,
-          "luw": 2,
-          "luwd": [
-            "12/8",
-            "12/4"
-          ]
-        },
-        {
-          "symbol": "1760",
-          "name": "寶齡富錦",
-          "point": "美時帶動、齊步走揚",
-          "limitUp": false
-        },
-        {
-          "symbol": "4133",
-          "name": "亞諾法",
-          "point": "生技醫療買盤進駐",
-          "limitUp": false
-        },
-        {
-          "symbol": "1786",
-          "name": "科妍",
-          "point": "生技防禦股走揚",
-          "limitUp": false
-        },
-        {
-          "symbol": "6472",
-          "name": "保瑞",
-          "point": "生技題材、同步走揚",
-          "limitUp": false
-        },
-        {
-          "symbol": "6446",
-          "name": "藥華藥",
-          "point": "11月營收創高、隨大盤回檔",
-          "limitUp": false
-        }
-      ],
-      "background": "科技股承壓使資金轉往具防禦性與醫療科技展題材的生技族群，新藥授權與亮眼營收成亮點。",
-      "themeTags": [
-        "需求驅動"
-      ]
-    },
-    {
       "gid": "CBMiiAFBVV95cUxNUl9OaFBnUnA1TVIycTFzd180STlVdkpRcVlJeklwMFZYQ05lNWR3S3VyX215akFLTk04ZHQwRjZZLXp6MEZYOXdhSllFemFGemQtQ1MxeC1FVHNIUzdnWjRoQ2NNZkRFT3U5bXBiNE5Uemt5NmNmZU1WcmdEV18zUDNyUmFVN0hR",
       "tkey": "熱門族群資安燒不停！PQC當紅力旺月噴5成、2檔飛天",
       "title": "《熱門族群》資安燒不停！PQC當紅 力旺月噴5成、2檔飛天 - 富聯網",
       "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6385374001&PU=0010",
       "source": "富聯網",
-      "pubDate": "Wed, 09 Dec 2026 03:27:00 GMT",
+      "pubDate": "Wed, 09 Dec 2026 04:15:00 GMT",
       "stocks": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "權值股領跌下殺"
+        },
         {
           "symbol": "7765",
           "name": "中華資安",
-          "point": "資安概念股同步閃紅燈",
-          "status": "高檔修正",
-          "dist": -10.8,
-          "limitUp": false,
+          "point": "盤初亮燈漲停",
+          "status": "逼近新高",
+          "dist": -2.4,
           "luw": 2,
           "luwd": [
             "12/10",
@@ -159,8 +92,7 @@
         {
           "symbol": "7823",
           "name": "奧義賽博-KY",
-          "point": "資安概念股強勢上攻",
-          "limitUp": false,
+          "point": "強勢亮燈鎖死",
           "luw": 2,
           "luwd": [
             "12/10",
@@ -170,9 +102,7 @@
         {
           "symbol": "7721",
           "name": "微程式",
-          "point": "資安概念股漲停",
-          "limitUp": true,
-          "pct": 9.9,
+          "point": "跟進多方漲停",
           "luw": 2,
           "luwd": [
             "12/9",
@@ -182,8 +112,7 @@
         {
           "symbol": "6614",
           "name": "資拓宏宇",
-          "point": "資安概念股攻漲停",
-          "limitUp": false,
+          "point": "盤中強勢亮燈",
           "luw": 1,
           "luwd": [
             "12/4"
@@ -194,31 +123,24 @@
           "name": "安碁資訊",
           "point": "改寫歷史高價",
           "status": "逼近新高",
-          "dist": -3.9,
-          "limitUp": false
+          "dist": -5.8
         },
         {
           "symbol": "6865",
           "name": "偉康科技",
-          "point": "資安概念股亮燈",
-          "limitUp": false
+          "point": "同步閃紅燈"
         },
         {
           "symbol": "2468",
           "name": "華經",
-          "point": "資安概念股漲停",
-          "limitUp": false,
-          "status": "高檔修正",
-          "dist": -11.7
+          "point": "強攻漲停板"
         },
         {
           "symbol": "6590",
           "name": "普鴻",
-          "point": "創下天價",
+          "point": "寫下歷史天價",
           "status": "創新高",
-          "dist": 0,
-          "limitUp": true,
-          "pct": 9.8,
+          "dist": -0.3,
           "luw": 5,
           "luwd": [
             "12/10",
@@ -231,23 +153,19 @@
         {
           "symbol": "8272",
           "name": "全景軟體",
-          "point": "資安概念股走強",
-          "limitUp": true,
-          "pct": 10
+          "point": "同步走強漲停"
         },
         {
           "symbol": "6148",
           "name": "驊宏資",
-          "point": "資安概念股漲停",
-          "limitUp": false
+          "point": "強勢觸及漲停"
         },
         {
           "symbol": "7767",
           "name": "仁大資訊",
-          "point": "資安概念股漲停",
-          "limitUp": false,
-          "status": "高檔修正",
-          "dist": -13.1,
+          "point": "同步閃紅燈",
+          "status": "逼近新高",
+          "dist": -7.3,
           "luw": 5,
           "luwd": [
             "12/10",
@@ -260,15 +178,12 @@
         {
           "symbol": "6697",
           "name": "東捷資訊",
-          "point": "資安概念股漲停",
-          "limitUp": false
+          "point": "跟進亮燈漲停"
         },
         {
           "symbol": "2374",
           "name": "佳能",
           "point": "新入列觸及漲停",
-          "limitUp": true,
-          "pct": 9.9,
           "luw": 2,
           "luwd": [
             "12/10",
@@ -278,15 +193,12 @@
         {
           "symbol": "3529",
           "name": "力旺",
-          "point": "PQC概念加持月噴5成",
-          "limitUp": false
+          "point": "本月大漲近5成"
         },
         {
           "symbol": "6423",
           "name": "億而得",
-          "point": "跟進大漲",
-          "limitUp": true,
-          "pct": 10,
+          "point": "跟進大漲攻勢",
           "luw": 5,
           "luwd": [
             "12/10",
@@ -298,17 +210,103 @@
         },
         {
           "symbol": "2412",
-          "name": "中華電信",
-          "point": "PQC概念同步走強",
+          "name": "中華電",
+          "point": "PQC概念股同步走強",
           "status": "逼近新高",
-          "dist": -2.3,
-          "limitUp": false
+          "dist": -1.2
         }
       ],
-      "background": "美國加速推動後量子密碼標準，加上AI帶來資安威脅，推升企業遷移PQC與資安軟體需求。",
+      "background": "美國加速推動後量子密碼標準，帶動資安軟體與身分認證需求大增。",
       "themeTags": [
         "需求驅動",
         "政策關稅"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxNd0pxdVlEbnRVUTVGSWdnTmRXanRjR3Iwck1JbEQ5SU56bFo1cUItNWdveFhmUDV3YlpXSEYyazZvT1JtYjFQRnlKai1YdFhEVU1JWko0U0NBTVI0UVFhZ0tfLVpfT3Z4ajdBbFVVWFVDQ2l2akpzeWtZRThSRExIVkVxVFBTajY3",
+      "tkey": "熱門族群生技避風港！5檔閃紅燈浩鼎、美時氣盛",
+      "title": "《熱門族群》生技避風港！5檔閃紅燈 浩鼎、美時氣盛 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6385426001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Wed, 09 Dec 2026 04:12:00 GMT",
+      "stocks": [
+        {
+          "symbol": "4174",
+          "name": "浩鼎",
+          "point": "強勢亮燈攻頂",
+          "luw": 5,
+          "luwd": [
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7",
+            "12/4"
+          ]
+        },
+        {
+          "symbol": "4198",
+          "name": "欣大健康",
+          "point": "強拉漲停板"
+        },
+        {
+          "symbol": "1795",
+          "name": "美時",
+          "point": "11月營收亮眼漲停",
+          "luw": 1,
+          "luwd": [
+            "12/9"
+          ]
+        },
+        {
+          "symbol": "6130",
+          "name": "上亞科技",
+          "point": "強勢亮燈鎖死"
+        },
+        {
+          "symbol": "4167",
+          "name": "松瑞藥",
+          "point": "跟進亮燈漲停"
+        },
+        {
+          "symbol": "6919",
+          "name": "康霈*",
+          "point": "力挺多方走揚",
+          "luw": 2,
+          "luwd": [
+            "12/8",
+            "12/4"
+          ]
+        },
+        {
+          "symbol": "1760",
+          "name": "寶齡富錦",
+          "point": "獲買盤進駐走揚"
+        },
+        {
+          "symbol": "4133",
+          "name": "亞諾法",
+          "point": "力挺多方向上"
+        },
+        {
+          "symbol": "1786",
+          "name": "科妍",
+          "point": "生技避風港買盤"
+        },
+        {
+          "symbol": "6472",
+          "name": "保瑞",
+          "point": "生醫族群齊揚"
+        },
+        {
+          "symbol": "6446",
+          "name": "藥華藥",
+          "point": "漲多回檔略為壓抑"
+        }
+      ],
+      "background": "科技股承壓之際，生技族群受醫療科技展與亮眼營收題材激勵，成為資金避風港。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
       ]
     },
     {
@@ -322,29 +320,25 @@
         {
           "symbol": "2454",
           "name": "聯發科",
-          "point": "資料中心AI ASIC出貨",
-          "limitUp": false
+          "point": "資料中心AI ASIC出貨"
         },
         {
           "symbol": "3661",
           "name": "世芯-KY",
-          "point": "3奈米AI加速器出貨攀升",
-          "limitUp": false
+          "point": "3奈米AI加速器出貨攀升"
         },
         {
           "symbol": "3443",
           "name": "創意",
-          "point": "量產收入增加",
-          "limitUp": false
+          "point": "量產收入增加"
         },
         {
           "symbol": "3529",
           "name": "力旺",
-          "point": "導入硬體安全功能受惠",
-          "limitUp": false
+          "point": "IP營收預估大幅年增"
         }
       ],
-      "background": "AI資料中心擴建需求強勁，帶動ASIC、矽智財與記憶體相關IC營收大增，消費性電子則相對落後。",
+      "background": "資料中心與AI加速器需求強勁，帶動IC設計服務與IP業者營收大幅成長。",
       "themeTags": [
         "需求驅動",
         "循環位置"

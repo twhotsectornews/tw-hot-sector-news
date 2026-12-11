@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-11T10:37:15.485+08:00",
-  "generatedAt": "2026-12-11T02:37:15.485Z",
+  "asOf": "2026-12-11T11:04:06.631+08:00",
+  "generatedAt": "2026-12-11T03:04:06.631Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -9,14 +9,15 @@
     {
       "symbol": "2330",
       "name": "台積電",
-      "days": 4,
+      "days": 5,
       "dates": [
         "12/10",
+        "12/9",
         "12/8",
         "12/7",
         "12/5"
       ],
-      "mentions": 9,
+      "mentions": 10,
       "limitUp": false
     },
     {
@@ -44,9 +45,7 @@
       ],
       "mentions": 5,
       "status": "創新高",
-      "dist": 0,
-      "limitUp": true,
-      "pct": 9.8,
+      "dist": -0.3,
       "luw": 5,
       "luwd": [
         "12/10",
@@ -68,8 +67,18 @@
       ],
       "mentions": 4,
       "status": "逼近新高",
-      "dist": -3.9,
-      "limitUp": false
+      "dist": -5.8
+    },
+    {
+      "symbol": "6213",
+      "name": "聯茂",
+      "days": 3,
+      "dates": [
+        "12/9",
+        "12/6",
+        "12/5"
+      ],
+      "mentions": 6
     },
     {
       "symbol": "3529",
@@ -84,18 +93,6 @@
       "limitUp": false
     },
     {
-      "symbol": "6213",
-      "name": "聯茂",
-      "days": 3,
-      "dates": [
-        "12/9",
-        "12/6",
-        "12/5"
-      ],
-      "mentions": 5,
-      "limitUp": false
-    },
-    {
       "symbol": "7765",
       "name": "中華資安",
       "days": 3,
@@ -105,9 +102,8 @@
         "12/7"
       ],
       "mentions": 4,
-      "status": "高檔修正",
-      "dist": -10.8,
-      "limitUp": false,
+      "status": "逼近新高",
+      "dist": -2.4,
       "luw": 2,
       "luwd": [
         "12/10",
@@ -123,8 +119,7 @@
         "12/8",
         "12/7"
       ],
-      "mentions": 4,
-      "limitUp": false
+      "mentions": 4
     },
     {
       "symbol": "8272",
@@ -135,9 +130,7 @@
         "12/8",
         "12/7"
       ],
-      "mentions": 4,
-      "limitUp": true,
-      "pct": 10
+      "mentions": 4
     },
     {
       "symbol": "3029",
@@ -166,7 +159,29 @@
         "12/7",
         "12/6"
       ],
+      "mentions": 3
+    },
+    {
+      "symbol": "3491",
+      "name": "昇達科",
+      "days": 2,
+      "dates": [
+        "12/9",
+        "12/8"
+      ],
+      "mentions": 4
+    },
+    {
+      "symbol": "2412",
+      "name": "中華電",
+      "days": 2,
+      "dates": [
+        "12/11",
+        "12/9"
+      ],
       "mentions": 3,
+      "status": "逼近新高",
+      "dist": -1.2,
       "limitUp": false
     },
     {
@@ -181,15 +196,14 @@
       "limitUp": false
     },
     {
-      "symbol": "3491",
-      "name": "昇達科",
+      "symbol": "8234",
+      "name": "精測",
       "days": 2,
       "dates": [
         "12/9",
         "12/8"
       ],
-      "mentions": 3,
-      "limitUp": false
+      "mentions": 3
     },
     {
       "symbol": "7767",
@@ -200,9 +214,8 @@
         "12/8"
       ],
       "mentions": 3,
-      "status": "高檔修正",
-      "dist": -13.1,
-      "limitUp": false,
+      "status": "逼近新高",
+      "dist": -7.3,
       "luw": 5,
       "luwd": [
         "12/10",
@@ -220,8 +233,7 @@
         "12/9",
         "12/8"
       ],
-      "mentions": 3,
-      "limitUp": false
+      "mentions": 3
     },
     {
       "symbol": "6669",
@@ -272,16 +284,16 @@
       "limitUp": false
     },
     {
-      "symbol": "2412",
-      "name": "中華電",
+      "symbol": "6214",
+      "name": "精誠資訊",
       "days": 2,
       "dates": [
         "12/11",
-        "12/9"
+        "12/7"
       ],
       "mentions": 2,
-      "status": "逼近新高",
-      "dist": -0.9,
+      "status": "高檔修正",
+      "dist": -12.7,
       "limitUp": false
     },
     {
@@ -317,17 +329,6 @@
       ]
     },
     {
-      "symbol": "6446",
-      "name": "藥華藥",
-      "days": 2,
-      "dates": [
-        "12/9",
-        "12/7"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
       "symbol": "7823",
       "name": "奧義賽博-KY",
       "days": 2,
@@ -336,7 +337,6 @@
         "12/5"
       ],
       "mentions": 2,
-      "limitUp": false,
       "luw": 2,
       "luwd": [
         "12/10",
@@ -351,8 +351,7 @@
         "12/9",
         "12/7"
       ],
-      "mentions": 2,
-      "limitUp": false
+      "mentions": 2
     },
     {
       "symbol": "2374",
@@ -363,13 +362,21 @@
         "12/8"
       ],
       "mentions": 2,
-      "limitUp": true,
-      "pct": 9.9,
       "luw": 2,
       "luwd": [
         "12/10",
         "12/9"
       ]
+    },
+    {
+      "symbol": "6446",
+      "name": "藥華藥",
+      "days": 2,
+      "dates": [
+        "12/9",
+        "12/7"
+      ],
+      "mentions": 2
     },
     {
       "symbol": "3653",
@@ -393,28 +400,6 @@
       "dates": [
         "12/9",
         "12/7"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "3711",
-      "name": "日月光投控",
-      "days": 2,
-      "dates": [
-        "12/8",
-        "12/7"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "6811",
-      "name": "宏碁資訊",
-      "days": 2,
-      "dates": [
-        "12/7",
-        "12/6"
       ],
       "mentions": 2,
       "limitUp": false
@@ -458,6 +443,52 @@
       "themeTags": [
         "需求驅動",
         "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiakFVX3lxTE5LWDVaTjY2VnZ1NDFrM3dyWl91a1E1eXVKYnlMc0VKZWg0V3B4dEc0ekxWV2kybHA3cEZaVkYtUlVGNFdpdlcwMHgxMkFyM2t5V1h5aUtvbThXZWVHVFJkVm1RVTIycXFGS2c",
+      "tkey": "熱門族群電信三雄獲利大車拚！台灣大、中華電前11月EPS雙破5元",
+      "title": "《熱門族群》電信三雄獲利大車拚！台灣大、中華電前11月EPS雙破5元 - 旺得富理財網",
+      "url": "https://wantrich.chinatimes.com/news/20261211900053-420101",
+      "source": "旺得富理財網",
+      "pubDate": "Fri, 11 Dec 2026 00:18:33 GMT",
+      "stocks": [
+        {
+          "symbol": "3045",
+          "name": "台灣大",
+          "point": "前11月EPS達5.64元",
+          "status": "逼近新高",
+          "dist": -4.4,
+          "limitUp": false
+        },
+        {
+          "symbol": "2412",
+          "name": "中華電",
+          "point": "前11月EPS達5.11元",
+          "status": "逼近新高",
+          "dist": -1.2,
+          "limitUp": false
+        },
+        {
+          "symbol": "4904",
+          "name": "遠傳",
+          "point": "前11月EPS達3.84元",
+          "status": "逼近新高",
+          "dist": -9.4,
+          "limitUp": false
+        },
+        {
+          "symbol": "6214",
+          "name": "精誠資訊",
+          "point": "納入台灣大合併報表",
+          "status": "高檔修正",
+          "dist": -12.7,
+          "limitUp": false
+        }
+      ],
+      "background": "電信三雄受惠資通訊與AI業務擴張，營收與獲利表現亮眼，展現穩健基本面。",
+      "themeTags": [
+        "需求驅動"
       ]
     },
     {
