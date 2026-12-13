@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-13T18:43:56.181+08:00",
-  "generatedAt": "2026-12-13T10:43:56.181Z",
+  "asOf": "2026-12-14T00:50:23.674+08:00",
+  "generatedAt": "2026-12-13T16:50:23.674Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -9,96 +9,14 @@
     {
       "symbol": "2330",
       "name": "台積電",
-      "days": 4,
+      "days": 3,
       "dates": [
         "12/11",
         "12/10",
-        "12/8",
-        "12/7"
-      ],
-      "mentions": 8,
-      "limitUp": false
-    },
-    {
-      "symbol": "3529",
-      "name": "力旺",
-      "days": 3,
-      "dates": [
-        "12/10",
-        "12/9",
-        "12/7"
-      ],
-      "mentions": 5,
-      "limitUp": false
-    },
-    {
-      "symbol": "6590",
-      "name": "普鴻",
-      "days": 3,
-      "dates": [
-        "12/11",
-        "12/8",
-        "12/7"
-      ],
-      "mentions": 4,
-      "status": "創新高",
-      "dist": 0,
-      "limitUp": true,
-      "pct": 9.7,
-      "luw": 5,
-      "luwd": [
-        "12/11",
-        "12/10",
-        "12/9",
-        "12/8",
-        "12/7"
-      ]
-    },
-    {
-      "symbol": "7765",
-      "name": "中華資安",
-      "days": 3,
-      "dates": [
-        "12/11",
-        "12/8",
-        "12/7"
-      ],
-      "mentions": 4,
-      "status": "逼近新高",
-      "dist": -2.9,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "12/10"
-      ]
-    },
-    {
-      "symbol": "8272",
-      "name": "全景軟體",
-      "days": 3,
-      "dates": [
-        "12/11",
-        "12/8",
-        "12/7"
+        "12/8"
       ],
       "mentions": 4,
       "limitUp": false
-    },
-    {
-      "symbol": "3653",
-      "name": "健策",
-      "days": 3,
-      "dates": [
-        "12/13",
-        "12/9",
-        "12/7"
-      ],
-      "mentions": 3,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "12/10"
-      ]
     },
     {
       "symbol": "3564",
@@ -161,22 +79,22 @@
       "limitUp": false
     },
     {
-      "symbol": "2317",
-      "name": "鴻海",
-      "days": 2,
-      "dates": [
-        "12/11",
-        "12/7"
-      ],
-      "mentions": 4,
-      "limitUp": false
-    },
-    {
       "symbol": "6213",
       "name": "聯茂",
       "days": 2,
       "dates": [
         "12/11",
+        "12/9"
+      ],
+      "mentions": 4,
+      "limitUp": false
+    },
+    {
+      "symbol": "3529",
+      "name": "力旺",
+      "days": 2,
+      "dates": [
+        "12/10",
         "12/9"
       ],
       "mentions": 4,
@@ -191,17 +109,6 @@
         "12/8"
       ],
       "mentions": 4
-    },
-    {
-      "symbol": "6584",
-      "name": "南俊國際",
-      "days": 2,
-      "dates": [
-        "12/13",
-        "12/7"
-      ],
-      "mentions": 3,
-      "limitUp": false
     },
     {
       "symbol": "2395",
@@ -243,56 +150,51 @@
       ]
     },
     {
-      "symbol": "2382",
-      "name": "廣達",
+      "symbol": "6590",
+      "name": "普鴻",
       "days": 2,
       "dates": [
         "12/11",
-        "12/7"
+        "12/8"
       ],
       "mentions": 3,
-      "limitUp": false
+      "status": "創新高",
+      "dist": 0,
+      "limitUp": true,
+      "pct": 9.7,
+      "luw": 5,
+      "luwd": [
+        "12/11",
+        "12/10",
+        "12/9",
+        "12/8",
+        "12/7"
+      ]
     },
     {
-      "symbol": "3231",
-      "name": "緯創",
+      "symbol": "7765",
+      "name": "中華資安",
       "days": 2,
       "dates": [
         "12/11",
-        "12/7"
+        "12/8"
       ],
       "mentions": 3,
-      "limitUp": false
+      "status": "逼近新高",
+      "dist": -2.9,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/10"
+      ]
     },
     {
-      "symbol": "2376",
-      "name": "技嘉",
+      "symbol": "8272",
+      "name": "全景軟體",
       "days": 2,
       "dates": [
         "12/11",
-        "12/7"
-      ],
-      "mentions": 3,
-      "limitUp": false
-    },
-    {
-      "symbol": "2324",
-      "name": "仁寶",
-      "days": 2,
-      "dates": [
-        "12/11",
-        "12/7"
-      ],
-      "mentions": 3,
-      "limitUp": false
-    },
-    {
-      "symbol": "2357",
-      "name": "華碩",
-      "days": 2,
-      "dates": [
-        "12/11",
-        "12/7"
+        "12/8"
       ],
       "mentions": 3,
       "limitUp": false
@@ -319,55 +221,19 @@
       "mentions": 3
     },
     {
-      "symbol": "6669",
-      "name": "緯穎",
+      "symbol": "3653",
+      "name": "健策",
       "days": 2,
       "dates": [
-        "12/9",
-        "12/7"
+        "12/13",
+        "12/9"
       ],
-      "mentions": 3,
-      "limitUp": false
-    },
-    {
-      "symbol": "3029",
-      "name": "零壹",
-      "days": 2,
-      "dates": [
-        "12/8",
-        "12/7"
-      ],
-      "mentions": 3,
-      "status": "逼近新高",
-      "dist": -6.1,
+      "mentions": 2,
       "limitUp": false,
       "luw": 1,
       "luwd": [
-        "12/4"
+        "12/10"
       ]
-    },
-    {
-      "symbol": "6751",
-      "name": "智聯服務",
-      "days": 2,
-      "dates": [
-        "12/8",
-        "12/7"
-      ],
-      "mentions": 3,
-      "limitUp": false
-    },
-    {
-      "symbol": "6865",
-      "name": "偉康科技",
-      "days": 2,
-      "dates": [
-        "12/8",
-        "12/7"
-      ],
-      "mentions": 3,
-      "limitUp": true,
-      "pct": 10
     },
     {
       "symbol": "3665",
@@ -390,6 +256,92 @@
       ],
       "mentions": 2,
       "limitUp": false
+    },
+    {
+      "symbol": "4958",
+      "name": "臻鼎-KY",
+      "days": 2,
+      "dates": [
+        "12/13",
+        "12/11"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "6510",
+      "name": "精測",
+      "days": 2,
+      "dates": [
+        "12/13",
+        "12/9"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "6515",
+      "name": "穎崴",
+      "days": 2,
+      "dates": [
+        "12/13",
+        "12/9"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "4916",
+      "name": "事欣科",
+      "days": 2,
+      "dates": [
+        "12/13",
+        "12/8"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/10"
+      ]
+    },
+    {
+      "symbol": "6414",
+      "name": "樺漢",
+      "days": 2,
+      "dates": [
+        "12/13",
+        "12/8"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "3498",
+      "name": "陽程",
+      "days": 2,
+      "dates": [
+        "12/11",
+        "12/8"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "4576",
+      "name": "大銀微系統",
+      "days": 2,
+      "dates": [
+        "12/10",
+        "12/8"
+      ],
+      "mentions": 2,
+      "limitUp": true,
+      "pct": 9.9,
+      "luw": 1,
+      "luwd": [
+        "12/10"
+      ]
     }
   ],
   "news": [
