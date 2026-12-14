@@ -1,11 +1,24 @@
 {
-  "asOf": "2026-12-14T14:02:50.137+08:00",
-  "generatedAt": "2026-12-14T06:02:50.137Z",
+  "asOf": "2026-12-14T17:43:55.347+08:00",
+  "generatedAt": "2026-12-14T09:43:55.347Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
   "aiSource": "gemini",
   "hot7": [
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "days": 4,
+      "dates": [
+        "12/14",
+        "12/11",
+        "12/10",
+        "12/8"
+      ],
+      "mentions": 5,
+      "limitUp": false
+    },
     {
       "symbol": "6213",
       "name": "聯茂",
@@ -49,7 +62,16 @@
       "mentions": 4,
       "status": "逼近新高",
       "dist": -5,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 10,
+      "luw": 5,
+      "luwd": [
+        "12/11",
+        "12/10",
+        "12/9",
+        "12/8",
+        "12/7"
+      ]
     },
     {
       "symbol": "6245",
@@ -63,7 +85,16 @@
       "mentions": 4,
       "status": "逼近新高",
       "dist": -0.8,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 9.9,
+      "luw": 5,
+      "luwd": [
+        "12/11",
+        "12/10",
+        "12/9",
+        "12/8",
+        "12/7"
+      ]
     },
     {
       "symbol": "6590",
@@ -96,18 +127,6 @@
         "12/14",
         "12/13",
         "12/11"
-      ],
-      "mentions": 4,
-      "limitUp": false
-    },
-    {
-      "symbol": "2330",
-      "name": "台積電",
-      "days": 3,
-      "dates": [
-        "12/11",
-        "12/10",
-        "12/8"
       ],
       "mentions": 4,
       "limitUp": false
@@ -205,6 +224,17 @@
       "mentions": 4
     },
     {
+      "symbol": "3105",
+      "name": "穩懋",
+      "days": 2,
+      "dates": [
+        "12/14",
+        "12/8"
+      ],
+      "mentions": 3,
+      "limitUp": false
+    },
+    {
       "symbol": "7767",
       "name": "仁大資訊",
       "days": 2,
@@ -215,7 +245,16 @@
       "mentions": 3,
       "status": "逼近新高",
       "dist": -2.2,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 9.9,
+      "luw": 5,
+      "luwd": [
+        "12/11",
+        "12/10",
+        "12/9",
+        "12/8",
+        "12/7"
+      ]
     },
     {
       "symbol": "2395",
@@ -265,6 +304,28 @@
         "12/8"
       ],
       "mentions": 3
+    },
+    {
+      "symbol": "3008",
+      "name": "大立光",
+      "days": 2,
+      "dates": [
+        "12/14",
+        "12/9"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "2327",
+      "name": "國巨",
+      "days": 2,
+      "dates": [
+        "12/14",
+        "12/9"
+      ],
+      "mentions": 2,
+      "limitUp": false
     },
     {
       "symbol": "1802",
@@ -361,42 +422,78 @@
       "luwd": [
         "12/10"
       ]
-    },
-    {
-      "symbol": "3665",
-      "name": "貿聯-KY",
-      "days": 2,
-      "dates": [
-        "12/13",
-        "12/10"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "5274",
-      "name": "信驊",
-      "days": 2,
-      "dates": [
-        "12/13",
-        "12/9"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "6510",
-      "name": "精測",
-      "days": 2,
-      "dates": [
-        "12/13",
-        "12/9"
-      ],
-      "mentions": 2,
-      "limitUp": false
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxQWUt3bEhzTldVdWVQdHdZeklqeEhmdGRuRlNyRDhNeGFaX1NuLXZRQTFBLWJqRHdGUVoxSkdpMzVLS0FIYnVjdkZFTzlKS0E1Zkt5Zl9IalIyVV9ZWnN3akVFUVROSWJ1dlVGRE1QdkNhYWNwbFYyOVEwRU9xWTNEYzZacUtoMTdv",
+      "tkey": "熱門族群三星、蘋果決戰2027年首季雙吃供應鏈迎新機商機",
+      "title": "《熱門族群》三星、蘋果決戰2027年首季「雙吃供應鏈」迎新機商機 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6391258001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Mon, 14 Dec 2026 07:36:00 GMT",
+      "stocks": [
+        {
+          "symbol": "3376",
+          "name": "新日興",
+          "point": "雙吃供應鏈迎新機",
+          "limitUp": false
+        },
+        {
+          "symbol": "2313",
+          "name": "華通",
+          "point": "借券大增跌停鎖死",
+          "limitUp": false
+        },
+        {
+          "symbol": "3105",
+          "name": "穩懋",
+          "point": "雙吃供應鏈收紅",
+          "limitUp": false
+        },
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "雙吃供應鏈收紅",
+          "limitUp": false
+        },
+        {
+          "symbol": "3008",
+          "name": "大立光",
+          "point": "雙吃供應鏈收紅",
+          "limitUp": false
+        },
+        {
+          "symbol": "3042",
+          "name": "晶技",
+          "point": "雙吃供應鏈迎新機",
+          "limitUp": false
+        },
+        {
+          "symbol": "2327",
+          "name": "國巨",
+          "point": "雙吃供應鏈迎新機",
+          "limitUp": false
+        },
+        {
+          "symbol": "6239",
+          "name": "力成",
+          "point": "雙吃供應鏈迎新機",
+          "limitUp": false
+        },
+        {
+          "symbol": "8150",
+          "name": "南茂",
+          "point": "雙吃供應鏈迎新機",
+          "limitUp": false
+        }
+      ],
+      "background": "三星與蘋果兩大手機龍頭新機齊發，帶動相關蘋概與非蘋供應鏈備貨需求，國際大廠三星、蘋果扮演產業需求風向球。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxOVTVRZ3R1bjNhZ1N3eEdzcDUtTnZyU1RFenJkaV9RbU9KOTBMeXdpOFp4X2s0Ul9laldXMkloenBSMThTUEFZaHZ5T0ZRdHI4R0ttb1BrZ21UZkt4WERIelZ4U25IbllVcElFRzVlNlFzUEpBZ3V4d1g2eEVwS0ZnWFZSQUdhZk5i",
       "tkey": "熱門族群AI駭攻止不住資安族群逆勢噴出、10檔漲停收尾",
@@ -415,7 +512,16 @@
           "symbol": "6752",
           "name": "叡揚",
           "point": "亮燈漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/11",
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7"
+          ]
         },
         {
           "symbol": "6938",
@@ -451,7 +557,16 @@
           "point": "亮燈漲停",
           "status": "逼近新高",
           "dist": -5,
-          "limitUp": false
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/11",
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7"
+          ]
         },
         {
           "symbol": "7767",
@@ -459,7 +574,16 @@
           "point": "亮燈漲停",
           "status": "逼近新高",
           "dist": -2.2,
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/11",
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7"
+          ]
         },
         {
           "symbol": "6245",
@@ -467,13 +591,31 @@
           "point": "亮燈漲停",
           "status": "逼近新高",
           "dist": -0.8,
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/11",
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7"
+          ]
         },
         {
           "symbol": "6697",
           "name": "東捷資訊",
           "point": "亮燈漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 5,
+          "luwd": [
+            "12/11",
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7"
+          ]
         },
         {
           "symbol": "6590",
@@ -507,7 +649,16 @@
           "point": "亮燈漲停",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/11",
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7"
+          ]
         }
       ],
       "background": "AI技術快速發展推升網路攻擊風險，企業與政府對資安防禦需求增溫，資金積極進駐。",
@@ -1964,7 +2115,15 @@
           "symbol": "5212",
           "name": "凌網",
           "point": "未明確Context",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/11",
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7"
+          ]
         },
         {
           "symbol": "5234",
@@ -2061,7 +2220,15 @@
           "point": "資安題材發酵週線暴漲",
           "status": "逼近新高",
           "dist": -9.7,
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/11",
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7"
+          ]
         },
         {
           "symbol": "3564",

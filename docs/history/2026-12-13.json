@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-14T06:02:50.134Z",
+  "updatedAt": "2026-12-14T09:43:55.345Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQYS1fY29lVXdHbHRlSkRrTjBuWk5HSmZEZWljUjQ5TksxdUtaVDZiY1VKbjBWSFppZG1XM2pRbmZvcGE0RkRUUzJRV0VzN0FfMGQ0RzZNaWxHWFhnamljNXhmZ2pPTUNXRFlVTXY2enVJLVVRRzh3cjBYWkx1Y2hPcTBOWHRWY3pL",
@@ -1151,7 +1151,15 @@
           "symbol": "5212",
           "name": "凌網",
           "point": "未明確Context",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/11",
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7"
+          ]
         },
         {
           "symbol": "5234",
@@ -1248,7 +1256,15 @@
           "point": "資安題材發酵週線暴漲",
           "status": "逼近新高",
           "dist": -9.7,
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/11",
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7"
+          ]
         },
         {
           "symbol": "3564",
