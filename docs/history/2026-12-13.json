@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-14T00:46:10.381Z",
+  "updatedAt": "2026-12-14T02:11:27.930Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQYS1fY29lVXdHbHRlSkRrTjBuWk5HSmZEZWljUjQ5TksxdUtaVDZiY1VKbjBWSFppZG1XM2pRbmZvcGE0RkRUUzJRV0VzN0FfMGQ0RzZNaWxHWFhnamljNXhmZ2pPTUNXRFlVTXY2enVJLVVRRzh3cjBYWkx1Y2hPcTBOWHRWY3pL",
@@ -1238,7 +1238,9 @@
           "symbol": "2395",
           "name": "研華",
           "point": "單週上漲5.3%",
-          "limitUp": false
+          "limitUp": false,
+          "status": "逼近新高",
+          "dist": -8.6
         },
         {
           "symbol": "6245",
