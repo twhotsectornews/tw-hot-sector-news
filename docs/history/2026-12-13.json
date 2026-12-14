@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-14T10:45:20.783Z",
+  "updatedAt": "2026-12-14T18:09:28.096Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQYS1fY29lVXdHbHRlSkRrTjBuWk5HSmZEZWljUjQ5TksxdUtaVDZiY1VKbjBWSFppZG1XM2pRbmZvcGE0RkRUUzJRV0VzN0FfMGQ0RzZNaWxHWFhnamljNXhmZ2pPTUNXRFlVTXY2enVJLVVRRzh3cjBYWkx1Y2hPcTBOWHRWY3pL",
@@ -517,7 +517,11 @@
           "symbol": "6598",
           "name": "ABC-KY",
           "point": "未明確Context",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/14"
+          ]
         },
         {
           "symbol": "3665",
@@ -782,8 +786,9 @@
           "name": "訊連",
           "point": "未明確Context",
           "limitUp": false,
-          "luw": 1,
+          "luw": 2,
           "luwd": [
+            "12/14",
             "12/10"
           ]
         },
@@ -1154,11 +1159,11 @@
           "limitUp": false,
           "luw": 5,
           "luwd": [
+            "12/14",
             "12/11",
             "12/10",
             "12/9",
-            "12/8",
-            "12/7"
+            "12/8"
           ]
         },
         {
@@ -1213,7 +1218,11 @@
           "symbol": "6416",
           "name": "瑞祺電通",
           "point": "未明確Context",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/14"
+          ]
         },
         {
           "symbol": "6419",
@@ -1259,11 +1268,11 @@
           "limitUp": false,
           "luw": 5,
           "luwd": [
+            "12/14",
             "12/11",
             "12/10",
             "12/9",
-            "12/8",
-            "12/7"
+            "12/8"
           ]
         },
         {
@@ -1274,11 +1283,11 @@
           "pct": 9.9,
           "luw": 5,
           "luwd": [
+            "12/14",
             "12/11",
             "12/10",
             "12/9",
-            "12/8",
-            "12/7"
+            "12/8"
           ]
         },
         {
@@ -1295,7 +1304,11 @@
           "symbol": "6416",
           "name": "瑞祺電通",
           "point": "上週股價收跌9.7%",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/14"
+          ]
         },
         {
           "symbol": "7710",
