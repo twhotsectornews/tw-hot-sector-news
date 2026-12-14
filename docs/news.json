@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-14T13:05:08.816+08:00",
-  "generatedAt": "2026-12-14T05:05:08.816Z",
+  "asOf": "2026-12-14T14:02:50.137+08:00",
+  "generatedAt": "2026-12-14T06:02:50.137Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -19,16 +19,74 @@
       "limitUp": false
     },
     {
-      "symbol": "2330",
-      "name": "台積電",
+      "symbol": "7765",
+      "name": "中華資安",
       "days": 3,
       "dates": [
+        "12/14",
         "12/11",
-        "12/10",
         "12/8"
       ],
       "mentions": 4,
+      "status": "逼近新高",
+      "dist": -0.5,
+      "limitUp": true,
+      "pct": 10,
+      "luw": 1,
+      "luwd": [
+        "12/10"
+      ]
+    },
+    {
+      "symbol": "8272",
+      "name": "全景軟體",
+      "days": 3,
+      "dates": [
+        "12/14",
+        "12/11",
+        "12/8"
+      ],
+      "mentions": 4,
+      "status": "逼近新高",
+      "dist": -5,
       "limitUp": false
+    },
+    {
+      "symbol": "6245",
+      "name": "立端",
+      "days": 3,
+      "dates": [
+        "12/14",
+        "12/13",
+        "12/8"
+      ],
+      "mentions": 4,
+      "status": "逼近新高",
+      "dist": -0.8,
+      "limitUp": false
+    },
+    {
+      "symbol": "6590",
+      "name": "普鴻",
+      "days": 3,
+      "dates": [
+        "12/14",
+        "12/11",
+        "12/8"
+      ],
+      "mentions": 4,
+      "status": "創新高",
+      "dist": 0,
+      "limitUp": true,
+      "pct": 9.7,
+      "luw": 5,
+      "luwd": [
+        "12/11",
+        "12/10",
+        "12/9",
+        "12/8",
+        "12/7"
+      ]
     },
     {
       "symbol": "4958",
@@ -39,7 +97,19 @@
         "12/13",
         "12/11"
       ],
-      "mentions": 3,
+      "mentions": 4,
+      "limitUp": false
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "days": 3,
+      "dates": [
+        "12/11",
+        "12/10",
+        "12/8"
+      ],
+      "mentions": 4,
       "limitUp": false
     },
     {
@@ -135,6 +205,19 @@
       "mentions": 4
     },
     {
+      "symbol": "7767",
+      "name": "仁大資訊",
+      "days": 2,
+      "dates": [
+        "12/14",
+        "12/8"
+      ],
+      "mentions": 3,
+      "status": "逼近新高",
+      "dist": -2.2,
+      "limitUp": false
+    },
+    {
       "symbol": "2395",
       "name": "研華",
       "days": 2,
@@ -145,19 +228,6 @@
       "mentions": 3,
       "status": "逼近新高",
       "dist": -8.6,
-      "limitUp": false
-    },
-    {
-      "symbol": "6245",
-      "name": "立端",
-      "days": 2,
-      "dates": [
-        "12/13",
-        "12/8"
-      ],
-      "mentions": 3,
-      "status": "逼近新高",
-      "dist": -9.7,
       "limitUp": false
     },
     {
@@ -174,58 +244,6 @@
       "luwd": [
         "12/8"
       ]
-    },
-    {
-      "symbol": "6590",
-      "name": "普鴻",
-      "days": 2,
-      "dates": [
-        "12/11",
-        "12/8"
-      ],
-      "mentions": 3,
-      "status": "創新高",
-      "dist": 0,
-      "limitUp": true,
-      "pct": 9.7,
-      "luw": 5,
-      "luwd": [
-        "12/11",
-        "12/10",
-        "12/9",
-        "12/8",
-        "12/7"
-      ]
-    },
-    {
-      "symbol": "7765",
-      "name": "中華資安",
-      "days": 2,
-      "dates": [
-        "12/11",
-        "12/8"
-      ],
-      "mentions": 3,
-      "status": "逼近新高",
-      "dist": -2.9,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "12/10"
-      ]
-    },
-    {
-      "symbol": "8272",
-      "name": "全景軟體",
-      "days": 2,
-      "dates": [
-        "12/11",
-        "12/8"
-      ],
-      "mentions": 3,
-      "status": "逼近新高",
-      "dist": -6,
-      "limitUp": false
     },
     {
       "symbol": "3380",
@@ -376,20 +394,293 @@
       ],
       "mentions": 2,
       "limitUp": false
-    },
-    {
-      "symbol": "6515",
-      "name": "穎崴",
-      "days": 2,
-      "dates": [
-        "12/13",
-        "12/9"
-      ],
-      "mentions": 2,
-      "limitUp": false
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxOVTVRZ3R1bjNhZ1N3eEdzcDUtTnZyU1RFenJkaV9RbU9KOTBMeXdpOFp4X2s0Ul9laldXMkloenBSMThTUEFZaHZ5T0ZRdHI4R0ttb1BrZ21UZkt4WERIelZ4U25IbllVcElFRzVlNlFzUEpBZ3V4d1g2eEVwS0ZnWFZSQUdhZk5i",
+      "tkey": "熱門族群AI駭攻止不住資安族群逆勢噴出、10檔漲停收尾",
+      "title": "《熱門族群》AI駭攻止不住 資安族群逆勢噴出、10檔漲停收尾 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6391144001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Mon, 14 Dec 2026 05:51:00 GMT",
+      "stocks": [
+        {
+          "symbol": "8298",
+          "name": "威睿",
+          "point": "一度大漲逾25%",
+          "limitUp": false
+        },
+        {
+          "symbol": "6752",
+          "name": "叡揚",
+          "point": "亮燈漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "6938",
+          "name": "藍新資訊",
+          "point": "亮燈漲停",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/11",
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7"
+          ]
+        },
+        {
+          "symbol": "7765",
+          "name": "中華資安",
+          "point": "亮燈漲停",
+          "status": "逼近新高",
+          "dist": -0.5,
+          "limitUp": true,
+          "pct": 10,
+          "luw": 1,
+          "luwd": [
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "8272",
+          "name": "全景軟體",
+          "point": "亮燈漲停",
+          "status": "逼近新高",
+          "dist": -5,
+          "limitUp": false
+        },
+        {
+          "symbol": "7767",
+          "name": "仁大資訊",
+          "point": "亮燈漲停",
+          "status": "逼近新高",
+          "dist": -2.2,
+          "limitUp": false
+        },
+        {
+          "symbol": "6245",
+          "name": "立端",
+          "point": "亮燈漲停",
+          "status": "逼近新高",
+          "dist": -0.8,
+          "limitUp": false
+        },
+        {
+          "symbol": "6697",
+          "name": "東捷資訊",
+          "point": "亮燈漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "6590",
+          "name": "普鴻",
+          "point": "亮燈漲停",
+          "status": "創新高",
+          "dist": 0,
+          "limitUp": true,
+          "pct": 9.7,
+          "luw": 5,
+          "luwd": [
+            "12/11",
+            "12/10",
+            "12/9",
+            "12/8",
+            "12/7"
+          ]
+        },
+        {
+          "symbol": "2471",
+          "name": "資通",
+          "point": "亮燈漲停",
+          "status": "高檔修正",
+          "dist": -11.3,
+          "limitUp": true,
+          "pct": 10
+        },
+        {
+          "symbol": "6690",
+          "name": "安碁資訊",
+          "point": "亮燈漲停",
+          "status": "創新高",
+          "dist": 0,
+          "limitUp": false
+        }
+      ],
+      "background": "AI技術快速發展推升網路攻擊風險，企業與政府對資安防禦需求增溫，資金積極進駐。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxQWmZnZDduTkZmRVAxbXlhLWp3cnpia3Nia05OeFZIODNXaWtvcjV0VDJLeGpxSm01aTllMGtKVHlSbld3TWZWV1ZaWnpJdEY4U1VQWk52VVZxeUx4T3lNZHFGR1NvcWxBUnNxN2RqOWJaV3Zfa19fMHpZWTZaVEdNejVDTUZyTnZJ",
+      "tkey": "熱門族群光模塊PCB跌價風聲華通跌停、臻鼎-KY重挫",
+      "title": "《熱門族群》光模塊PCB跌價風聲 華通跌停、臻鼎-KY重挫 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6391099001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Mon, 14 Dec 2026 05:09:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2313",
+          "name": "華通",
+          "point": "盤中跌停",
+          "limitUp": false
+        },
+        {
+          "symbol": "4958",
+          "name": "臻鼎-KY",
+          "point": "盤中重挫",
+          "limitUp": false
+        }
+      ],
+      "background": "市場傳聞光模塊PCB價格下滑與新供應商競爭，引發相關個股股價劇烈波動。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxPVmVQZ2gyOVpWSHdiZ2g1RlF2aC1NdHVpaWtqZ1hFblMtWVMxU05ZYzMydDlDclk0UFVIMVlpdlhZOEFRN0l1bkZLYm0zN3NSSkgwNlFrbVRrdWNsclNkaTBEOVVULUZZOUdJdHVkTWxsQnBINWMyRmRGMlpyb2NJM19ta3IwY2lo",
+      "tkey": "熱門族群低油價商機！從航空四雄、輪胎到製鞋19檔受惠股出列",
+      "title": "《熱門族群》低油價商機！從航空四雄、輪胎到製鞋 19檔受惠股出列 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6391075001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Mon, 14 Dec 2026 04:53:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2610",
+          "name": "華航",
+          "point": "盤中漲幅逾7%",
+          "limitUp": false
+        },
+        {
+          "symbol": "2618",
+          "name": "長榮航",
+          "point": "盤中漲幅逾7%",
+          "status": "高檔修正",
+          "dist": -10.2,
+          "limitUp": false
+        },
+        {
+          "symbol": "6757",
+          "name": "台灣虎航",
+          "point": "盤中漲幅逾7%",
+          "limitUp": false
+        },
+        {
+          "symbol": "2646",
+          "name": "星宇航空",
+          "point": "盤中走揚",
+          "limitUp": false
+        },
+        {
+          "symbol": "2105",
+          "name": "正新",
+          "point": "受惠低油價成本降低",
+          "limitUp": false
+        },
+        {
+          "symbol": "2106",
+          "name": "建大",
+          "point": "受惠低油價成本降低",
+          "limitUp": false
+        },
+        {
+          "symbol": "2101",
+          "name": "南港",
+          "point": "受惠低油價成本降低",
+          "limitUp": false
+        },
+        {
+          "symbol": "2102",
+          "name": "泰豐",
+          "point": "受惠低油價成本降低",
+          "limitUp": false
+        },
+        {
+          "symbol": "9939",
+          "name": "宏全",
+          "point": "受惠低油價石化原料成本降",
+          "limitUp": false
+        },
+        {
+          "symbol": "1307",
+          "name": "三芳",
+          "point": "受惠低油價石化原料成本降",
+          "limitUp": false
+        },
+        {
+          "symbol": "1476",
+          "name": "儒鴻",
+          "point": "受惠低油價運輸成本下降",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/8"
+          ]
+        },
+        {
+          "symbol": "1477",
+          "name": "聚陽",
+          "point": "受惠低油價運輸成本下降",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/8"
+          ]
+        },
+        {
+          "symbol": "9904",
+          "name": "寶成",
+          "point": "受惠低油價運輸成本下降",
+          "limitUp": false
+        },
+        {
+          "symbol": "9910",
+          "name": "豐泰",
+          "point": "受惠低油價運輸成本下降",
+          "limitUp": false
+        },
+        {
+          "symbol": "2603",
+          "name": "長榮",
+          "point": "降低燃料支出空間",
+          "status": "逼近新高",
+          "dist": -8.4,
+          "limitUp": false
+        },
+        {
+          "symbol": "2609",
+          "name": "陽明",
+          "point": "降低燃料支出空間",
+          "limitUp": false
+        },
+        {
+          "symbol": "2615",
+          "name": "萬海",
+          "point": "降低燃料支出空間",
+          "limitUp": false
+        },
+        {
+          "symbol": "2607",
+          "name": "榮運",
+          "point": "降低燃料支出空間",
+          "limitUp": false
+        },
+        {
+          "symbol": "2642",
+          "name": "宅配通",
+          "point": "降低燃料支出空間",
+          "limitUp": false
+        }
+      ],
+      "background": "中東地緣政治風險降溫使國際油價下跌，降低航空、輪胎與運輸等產業的營運成本。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxOUVF6TmktSXZ1U2tsSVZWRnp1Nm5NUE1BWDRwUk90eHVpQTk1Z3VraW5oZXE4NFphVjU5T3dFeG5jNlhSc2pETmRMVzhHR3N5Y0ZrOWs0aHloR1dCYnZmakhjMHZFVjZKYVVfREkxQndZRG9aS0lQYXpiZ01feUhDLW9FUkFtcFdi",
       "tkey": "熱門族群台玻成交續熱華通摜跌停PCB漲跌互見",
