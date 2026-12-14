@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-14T02:11:27.931Z",
+  "updatedAt": "2026-12-14T03:05:22.451Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxObTBudVd0VjFCS0hnblhRb2hLc1E0Q2RMSU5lb0xrSUQza1dRYUFJVU1LY2xnQkV4YjhWWjVwMDdRc1cwbWxnR0I2QlNLa21qdUVkZXp1Zlc4b2d4bkh2NWVMMEVkRDZVLXRXOXNhYU50SnFlZDdJZXVKRFBKZ2VTWVFPY1lHRmRE",
@@ -196,7 +196,9 @@
           "symbol": "8272",
           "name": "全景軟體",
           "point": "衝上波段高",
-          "limitUp": false
+          "limitUp": false,
+          "status": "逼近新高",
+          "dist": -6
         }
       ],
       "background": "馬斯克預言機器人商機爆發，加上行政院推動後量子密碼（PQC）遷移政策，帶動機器人與資安族群成為盤面避風港。",

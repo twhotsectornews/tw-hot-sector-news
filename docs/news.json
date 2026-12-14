@@ -1,11 +1,23 @@
 {
-  "asOf": "2026-12-14T10:11:27.934+08:00",
-  "generatedAt": "2026-12-14T02:11:27.934Z",
+  "asOf": "2026-12-14T11:05:22.453+08:00",
+  "generatedAt": "2026-12-14T03:05:22.453Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
   "aiSource": "gemini",
   "hot7": [
+    {
+      "symbol": "6213",
+      "name": "聯茂",
+      "days": 3,
+      "dates": [
+        "12/14",
+        "12/11",
+        "12/9"
+      ],
+      "mentions": 5,
+      "limitUp": false
+    },
     {
       "symbol": "2330",
       "name": "台積電",
@@ -16,6 +28,18 @@
         "12/8"
       ],
       "mentions": 4,
+      "limitUp": false
+    },
+    {
+      "symbol": "4958",
+      "name": "臻鼎-KY",
+      "days": 3,
+      "dates": [
+        "12/14",
+        "12/13",
+        "12/11"
+      ],
+      "mentions": 3,
       "limitUp": false
     },
     {
@@ -68,23 +92,23 @@
       "limitUp": false
     },
     {
-      "symbol": "6505",
-      "name": "台塑化",
+      "symbol": "1303",
+      "name": "南亞",
       "days": 2,
       "dates": [
-        "12/13",
+        "12/14",
         "12/8"
       ],
       "mentions": 4,
       "limitUp": false
     },
     {
-      "symbol": "6213",
-      "name": "聯茂",
+      "symbol": "6505",
+      "name": "台塑化",
       "days": 2,
       "dates": [
-        "12/11",
-        "12/9"
+        "12/13",
+        "12/8"
       ],
       "mentions": 4,
       "limitUp": false
@@ -199,6 +223,8 @@
         "12/8"
       ],
       "mentions": 3,
+      "status": "逼近新高",
+      "dist": -6,
       "limitUp": false
     },
     {
@@ -221,6 +247,87 @@
         "12/8"
       ],
       "mentions": 3
+    },
+    {
+      "symbol": "1802",
+      "name": "台玻",
+      "days": 2,
+      "dates": [
+        "12/14",
+        "12/10"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/10"
+      ]
+    },
+    {
+      "symbol": "1815",
+      "name": "富喬",
+      "days": 2,
+      "dates": [
+        "12/14",
+        "12/10"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "5340",
+      "name": "建榮",
+      "days": 2,
+      "dates": [
+        "12/14",
+        "12/10"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "5475",
+      "name": "德宏",
+      "days": 2,
+      "dates": [
+        "12/14",
+        "12/10"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "3037",
+      "name": "欣興",
+      "days": 2,
+      "dates": [
+        "12/14",
+        "12/11"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "3189",
+      "name": "景碩",
+      "days": 2,
+      "dates": [
+        "12/14",
+        "12/11"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "8046",
+      "name": "南電",
+      "days": 2,
+      "dates": [
+        "12/14",
+        "12/11"
+      ],
+      "mentions": 2,
+      "limitUp": false
     },
     {
       "symbol": "3653",
@@ -260,17 +367,6 @@
       "limitUp": false
     },
     {
-      "symbol": "4958",
-      "name": "臻鼎-KY",
-      "days": 2,
-      "dates": [
-        "12/13",
-        "12/11"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
       "symbol": "6510",
       "name": "精測",
       "days": 2,
@@ -291,62 +387,143 @@
       ],
       "mentions": 2,
       "limitUp": false
-    },
-    {
-      "symbol": "4916",
-      "name": "事欣科",
-      "days": 2,
-      "dates": [
-        "12/13",
-        "12/8"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "12/10"
-      ]
-    },
-    {
-      "symbol": "6414",
-      "name": "樺漢",
-      "days": 2,
-      "dates": [
-        "12/13",
-        "12/8"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "3498",
-      "name": "陽程",
-      "days": 2,
-      "dates": [
-        "12/11",
-        "12/8"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "4576",
-      "name": "大銀微系統",
-      "days": 2,
-      "dates": [
-        "12/10",
-        "12/8"
-      ],
-      "mentions": 2,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 1,
-      "luwd": [
-        "12/10"
-      ]
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxOUVF6TmktSXZ1U2tsSVZWRnp1Nm5NUE1BWDRwUk90eHVpQTk1Z3VraW5oZXE4NFphVjU5T3dFeG5jNlhSc2pETmRMVzhHR3N5Y0ZrOWs0aHloR1dCYnZmakhjMHZFVjZKYVVfREkxQndZRG9aS0lQYXpiZ01feUhDLW9FUkFtcFdi",
+      "tkey": "熱門族群台玻成交續熱華通摜跌停PCB漲跌互見",
+      "title": "《熱門族群》台玻成交續熱 華通摜跌停 PCB漲跌互見 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6390939001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Mon, 14 Dec 2026 02:45:00 GMT",
+      "stocks": [
+        {
+          "symbol": "1802",
+          "name": "台玻",
+          "point": "成交續熱開高拉回",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "2313",
+          "name": "華通",
+          "point": "摜跌停呈現補跌",
+          "limitUp": false
+        },
+        {
+          "symbol": "1303",
+          "name": "南亞",
+          "point": "盤中跌近5%跌落",
+          "limitUp": false
+        },
+        {
+          "symbol": "1815",
+          "name": "富喬",
+          "point": "開高拉回",
+          "limitUp": false
+        },
+        {
+          "symbol": "5340",
+          "name": "建榮",
+          "point": "開高拉回",
+          "limitUp": false
+        },
+        {
+          "symbol": "5475",
+          "name": "德宏",
+          "point": "盤中跌幅加重",
+          "limitUp": false
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "point": "盤中仍漲近1%",
+          "limitUp": false
+        },
+        {
+          "symbol": "6274",
+          "name": "台燿",
+          "point": "續探低",
+          "limitUp": false
+        },
+        {
+          "symbol": "6213",
+          "name": "聯茂",
+          "point": "盤中重跌逾7%",
+          "limitUp": false
+        },
+        {
+          "symbol": "3037",
+          "name": "欣興",
+          "point": "盤中拉升漲逾2%",
+          "limitUp": false
+        },
+        {
+          "symbol": "3189",
+          "name": "景碩",
+          "point": "漲逾1%",
+          "limitUp": false
+        },
+        {
+          "symbol": "8046",
+          "name": "南電",
+          "point": "盤中探低跌逾4%",
+          "limitUp": false
+        },
+        {
+          "symbol": "4958",
+          "name": "臻鼎-KY",
+          "point": "跌逾4%創波段低",
+          "limitUp": false
+        }
+      ],
+      "background": "玻纖布及PCB受惠AI伺服器與衛星需求大成長，但近期面臨AI雜音與股價漲多修正，CCL與載板漲跌互見。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxNQ3AwalE3U1Ruc05MbzhDMTNPamNjN1JwMWYzcFk5ZkdyLWV0VDVBTmRxRHNldEpfVUFZN3RWWVp0Y25Cc3ZRTk9iT2RjamtGaDN2ZnFNQjEycmRGNExHVDZEWEZfWURRbFkyODRDYmJLa3hmY2duN3g1aENMRE1LVjBCbnRCRWdN",
+      "tkey": "熱門族群油價走跌降壓航空股點火齊揚",
+      "title": "《熱門族群》油價走跌降壓 航空股點火齊揚 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6390907001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Mon, 14 Dec 2026 02:15:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2618",
+          "name": "長榮航",
+          "point": "貨運收益年增27%",
+          "status": "逼近新高",
+          "dist": -9.8,
+          "limitUp": false
+        },
+        {
+          "symbol": "2610",
+          "name": "華航",
+          "point": "貨運收益年增26%",
+          "limitUp": false
+        },
+        {
+          "symbol": "2646",
+          "name": "星宇航空",
+          "point": "貨運量年增48%",
+          "limitUp": false
+        }
+      ],
+      "background": "中東局勢降溫帶動國際油價重挫，航空業燃油成本壓力緩解；加上客貨運需求強勁，AI伺服器推升空運需求。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠",
+        "政策關稅",
+        "循環位置"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxQYS1fY29lVXdHbHRlSkRrTjBuWk5HSmZEZWljUjQ5TksxdUtaVDZiY1VKbjBWSFppZG1XM2pRbmZvcGE0RkRUUzJRV0VzN0FfMGQ0RzZNaWxHWFhnamljNXhmZ2pPTUNXRFlVTXY2enVJLVVRRzh3cjBYWkx1Y2hPcTBOWHRWY3pL",
       "tkey": "熱門族群聲學族群雙利基唱旺2027",
@@ -1671,325 +1848,6 @@
       "background": "AI資料中心與美國基礎建設進入施工高峰，加上供應鏈去紅化，帶動鋼鐵與型鋼需求成長。",
       "themeTags": [
         "需求驅動"
-      ]
-    },
-    {
-      "gid": "CBMiiAFBVV95cUxObTBudVd0VjFCS0hnblhRb2hLc1E0Q2RMSU5lb0xrSUQza1dRYUFJVU1LY2xnQkV4YjhWWjVwMDdRc1cwbWxnR0I2QlNLa21qdUVkZXp1Zlc4b2d4bkh2NWVMMEVkRDZVLXRXOXNhYU50SnFlZDdJZXVKRFBKZ2VTWVFPY1lHRmRE",
-      "tkey": "熱門族群輝達爆台灣出貨恐挨罰5大代工廠股價全下殺",
-      "title": "《熱門族群》輝達爆台灣出貨恐挨罰 5大代工廠股價全下殺 - 富聯網",
-      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6389090001&PU=1002",
-      "source": "富聯網",
-      "pubDate": "Fri, 11 Dec 2026 07:03:00 GMT",
-      "stocks": [
-        {
-          "symbol": "2317",
-          "name": "鴻海",
-          "point": "輝達出貨恐挨罰波及",
-          "limitUp": false
-        },
-        {
-          "symbol": "2382",
-          "name": "廣達",
-          "point": "輝達出貨恐挨罰波及",
-          "limitUp": false
-        },
-        {
-          "symbol": "3231",
-          "name": "緯創",
-          "point": "輝達出貨恐挨罰波及",
-          "limitUp": false
-        },
-        {
-          "symbol": "2356",
-          "name": "英業達",
-          "point": "輝達出貨恐挨罰波及",
-          "limitUp": false
-        },
-        {
-          "symbol": "2376",
-          "name": "技嘉",
-          "point": "輝達出貨恐挨罰波及",
-          "limitUp": false
-        },
-        {
-          "symbol": "2324",
-          "name": "仁寶",
-          "point": "遭點名暫停供貨",
-          "limitUp": false
-        },
-        {
-          "symbol": "2357",
-          "name": "華碩",
-          "point": "遭點名暫停供貨",
-          "limitUp": false
-        }
-      ],
-      "background": "輝達季報提及台灣出貨恐面臨罰款，市場擔憂地緣政治與合規風險，拖累台系AI代工廠股價下殺。",
-      "themeTags": [
-        "國際大廠",
-        "政策關稅"
-      ]
-    },
-    {
-      "gid": "CBMiTEFVX3lxTE11WG1qczFvVlpYYldUSGYwZmpfRjVvRlRQemJkdWp6M2p4M25UclVJdG8wUHFvMmNVV2RhYVdoMW5HX0lhamdaU1FvUnY",
-      "tkey": "1211台股熱門族群與個股分析_重挫考驗反彈成色，玻纖布漲價與ASIC出貨成焦點",
-      "title": "1211 台股熱門族群與個股分析_重挫考驗反彈成色，玻纖布漲價與ASIC出貨成焦點 - 聚財網",
-      "url": "https://news.wearn.com/c2165680.html",
-      "source": "聚財網",
-      "pubDate": "Fri, 11 Dec 2026 05:11:27 GMT",
-      "stocks": [
-        {
-          "symbol": "6213",
-          "name": "聯茂",
-          "point": "單筆違約交割金額居冠",
-          "limitUp": false
-        }
-      ],
-      "background": "AI 伺服器與高速運算需求帶動 PCB 及高階 CCL 升級，上游玻纖布漲價與 ASIC 出貨成焦點，產業景氣復甦。",
-      "themeTags": [
-        "需求驅動",
-        "循環位置"
-      ]
-    },
-    {
-      "gid": "CBMiiAFBVV95cUxPVF9vVTUxcVFqRGtIZjNYR3JyWW9STFFPWkJYOFVFSWVyNXQ1bnhLcHZIZ0t5aFQzMW1BMFJTUXlZUUt1WmVmMndFVFhQYnhuaG0yZ3JGaHZydV9jVmNGRTFhdXJSNHFkWElydEZTN3VsbV9wTmNidDlPbng1bWM5OGpJVDR3cXdx",
-      "tkey": "熱門族群機器人、PQC孤軍奮戰所羅門逆強2檔噴飛、它月飆100%",
-      "title": "《熱門族群》機器人、PQC孤軍奮戰 所羅門逆強 2檔噴飛、它月飆100% - 富聯網",
-      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6388863001&PU=1002",
-      "source": "富聯網",
-      "pubDate": "Fri, 11 Dec 2026 03:13:00 GMT",
-      "stocks": [
-        {
-          "symbol": "2330",
-          "name": "台積電",
-          "point": "11月營收同期高、ADR重挫",
-          "limitUp": false
-        },
-        {
-          "symbol": "2359",
-          "name": "所羅門",
-          "point": "逆勢走高強守百元大關",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "12/10"
-          ]
-        },
-        {
-          "symbol": "4563",
-          "name": "百德",
-          "point": "強升近4%",
-          "limitUp": false
-        },
-        {
-          "symbol": "3594",
-          "name": "磐儀",
-          "point": "強升近4%",
-          "limitUp": false
-        },
-        {
-          "symbol": "3564",
-          "name": "其陽",
-          "point": "強升近4%",
-          "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/11",
-            "12/10",
-            "12/9",
-            "12/8",
-            "12/7"
-          ]
-        },
-        {
-          "symbol": "2464",
-          "name": "盟立",
-          "point": "鎖綠燈回檔",
-          "limitUp": false
-        },
-        {
-          "symbol": "2049",
-          "name": "上銀",
-          "point": "鎖綠燈回檔",
-          "limitUp": false
-        },
-        {
-          "symbol": "6609",
-          "name": "瀧澤科",
-          "point": "鎖綠燈回檔",
-          "limitUp": false
-        },
-        {
-          "symbol": "3498",
-          "name": "陽程",
-          "point": "鎖綠燈回檔",
-          "limitUp": false
-        },
-        {
-          "symbol": "6590",
-          "name": "普鴻",
-          "point": "連飆6根漲停創天價",
-          "status": "創新高",
-          "dist": 0,
-          "limitUp": true,
-          "pct": 9.7,
-          "luw": 5,
-          "luwd": [
-            "12/11",
-            "12/10",
-            "12/9",
-            "12/8",
-            "12/7"
-          ]
-        },
-        {
-          "symbol": "2412",
-          "name": "中華電信",
-          "point": "子公司中華資安改寫歷史高",
-          "status": "逼近新高",
-          "dist": -1.2,
-          "limitUp": false
-        },
-        {
-          "symbol": "7765",
-          "name": "中華資安",
-          "point": "改寫歷史高、月彈45%",
-          "status": "逼近新高",
-          "dist": -2.9,
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "12/10"
-          ]
-        },
-        {
-          "symbol": "8272",
-          "name": "全景軟體",
-          "point": "衝上波段高",
-          "limitUp": false
-        }
-      ],
-      "background": "馬斯克預言機器人商機爆發，加上行政院推動後量子密碼（PQC）遷移政策，帶動機器人與資安族群成為盤面避風港。",
-      "themeTags": [
-        "需求驅動",
-        "政策關稅"
-      ]
-    },
-    {
-      "gid": "CBMiiAFBVV95cUxQNXhlVElOTjRqcUlOVEt2OHBuQ0ZkM1BDczFfcmdEOHN5Z29vVkpzd0xRZVdxbXZZMTRoZjRmeVdZaEdaM1RPVWpSWC1WNnJBY0x1RmhqRFpMN1A3U3otQUpUeTZKSEoyQ2FuNnRueEh5bUpyNzVjSzRaNjc0SFJuemt0SUVkM3Z6",
-      "tkey": "熱門族群AI基建融資疑慮引爆賣壓ABF載板四雄全數跌停",
-      "title": "《熱門族群》AI基建融資疑慮引爆賣壓 ABF載板四雄全數跌停 - 富聯網",
-      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6388796001&PU=0010",
-      "source": "富聯網",
-      "pubDate": "Fri, 11 Dec 2026 02:24:00 GMT",
-      "stocks": [
-        {
-          "symbol": "4958",
-          "name": "臻鼎-KY",
-          "point": "AI基建融資疑慮致跌停",
-          "limitUp": false
-        },
-        {
-          "symbol": "3189",
-          "name": "景碩",
-          "point": "AI基建融資疑慮致跌停",
-          "limitUp": false
-        },
-        {
-          "symbol": "8046",
-          "name": "南電",
-          "point": "AI基建融資疑慮致跌停",
-          "limitUp": false
-        },
-        {
-          "symbol": "3037",
-          "name": "欣興",
-          "point": "跌停鎖住並啟動庫藏股",
-          "limitUp": false
-        }
-      ],
-      "background": "AI基礎設施業者傳出融資問題暫停資料中心施工，引發市場對AI資本支出持續性疑慮，ABF載板四雄遭多殺多全數跌停。",
-      "themeTags": [
-        "需求驅動",
-        "循環位置"
-      ]
-    },
-    {
-      "gid": "CBMiakFVX3lxTE5LWDVaTjY2VnZ1NDFrM3dyWl91a1E1eXVKYnlMc0VKZWg0V3B4dEc0ekxWV2kybHA3cEZaVkYtUlVGNFdpdlcwMHgxMkFyM2t5V1h5aUtvbThXZWVHVFJkVm1RVTIycXFGS2c",
-      "tkey": "熱門族群電信三雄獲利大車拚！台灣大、中華電前11月EPS雙破5元",
-      "title": "《熱門族群》電信三雄獲利大車拚！台灣大、中華電前11月EPS雙破5元 - 旺得富理財網",
-      "url": "https://wantrich.chinatimes.com/news/20261211900053-420101",
-      "source": "旺得富理財網",
-      "pubDate": "Fri, 11 Dec 2026 00:18:33 GMT",
-      "stocks": [
-        {
-          "symbol": "3045",
-          "name": "台灣大",
-          "point": "前11月EPS達5.64元",
-          "status": "逼近新高",
-          "dist": -4.4,
-          "limitUp": false
-        },
-        {
-          "symbol": "2412",
-          "name": "中華電",
-          "point": "前11月EPS達5.11元",
-          "status": "逼近新高",
-          "dist": -1.2,
-          "limitUp": false
-        },
-        {
-          "symbol": "4904",
-          "name": "遠傳",
-          "point": "前11月EPS達3.84元",
-          "status": "逼近新高",
-          "dist": -9.4,
-          "limitUp": false
-        },
-        {
-          "symbol": "6214",
-          "name": "精誠資訊",
-          "point": "納入台灣大合併報表",
-          "status": "高檔修正",
-          "dist": -12.7,
-          "limitUp": false
-        }
-      ],
-      "background": "電信三雄受惠資通訊與AI業務擴張，營收與獲利表現亮眼，展現穩健基本面。",
-      "themeTags": [
-        "需求驅動"
-      ]
-    },
-    {
-      "gid": "CBMiiAFBVV95cUxNdzFFc0QtVWhIZUpJeERha0RuMy1qVkV0TDM2NVROV1U5VGNfSkNUcVZxU2JwcWR1QjVZQ296a3l6bUM5bGIxTkVTTUJqb1BIRlRRN1gyZzVPUEl3WFktTGd1WktWYTA3OXA1ZTZNNnRRUWR6VU1qdXpuU3dYNlN4VEM3QUZPMTNi",
-      "tkey": "熱門族群擁利多電信三雄11月獲利靚",
-      "title": "《熱門族群》擁利多 電信三雄11月獲利靚 - 富聯網",
-      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6388566001&PU=1002",
-      "source": "富聯網",
-      "pubDate": "Fri, 11 Dec 2026 00:16:00 GMT",
-      "stocks": [
-        {
-          "symbol": "3045",
-          "name": "台灣大",
-          "point": "併精誠資訊單月營收居冠",
-          "status": "逼近新高",
-          "dist": -5.5,
-          "limitUp": false
-        },
-        {
-          "symbol": "2412",
-          "name": "中華電",
-          "point": "11月營收創同期新高",
-          "status": "逼近新高",
-          "dist": -0.9,
-          "limitUp": false
-        }
-      ],
-      "background": "電信三雄受惠5G升級、AI基建與企業數位轉型需求強勁，11月營收與獲利表現亮眼，展現穩健基本面。",
-      "themeTags": [
-        "需求驅動",
-        "循環位置"
       ]
     }
   ]
