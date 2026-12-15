@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-15T12:06:40.220+08:00",
-  "generatedAt": "2026-12-15T04:06:40.220Z",
+  "asOf": "2026-12-15T13:08:55.575+08:00",
+  "generatedAt": "2026-12-15T05:08:55.575Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -450,6 +450,19 @@
   ],
   "news": [
     {
+      "gid": "CBMiTEFVX3lxTE1GRHN3Q1o2WlZKVjNSbENtQ2N1YVpkTGNLSi1rNEZzc3Q2dXd1bHcxV3VmanQ0ZlZXMUdYWXdoWEFwbnVOSGZ3YnZYY3I",
+      "tkey": "台股熱門族群與個股分析_權值股反彈失靈，資安與無人機逆勢聚焦",
+      "title": "台股熱門族群與個股分析_權值股反彈失靈，資安與無人機逆勢聚焦 - 聚財網",
+      "url": "https://news.wearn.com/c2167769.html",
+      "source": "聚財網",
+      "pubDate": "Tue, 15 Dec 2026 04:27:01 GMT",
+      "stocks": [],
+      "background": "台股權值股反彈失靈，資金轉向資安與無人機等題材逆勢聚焦，反映地緣政治與資訊安全需求升溫。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxPT19WNUxZTlF6djBQZkZuX3FQZWk5TlVvZXZoVUdHTS1XaDlhbzNyRlRSS0kxLVh3aEV4ekdxZXZ1eDE2LXVuRi1WNWZkUHNaZnV0WXp4OFkwUFhwUHdWbHZPd1pWZWgyOTRrdFhKa2lHZS14ZTRjbHpfTi1HbV94YWZzeER5YkJB",
       "tkey": "熱門族群美光財報倒數！台系記憶體股震盪迎戰",
       "title": "《熱門族群》美光財報倒數！台系記憶體股震盪迎戰 - 富聯網",
@@ -506,7 +519,8 @@
           "symbol": "8033",
           "name": "雷虎",
           "point": "搶先攻上漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "3718",
@@ -674,7 +688,8 @@
           "symbol": "6751",
           "name": "智聯服務",
           "point": "跟進亮燈漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "7767",
