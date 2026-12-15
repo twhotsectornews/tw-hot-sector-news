@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-15T06:33:28.130Z",
+  "updatedAt": "2026-12-15T07:58:35.821Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQWUt3bEhzTldVdWVQdHdZeklqeEhmdGRuRlNyRDhNeGFaX1NuLXZRQTFBLWJqRHdGUVoxSkdpMzVLS0FIYnVjdkZFTzlKS0E1Zkt5Zl9IalIyVV9ZWnN3akVFUVROSWJ1dlVGRE1QdkNhYWNwbFYyOVEwRU9xWTNEYzZacUtoMTdv",
@@ -90,30 +90,14 @@
           "name": "叡揚",
           "point": "亮燈漲停",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/14",
-            "12/11",
-            "12/10",
-            "12/9",
-            "12/8"
-          ]
+          "pct": 10
         },
         {
           "symbol": "6938",
           "name": "藍新資訊",
           "point": "亮燈漲停",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/14",
-            "12/11",
-            "12/10",
-            "12/9",
-            "12/8"
-          ]
+          "pct": 10
         },
         {
           "symbol": "7765",
@@ -136,15 +120,7 @@
           "status": "逼近新高",
           "dist": -5,
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/14",
-            "12/11",
-            "12/10",
-            "12/9",
-            "12/8"
-          ]
+          "pct": 10
         },
         {
           "symbol": "7767",
@@ -170,15 +146,7 @@
           "status": "逼近新高",
           "dist": -0.8,
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/14",
-            "12/11",
-            "12/10",
-            "12/9",
-            "12/8"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "6697",
@@ -202,15 +170,7 @@
           "status": "創新高",
           "dist": 0,
           "limitUp": true,
-          "pct": 9.7,
-          "luw": 5,
-          "luwd": [
-            "12/14",
-            "12/11",
-            "12/10",
-            "12/9",
-            "12/8"
-          ]
+          "pct": 9.7
         },
         {
           "symbol": "2471",
@@ -232,15 +192,7 @@
           "status": "創新高",
           "dist": 0,
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/14",
-            "12/11",
-            "12/10",
-            "12/9",
-            "12/8"
-          ]
+          "pct": 9.9
         }
       ],
       "background": "AI技術快速發展推升網路攻擊風險，企業與政府對資安防禦需求增溫，資金積極進駐。",
