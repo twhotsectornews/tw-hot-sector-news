@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-15T06:03:05.094Z",
+  "updatedAt": "2026-12-15T06:33:28.131Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQYS1fY29lVXdHbHRlSkRrTjBuWk5HSmZEZWljUjQ5TksxdUtaVDZiY1VKbjBWSFppZG1XM2pRbmZvcGE0RkRUUzJRV0VzN0FfMGQ0RzZNaWxHWFhnamljNXhmZ2pPTUNXRFlVTXY2enVJLVVRRzh3cjBYWkx1Y2hPcTBOWHRWY3pL",
@@ -13,30 +13,688 @@
         {
           "symbol": "2439",
           "name": "美律",
-          "point": "第四季旺季營收創佳績"
+          "point": "第四季旺季營收看佳"
+        },
+        {
+          "symbol": "5243",
+          "name": "乙盛-KY",
+          "point": "內文誤植或未詳述"
+        },
+        {
+          "symbol": "3491",
+          "name": "昇達科",
+          "point": "內文誤植或未詳述"
+        },
+        {
+          "symbol": "4943",
+          "name": "康控-KY",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3630",
+          "name": "新鉅科",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2465",
+          "name": "麗臺",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3062",
+          "name": "建漢",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "8049",
+          "name": "晶采",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "內文未提及"
         },
         {
           "symbol": "4938",
-          "name": "安普新",
-          "point": "非聲學產品為成長動能"
+          "name": "和碩",
+          "point": "內文未提及"
         },
         {
-          "symbol": "2436",
-          "name": "偉詮電",
-          "point": "（內文未點名或為美隆電誤植，略）"
+          "symbol": "2382",
+          "name": "廣達",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2317",
+          "name": "鴻海",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "6591",
+          "name": "動力-KY",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "5285",
+          "name": "界霖",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "6593",
+          "name": "台灣銘板",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "4952",
+          "name": "凌通",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3231",
+          "name": "緯創",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3211",
+          "name": "順達",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "6182",
+          "name": "合正",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3376",
+          "name": "新日興",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "6285",
+          "name": "啟碁",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "5288",
+          "name": "豐祥-KY",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3037",
+          "name": "欣興",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2368",
+          "name": "金像電",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2313",
+          "name": "華通",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "6278",
+          "name": "台表科",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2357",
+          "name": "華碩",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3533",
+          "name": "嘉澤",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2308",
+          "name": "台達電",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3017",
+          "name": "奇鋐",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2360",
+          "name": "致茂",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "6669",
+          "name": "緯穎",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3035",
+          "name": "智原",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3665",
+          "name": "貿聯-KY",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3443",
+          "name": "創意",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3661",
+          "name": "世芯-KY",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3008",
+          "name": "大立光",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "4958",
+          "name": "臻鼎-KY",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "8046",
+          "name": "南電",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3189",
+          "name": "景碩",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2303",
+          "name": "聯電",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3711",
+          "name": "日月光投控",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2379",
+          "name": "瑞昱",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3034",
+          "name": "聯詠",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2408",
+          "name": "南亞科",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2344",
+          "name": "華邦電",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2409",
+          "name": "友達",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3481",
+          "name": "群創",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2455",
+          "name": "全新",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "8086",
+          "name": "宏捷科",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3105",
+          "name": "穩懋",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2481",
+          "name": "強茂",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "5425",
+          "name": "台半",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2342",
+          "name": "茂矽",
+          "point": "內文未提及"
         },
         {
           "symbol": "6531",
           "name": "愛普*",
-          "point": "（內文未點名或略）"
+          "point": "內文未提及"
         },
         {
-          "symbol": "2488",
-          "name": "漢平",
-          "point": "（內文未點名或略）"
+          "symbol": "6515",
+          "name": "穎崴",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3529",
+          "name": "力旺",
+          "point": "內文未提及",
+          "luw": 5,
+          "luwd": [
+            "12/14",
+            "12/11",
+            "12/10",
+            "12/9",
+            "12/8"
+          ]
+        },
+        {
+          "symbol": "3680",
+          "name": "家登",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "6139",
+          "name": "亞翔",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "5536",
+          "name": "聖暉*",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2404",
+          "name": "漢唐",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "6196",
+          "name": "帆宣",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3583",
+          "name": "辛耘",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "6187",
+          "name": "萬潤",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "3131",
+          "name": "弘塑",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "1565",
+          "name": "精華",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "4721",
+          "name": "美時",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "4123",
+          "name": "晟德",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "4162",
+          "name": "智擎",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "1795",
+          "name": "美時",
+          "point": "內文未提及",
+          "luw": 1,
+          "luwd": [
+            "12/9"
+          ]
+        },
+        {
+          "symbol": "6547",
+          "name": "高端疫苗",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "4142",
+          "name": "國光生",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "8436",
+          "name": "大江",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2912",
+          "name": "統一超",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "5903",
+          "name": "全家",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2915",
+          "name": "潤泰全",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "9910",
+          "name": "豐泰",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "9904",
+          "name": "寶成",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "1476",
+          "name": "儒鴻",
+          "point": "內文未提及",
+          "luw": 1,
+          "luwd": [
+            "12/8"
+          ]
+        },
+        {
+          "symbol": "1477",
+          "name": "聚陽",
+          "point": "內文未提及",
+          "luw": 1,
+          "luwd": [
+            "12/8"
+          ]
+        },
+        {
+          "symbol": "9921",
+          "name": "巨大",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "9914",
+          "name": "美利達",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2201",
+          "name": "裕隆",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2207",
+          "name": "和泰車",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2204",
+          "name": "中華",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2603",
+          "name": "長榮",
+          "point": "內文未提及",
+          "status": "高檔修正",
+          "dist": -10
+        },
+        {
+          "symbol": "2609",
+          "name": "陽明",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2610",
+          "name": "華航",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2618",
+          "name": "長榮航",
+          "point": "內文未提及",
+          "status": "高檔修正",
+          "dist": -13.2
+        },
+        {
+          "symbol": "2615",
+          "name": "萬海",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "5607",
+          "name": "遠雄港",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2723",
+          "name": "美食-KY",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2727",
+          "name": "王品",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "5706",
+          "name": "鳳凰",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2731",
+          "name": "雄獅",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2501",
+          "name": "國建",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2542",
+          "name": "興富發",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "5522",
+          "name": "遠雄",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2520",
+          "name": "冠德",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "9933",
+          "name": "中鼎",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "9945",
+          "name": "潤泰新",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "1101",
+          "name": "台泥",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "1102",
+          "name": "亞泥",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "1216",
+          "name": "統一",
+          "point": "內文未提及",
+          "status": "逼近新高",
+          "dist": -6.6
+        },
+        {
+          "symbol": "1301",
+          "name": "台塑",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "1303",
+          "name": "南亞",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "1326",
+          "name": "化學",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "6505",
+          "name": "台塑化",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2002",
+          "name": "中鋼",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2105",
+          "name": "正新",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2106",
+          "name": "建大",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2881",
+          "name": "富邦金",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2882",
+          "name": "國泰金",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2891",
+          "name": "中信金",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2886",
+          "name": "兆豐金",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2884",
+          "name": "玉山金",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2892",
+          "name": "第一金",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2883",
+          "name": "開發金",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2885",
+          "name": "元大金",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2887",
+          "name": "台新金",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2888",
+          "name": "新光金",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2890",
+          "name": "永豐金",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "5880",
+          "name": "合庫金",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2834",
+          "name": "臺企銀",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "5876",
+          "name": "上海商銀",
+          "point": "內文未提及",
+          "status": "高檔修正",
+          "dist": -13.1
+        },
+        {
+          "symbol": "2801",
+          "name": "彰銀",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "2809",
+          "name": "京城銀",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "5871",
+          "name": "中租-KY",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "9941",
+          "name": "裕融",
+          "point": "內文未提及"
+        },
+        {
+          "symbol": "5832",
+          "name": "捷融",
+          "point": "內文未提及"
         }
       ],
-      "background": "聲學族群受惠新應用與AI智慧音箱需求，積極拓展車用與多元產品線，營運展望審慎正向。",
+      "background": "聲學族群積極拓展車用音響、AI智慧音箱與非聲學應用，擺脫單一消費性電子依賴，營運朝多元化與車規認證發展。",
       "themeTags": [
         "需求驅動",
         "循環位置"
