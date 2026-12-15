@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-15T10:44:13.514Z",
+  "updatedAt": "2026-12-15T22:21:00.223Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQWUt3bEhzTldVdWVQdHdZeklqeEhmdGRuRlNyRDhNeGFaX1NuLXZRQTFBLWJqRHdGUVoxSkdpMzVLS0FIYnVjdkZFTzlKS0E1Zkt5Zl9IalIyVV9ZWnN3akVFUVROSWJ1dlVGRE1QdkNhYWNwbFYyOVEwRU9xWTNEYzZacUtoMTdv",
@@ -132,11 +132,11 @@
           "pct": 9.9,
           "luw": 5,
           "luwd": [
+            "12/15",
             "12/14",
             "12/11",
             "12/10",
-            "12/9",
-            "12/8"
+            "12/9"
           ]
         },
         {
@@ -156,11 +156,11 @@
           "pct": 9.8,
           "luw": 5,
           "luwd": [
+            "12/15",
             "12/14",
             "12/11",
             "12/10",
-            "12/9",
-            "12/8"
+            "12/9"
           ]
         },
         {
@@ -180,8 +180,9 @@
           "dist": -11.3,
           "limitUp": true,
           "pct": 10,
-          "luw": 1,
+          "luw": 2,
           "luwd": [
+            "12/15",
             "12/14"
           ]
         },
@@ -300,21 +301,13 @@
           "symbol": "1476",
           "name": "儒鴻",
           "point": "受惠低油價運輸成本下降",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "12/8"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "1477",
           "name": "聚陽",
           "point": "受惠低油價運輸成本下降",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "12/8"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "9904",
