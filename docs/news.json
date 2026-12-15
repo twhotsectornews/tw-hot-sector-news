@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-15T13:08:55.575+08:00",
-  "generatedAt": "2026-12-15T05:08:55.575Z",
+  "asOf": "2026-12-15T14:03:05.097+08:00",
+  "generatedAt": "2026-12-15T06:03:05.097Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -242,7 +242,8 @@
       "mentions": 2,
       "status": "創新高",
       "dist": 0,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 5,
       "luwd": [
         "12/14",
@@ -261,7 +262,8 @@
         "12/14"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 10,
       "luw": 5,
       "luwd": [
         "12/14",
@@ -282,7 +284,8 @@
       "mentions": 2,
       "status": "創新高",
       "dist": -0.1,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 5,
       "luwd": [
         "12/14",
@@ -301,7 +304,8 @@
         "12/14"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 10,
       "luw": 5,
       "luwd": [
         "12/14",
@@ -513,7 +517,8 @@
           "symbol": "2630",
           "name": "亞航",
           "point": "領軍工五強將亮紅燈",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "8033",
@@ -550,7 +555,8 @@
           "symbol": "3149",
           "name": "正達",
           "point": "搶先攻上漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 1,
           "luwd": [
             "12/14"
@@ -560,7 +566,8 @@
           "symbol": "6231",
           "name": "系微",
           "point": "搶先攻上漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/14",
@@ -688,8 +695,7 @@
           "symbol": "6751",
           "name": "智聯服務",
           "point": "跟進亮燈漲停",
-          "limitUp": true,
-          "pct": 9.9
+          "limitUp": false
         },
         {
           "symbol": "7767",
@@ -697,7 +703,8 @@
           "point": "跟進亮燈漲停",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/14",
@@ -730,7 +737,8 @@
           "symbol": "6752",
           "name": "叡揚",
           "point": "穩步走高約3%",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/14",
@@ -746,7 +754,8 @@
           "point": "穩步走高約3%",
           "status": "創新高",
           "dist": -0.1,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/14",
@@ -766,7 +775,8 @@
           "symbol": "6938",
           "name": "藍新資訊",
           "point": "同步走弱",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/14",

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-15T05:08:55.572Z",
+  "updatedAt": "2026-12-15T06:03:05.094Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQYS1fY29lVXdHbHRlSkRrTjBuWk5HSmZEZWljUjQ5TksxdUtaVDZiY1VKbjBWSFppZG1XM2pRbmZvcGE0RkRUUzJRV0VzN0FfMGQ0RzZNaWxHWFhnamljNXhmZ2pPTUNXRFlVTXY2enVJLVVRRzh3cjBYWkx1Y2hPcTBOWHRWY3pL",
@@ -13,25 +13,30 @@
         {
           "symbol": "2439",
           "name": "美律",
-          "point": "前11月營收年增"
+          "point": "第四季旺季營收創佳績"
         },
         {
-          "symbol": "3630",
-          "name": "新普",
-          "point": "非聲學新專案量產"
+          "symbol": "4938",
+          "name": "安普新",
+          "point": "非聲學產品為成長動能"
         },
         {
-          "symbol": "4915",
-          "name": "致伸",
-          "point": "車用音響市場發展"
+          "symbol": "2436",
+          "name": "偉詮電",
+          "point": "（內文未點名或為美隆電誤植，略）"
         },
         {
-          "symbol": "5285",
-          "name": "界霖",
-          "point": "越南廠預計完工"
+          "symbol": "6531",
+          "name": "愛普*",
+          "point": "（內文未點名或略）"
+        },
+        {
+          "symbol": "2488",
+          "name": "漢平",
+          "point": "（內文未點名或略）"
         }
       ],
-      "background": "聲學族群受惠於新產品與新產能雙重挹注，積極拓展車用音響、AI智慧音箱等新應用領域，營運審慎正向。",
+      "background": "聲學族群受惠新應用與AI智慧音箱需求，積極拓展車用與多元產品線，營運展望審慎正向。",
       "themeTags": [
         "需求驅動",
         "循環位置"
