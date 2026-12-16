@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-16T13:06:56.482+08:00",
-  "generatedAt": "2026-12-16T05:06:56.482Z",
+  "asOf": "2026-12-16T14:02:41.278+08:00",
+  "generatedAt": "2026-12-16T06:02:41.278Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -76,7 +76,8 @@
         "12/11"
       ],
       "mentions": 4,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 9.9
     },
     {
       "symbol": "2313",
@@ -128,7 +129,8 @@
       "mentions": 4,
       "status": "創新高",
       "dist": 1,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 2,
       "luwd": [
         "12/15",
@@ -322,8 +324,7 @@
         "12/14"
       ],
       "mentions": 3,
-      "limitUp": true,
-      "pct": 9.9,
+      "limitUp": false,
       "luw": 5,
       "luwd": [
         "12/15",
@@ -456,25 +457,29 @@
           "symbol": "7717",
           "name": "萊德光電-KY",
           "point": "月噴3成、強鎖紅燈",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 10
         },
         {
           "symbol": "6285",
           "name": "啟碁",
           "point": "強勢亮燈漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "2409",
           "name": "友達",
           "point": "盤中鎖燈漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.8
         },
         {
           "symbol": "6672",
           "name": "騰輝電子-KY",
           "point": "強拉漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "3481",
@@ -586,7 +591,8 @@
           "symbol": "6213",
           "name": "聯茂",
           "point": "盤中跌深搶反彈",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "5340",
@@ -641,7 +647,8 @@
           "point": "逆風亮燈漲停",
           "status": "創新高",
           "dist": 1,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 2,
           "luwd": [
             "12/15",
@@ -652,7 +659,8 @@
           "symbol": "6614",
           "name": "資拓宏宇",
           "point": "強勢亮燈攻頂",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 3,
           "luwd": [
             "12/15",
@@ -664,8 +672,7 @@
           "symbol": "6697",
           "name": "東捷資訊",
           "point": "隨資安題材亮燈漲停",
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 5,
           "luwd": [
             "12/15",
@@ -828,7 +835,8 @@
           "symbol": "3661",
           "name": "世芯-KY",
           "point": "失守四千元整數關卡",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "6223",
@@ -870,7 +878,8 @@
           "symbol": "7769",
           "name": "鴻勁",
           "point": "跌幅超過9%",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "3491",
@@ -981,7 +990,8 @@
           "symbol": "6231",
           "name": "系微",
           "point": "卡位無人機供應鏈",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.8
         },
         {
           "symbol": "4583",
@@ -1061,7 +1071,8 @@
           "symbol": "6669",
           "name": "緯穎",
           "point": "參與AI伺服器系統整合",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "2359",
