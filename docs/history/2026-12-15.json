@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-16T06:02:41.275Z",
+  "updatedAt": "2026-12-16T09:41:44.759Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQelNCWHlTUV9CcXFuaWtBa2VBRHZma0x2X2lDd3cxSXpHN0RESG5RNjNZaFc0Tnd1eDF5MlVZQjdoX2pIc3AydEk3cUNWOTBJaVNkY2VrMTdMY2Jkc1A2dV9NWC1DWW53SU9xU0pPM3VGeFVhVWVoekFEZWJNMHRrNFF1OVFKR0E5",
@@ -125,15 +125,7 @@
           "name": "中光電",
           "point": "軍工股全奮起",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/15",
-            "12/14",
-            "12/11",
-            "12/10",
-            "12/9"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "2634",
@@ -152,15 +144,7 @@
           "name": "世紀民生",
           "point": "搶先攻上漲停",
           "limitUp": true,
-          "pct": 9.8,
-          "luw": 5,
-          "luwd": [
-            "12/15",
-            "12/14",
-            "12/11",
-            "12/10",
-            "12/9"
-          ]
+          "pct": 9.8
         },
         {
           "symbol": "3149",
@@ -178,7 +162,15 @@
           "symbol": "6231",
           "name": "系微",
           "point": "搶先攻上漲停",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10",
+            "12/9"
+          ]
         }
       ],
       "background": "國防部釋出近322億元無人機大單，明定採非紅供應鏈，激勵國內軍工概念股全面備戰與上攻。",
@@ -300,15 +292,7 @@
           "name": "智聯服務",
           "point": "跟進亮燈漲停",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/15",
-            "12/14",
-            "12/11",
-            "12/10",
-            "12/9"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "7767",
