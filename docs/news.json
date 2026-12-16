@@ -1,11 +1,44 @@
 {
-  "asOf": "2026-12-16T11:20:38.640+08:00",
-  "generatedAt": "2026-12-16T03:20:38.640Z",
+  "asOf": "2026-12-16T12:08:17.911+08:00",
+  "generatedAt": "2026-12-16T04:08:17.911Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
   "aiSource": "gemini",
   "hot7": [
+    {
+      "symbol": "4958",
+      "name": "臻鼎-KY",
+      "days": 4,
+      "dates": [
+        "12/16",
+        "12/15",
+        "12/14",
+        "12/11"
+      ],
+      "mentions": 5,
+      "limitUp": false
+    },
+    {
+      "symbol": "7765",
+      "name": "中華資安",
+      "days": 4,
+      "dates": [
+        "12/16",
+        "12/15",
+        "12/14",
+        "12/11"
+      ],
+      "mentions": 5,
+      "status": "逼近新高",
+      "dist": -5.3,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/14",
+        "12/10"
+      ]
+    },
     {
       "symbol": "2330",
       "name": "台積電",
@@ -20,34 +53,162 @@
       "limitUp": false
     },
     {
-      "symbol": "7765",
-      "name": "中華資安",
-      "days": 3,
+      "symbol": "1815",
+      "name": "富喬",
+      "days": 4,
       "dates": [
+        "12/16",
+        "12/15",
+        "12/14",
+        "12/10"
+      ],
+      "mentions": 4,
+      "limitUp": false
+    },
+    {
+      "symbol": "6213",
+      "name": "聯茂",
+      "days": 4,
+      "dates": [
+        "12/16",
         "12/15",
         "12/14",
         "12/11"
       ],
       "mentions": 4,
+      "limitUp": false
+    },
+    {
+      "symbol": "2313",
+      "name": "華通",
+      "days": 3,
+      "dates": [
+        "12/16",
+        "12/15",
+        "12/14"
+      ],
+      "mentions": 5,
+      "limitUp": false
+    },
+    {
+      "symbol": "2412",
+      "name": "中華電",
+      "days": 3,
+      "dates": [
+        "12/16",
+        "12/15",
+        "12/11"
+      ],
+      "mentions": 5,
       "status": "逼近新高",
-      "dist": -6.4,
+      "dist": -0.9,
+      "limitUp": false
+    },
+    {
+      "symbol": "6274",
+      "name": "台燿",
+      "days": 3,
+      "dates": [
+        "12/16",
+        "12/15",
+        "12/14"
+      ],
+      "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "5340",
+      "name": "建榮",
+      "days": 3,
+      "dates": [
+        "12/16",
+        "12/14",
+        "12/10"
+      ],
+      "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "2471",
+      "name": "資通",
+      "days": 3,
+      "dates": [
+        "12/16",
+        "12/15",
+        "12/14"
+      ],
+      "mentions": 3,
+      "status": "創新高",
+      "dist": 1,
       "limitUp": false,
       "luw": 2,
       "luwd": [
-        "12/14",
-        "12/10"
+        "12/15",
+        "12/14"
       ]
     },
     {
-      "symbol": "4958",
-      "name": "臻鼎-KY",
+      "symbol": "7767",
+      "name": "仁大資訊",
       "days": 3,
       "dates": [
+        "12/16",
         "12/15",
+        "12/14"
+      ],
+      "mentions": 3,
+      "status": "創新高",
+      "dist": 0.1,
+      "limitUp": false,
+      "luw": 5,
+      "luwd": [
+        "12/15",
+        "12/14",
+        "12/11",
+        "12/10",
+        "12/9"
+      ]
+    },
+    {
+      "symbol": "8272",
+      "name": "全景軟體",
+      "days": 3,
+      "dates": [
+        "12/16",
         "12/14",
         "12/11"
       ],
-      "mentions": 4,
+      "mentions": 3,
+      "status": "逼近新高",
+      "dist": -3.7,
+      "limitUp": false
+    },
+    {
+      "symbol": "6590",
+      "name": "普鴻",
+      "days": 3,
+      "dates": [
+        "12/16",
+        "12/14",
+        "12/11"
+      ],
+      "mentions": 3,
+      "status": "逼近新高",
+      "dist": -2.2,
+      "limitUp": false
+    },
+    {
+      "symbol": "6690",
+      "name": "安碁資訊",
+      "days": 3,
+      "dates": [
+        "12/16",
+        "12/15",
+        "12/14"
+      ],
+      "mentions": 3,
+      "status": "逼近新高",
+      "dist": -7.6,
       "limitUp": false
     },
     {
@@ -93,30 +254,6 @@
       "luwd": [
         "12/10"
       ]
-    },
-    {
-      "symbol": "1815",
-      "name": "富喬",
-      "days": 3,
-      "dates": [
-        "12/15",
-        "12/14",
-        "12/10"
-      ],
-      "mentions": 3,
-      "limitUp": false
-    },
-    {
-      "symbol": "6213",
-      "name": "聯茂",
-      "days": 3,
-      "dates": [
-        "12/15",
-        "12/14",
-        "12/11"
-      ],
-      "mentions": 3,
-      "limitUp": false
     },
     {
       "symbol": "3037",
@@ -176,28 +313,102 @@
       ]
     },
     {
-      "symbol": "2412",
-      "name": "中華電",
+      "symbol": "5314",
+      "name": "世紀*",
       "days": 2,
       "dates": [
-        "12/15",
-        "12/11"
+        "12/16",
+        "12/15"
       ],
-      "mentions": 4,
-      "status": "創新高",
-      "dist": -0.3,
+      "mentions": 3,
+      "limitUp": false,
+      "luw": 5,
+      "luwd": [
+        "12/15",
+        "12/14",
+        "12/11",
+        "12/10",
+        "12/9"
+      ]
+    },
+    {
+      "symbol": "3718",
+      "name": "中光電投控",
+      "days": 2,
+      "dates": [
+        "12/16",
+        "12/15"
+      ],
+      "mentions": 3,
+      "limitUp": false,
+      "luw": 5,
+      "luwd": [
+        "12/15",
+        "12/14",
+        "12/11",
+        "12/10",
+        "12/9"
+      ]
+    },
+    {
+      "symbol": "2630",
+      "name": "亞航",
+      "days": 2,
+      "dates": [
+        "12/16",
+        "12/15"
+      ],
+      "mentions": 3,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/15"
+      ]
+    },
+    {
+      "symbol": "2368",
+      "name": "金像電",
+      "days": 2,
+      "dates": [
+        "12/16",
+        "12/10"
+      ],
+      "mentions": 2,
       "limitUp": false
     },
     {
-      "symbol": "2313",
-      "name": "華通",
+      "symbol": "6697",
+      "name": "東捷資訊",
       "days": 2,
       "dates": [
-        "12/15",
+        "12/16",
         "12/14"
       ],
-      "mentions": 4,
-      "limitUp": false
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 5,
+      "luwd": [
+        "12/15",
+        "12/14",
+        "12/11",
+        "12/10",
+        "12/9"
+      ]
+    },
+    {
+      "symbol": "8033",
+      "name": "雷虎",
+      "days": 2,
+      "dates": [
+        "12/16",
+        "12/15"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/15"
+      ]
     },
     {
       "symbol": "3665",
@@ -222,25 +433,6 @@
       "limitUp": false
     },
     {
-      "symbol": "3718",
-      "name": "中光電",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/15"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 5,
-      "luwd": [
-        "12/15",
-        "12/14",
-        "12/11",
-        "12/10",
-        "12/9"
-      ]
-    },
-    {
       "symbol": "2634",
       "name": "漢翔",
       "days": 2,
@@ -250,177 +442,286 @@
       ],
       "mentions": 2,
       "limitUp": false
-    },
-    {
-      "symbol": "2630",
-      "name": "亞航",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/15"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "12/15"
-      ]
-    },
-    {
-      "symbol": "1536",
-      "name": "和大",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/15"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "5314",
-      "name": "世紀*",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/15"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 5,
-      "luwd": [
-        "12/15",
-        "12/14",
-        "12/11",
-        "12/10",
-        "12/9"
-      ]
-    },
-    {
-      "symbol": "3149",
-      "name": "正達",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/15"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 2,
-      "luwd": [
-        "12/15",
-        "12/14"
-      ]
-    },
-    {
-      "symbol": "6231",
-      "name": "系微",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/15"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "2317",
-      "name": "鴻海",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/11"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "2382",
-      "name": "廣達",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/11"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "6770",
-      "name": "力積電",
-      "days": 2,
-      "dates": [
-        "12/15",
-        "12/10"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "1303",
-      "name": "南亞",
-      "days": 2,
-      "dates": [
-        "12/15",
-        "12/14"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "6274",
-      "name": "台燿",
-      "days": 2,
-      "dates": [
-        "12/15",
-        "12/14"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "2471",
-      "name": "資通",
-      "days": 2,
-      "dates": [
-        "12/15",
-        "12/14"
-      ],
-      "mentions": 2,
-      "status": "逼近新高",
-      "dist": -2.5,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 2,
-      "luwd": [
-        "12/15",
-        "12/14"
-      ]
-    },
-    {
-      "symbol": "7767",
-      "name": "仁大資訊",
-      "days": 2,
-      "dates": [
-        "12/15",
-        "12/14"
-      ],
-      "mentions": 2,
-      "status": "創新高",
-      "dist": 0,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 5,
-      "luwd": [
-        "12/15",
-        "12/14",
-        "12/11",
-        "12/10",
-        "12/9"
-      ]
     }
   ],
   "news": [
+    {
+      "gid": "CBMikgFBVV95cUxPaWE3dzVzN2JvRUdPd01WaDM0VTNVLVJzdXFROUF2QmdzZDh4VndiWnpfVXhRY2RvUXROeWQ2N3lPLWhZelRCVWRITVVSdk1BN21zYXdUTDJLYjlPSFpkOFByS0Q2MnJUZkxLSW5sSmJKVGZpdjdrQXZZUnBvRDVQTF9fUHlOeWN4OVFqMXlvRkpjQQ",
+      "tkey": "熱門族群PCB上演破底翻華通、金居等跌深股由黑轉紅",
+      "title": "《熱門族群》PCB上演破底翻 華通、金居等跌深股由黑轉紅 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?sn=6393328001&pu=News_0002_3",
+      "source": "富聯網",
+      "pubDate": "Wed, 16 Dec 2026 03:52:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2313",
+          "name": "華通",
+          "point": "跌深反彈翻紅",
+          "limitUp": false
+        },
+        {
+          "symbol": "2368",
+          "name": "金像電",
+          "point": "盤中股價創新低後反彈",
+          "limitUp": false
+        },
+        {
+          "symbol": "8358",
+          "name": "金居",
+          "point": "由黑轉紅止跌",
+          "limitUp": false
+        },
+        {
+          "symbol": "8021",
+          "name": "尖點",
+          "point": "跌深後買盤進場反彈",
+          "limitUp": false
+        },
+        {
+          "symbol": "1815",
+          "name": "富喬",
+          "point": "盤中翻紅止跌",
+          "limitUp": false
+        },
+        {
+          "symbol": "6274",
+          "name": "台燿",
+          "point": "盤中跌深搶反彈翻紅",
+          "limitUp": false
+        },
+        {
+          "symbol": "4927",
+          "name": "泰鼎-KY",
+          "point": "早盤跌停後反彈",
+          "limitUp": false
+        },
+        {
+          "symbol": "8155",
+          "name": "博智",
+          "point": "早盤亮燈跌停",
+          "limitUp": false
+        },
+        {
+          "symbol": "6213",
+          "name": "聯茂",
+          "point": "盤中跌深搶反彈",
+          "limitUp": false
+        },
+        {
+          "symbol": "5340",
+          "name": "建榮",
+          "point": "早盤跌停後止跌",
+          "limitUp": false
+        },
+        {
+          "symbol": "8039",
+          "name": "台虹",
+          "point": "早盤跌停後跟隨反彈",
+          "limitUp": false
+        },
+        {
+          "symbol": "4958",
+          "name": "臻鼎-KY",
+          "point": "盤中重挫後反彈",
+          "limitUp": false
+        }
+      ],
+      "background": "AI基礎建設與高階伺服器PCB、載板及低軌衛星需求持續看好，美系CSP廠及輝達推動去中化紅利，帶動台廠搶反彈。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠",
+        "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxOQjhRYmVzWnlOWFlZQVBHWmVuYzZDTmk2M0R0WlZfaTRnTVMxT2EtQWhadE0zU1AzUVNGUFhrQXJBV21idTNIbGd5Szl2OUhpVmxmQjdjRER4OTVUQjBhczd5eDFOVDhDVUM1Y3h4ZjlZdlo0Mk9RNXFNbnNTTW5rWkRRUHZxZXlz",
+      "tkey": "熱門族群黑暗中明燈！資安就是狂3檔飆天價中華資安月噴6成",
+      "title": "《熱門族群》黑暗中明燈！資安就是狂 3檔飆天價 中華資安月噴6成 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6393306001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Wed, 16 Dec 2026 03:30:00 GMT",
+      "stocks": [
+        {
+          "symbol": "7765",
+          "name": "中華資安",
+          "point": "亮燈攻頂改寫歷史高",
+          "status": "逼近新高",
+          "dist": -5.3,
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/14",
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "2471",
+          "name": "資通",
+          "point": "逆風亮燈漲停",
+          "status": "創新高",
+          "dist": 1,
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/15",
+            "12/14"
+          ]
+        },
+        {
+          "symbol": "6614",
+          "name": "資拓宏宇",
+          "point": "強勢亮燈攻頂",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 3,
+          "luwd": [
+            "12/15",
+            "12/14",
+            "12/11"
+          ]
+        },
+        {
+          "symbol": "6697",
+          "name": "東捷資訊",
+          "point": "隨資安題材亮燈漲停",
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10",
+            "12/9"
+          ]
+        },
+        {
+          "symbol": "7767",
+          "name": "仁大資訊",
+          "point": "同步改寫歷史高",
+          "status": "創新高",
+          "dist": 0.1,
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10",
+            "12/9"
+          ]
+        },
+        {
+          "symbol": "8272",
+          "name": "全景軟體",
+          "point": "亮燈攻頂強勢表現",
+          "status": "逼近新高",
+          "dist": -3.7,
+          "limitUp": false
+        },
+        {
+          "symbol": "6590",
+          "name": "普鴻",
+          "point": "受惠資安需求漲停",
+          "status": "逼近新高",
+          "dist": -2.2,
+          "limitUp": false
+        },
+        {
+          "symbol": "6690",
+          "name": "安碁資訊",
+          "point": "解禁出關改寫歷史高",
+          "status": "逼近新高",
+          "dist": -7.6,
+          "limitUp": false
+        },
+        {
+          "symbol": "2412",
+          "name": "中華電",
+          "point": "母以子貴創新高",
+          "status": "逼近新高",
+          "dist": -0.9,
+          "limitUp": false
+        }
+      ],
+      "background": "美國國家安全局推動後量子密碼(PQC)，加上AI技術降低網路攻擊門檻，推升全球關鍵基礎設施的資安防護需求。",
+      "themeTags": [
+        "需求驅動",
+        "政策關稅"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxOVUtuZjNXSkFNYkF6SGtRdHVmNVN0aFoteG1UMHNycEVaU21SUzQ0ejl1ZVotNEo1ZHctN3BkQ1BxazFJTDd3UmhpMXZJU3BEc2RpTkU5a0oxajVBVkxzdlF6NW96cHU1M0Y4ZEJSOWo1MnIyVzEtNEkwdm9mWHlIb3dKRUxFM2pp",
+      "tkey": "熱門族群國防部標案帶動避險資金追搶無人機升空後遇亂流",
+      "title": "《熱門族群》國防部標案帶動避險資金追搶 無人機升空後遇亂流 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6393272001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Wed, 16 Dec 2026 03:05:00 GMT",
+      "stocks": [
+        {
+          "symbol": "5314",
+          "name": "世紀*",
+          "point": "取得訂單後漲勢收斂",
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10",
+            "12/9"
+          ]
+        },
+        {
+          "symbol": "8033",
+          "name": "雷虎",
+          "point": "避險資金敲進開高",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/15"
+          ]
+        },
+        {
+          "symbol": "3718",
+          "name": "中光電投控",
+          "point": "受惠無人機標案題材",
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10",
+            "12/9"
+          ]
+        },
+        {
+          "symbol": "2630",
+          "name": "亞航",
+          "point": "急拉漲停後翻黑震盪",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/15"
+          ]
+        },
+        {
+          "symbol": "6753",
+          "name": "龍德造船",
+          "point": "隨軍工題材創新高後收斂",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/10"
+          ]
+        }
+      ],
+      "background": "國防部釋出大規模無人機採購標案與追加預算，避險資金轉進軍工族群，推動產業由政策題材轉向實質訂單。",
+      "themeTags": [
+        "需求驅動",
+        "政策關稅"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxPX2RrSnUyaGdSRjhuODJEdVdlbXBLbWVldGZKdUcxMFpuN0hJWXhtcWV5dFU1WHZLaVNRd3FIVXBIYXAwUW1vZDRKUzRVUXlVQ09HaHcyZ1pETHIwTmk3c3FKS2swQjk4QkszMTZIaV96MVkweUlJRm1jYU5KdHIwanpqWVMtd2U1",
       "tkey": "熱門族群千金股崩跌潮！信驊失守萬元成員剩30檔",
