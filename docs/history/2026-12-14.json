@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-16T04:56:16.520Z",
+  "updatedAt": "2026-12-16T05:06:56.479Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQWUt3bEhzTldVdWVQdHdZeklqeEhmdGRuRlNyRDhNeGFaX1NuLXZRQTFBLWJqRHdGUVoxSkdpMzVLS0FIYnVjdkZFTzlKS0E1Zkt5Zl9IalIyVV9ZWnN3akVFUVROSWJ1dlVGRE1QdkNhYWNwbFYyOVEwRU9xWTNEYzZacUtoMTdv",
@@ -13,12 +13,12 @@
         {
           "symbol": "3376",
           "name": "新日興",
-          "point": "雙吃供應鏈"
+          "point": "雙吃供應鏈成員"
         },
         {
           "symbol": "2313",
           "name": "華通",
-          "point": "跌停鎖死"
+          "point": "雙吃供應鏈成員"
         },
         {
           "symbol": "3105",
@@ -38,25 +38,25 @@
         {
           "symbol": "3042",
           "name": "晶技",
-          "point": "雙吃供應鏈"
+          "point": "雙吃供應鏈成員"
         },
         {
           "symbol": "2327",
           "name": "國巨",
-          "point": "雙吃供應鏈"
+          "point": "雙吃供應鏈成員"
         },
         {
           "symbol": "6239",
           "name": "力成",
-          "point": "雙吃供應鏈"
+          "point": "雙吃供應鏈成員"
         },
         {
           "symbol": "8150",
           "name": "南茂",
-          "point": "雙吃供應鏈"
+          "point": "雙吃供應鏈成員"
         }
       ],
-      "background": "三星與蘋果兩大國際品牌預計推出新機搶市，國際大廠備貨需求帶動相關供應鏈營運商機。",
+      "background": "三星與蘋果預計明年初接連發布旗艦新機，相關台系供應鏈迎來備貨商機，但受大盤走勢及記憶體變數影響表現分化。",
       "themeTags": [
         "需求驅動",
         "國際大廠"
@@ -73,7 +73,7 @@
         {
           "symbol": "8298",
           "name": "威睿",
-          "point": "興櫃大漲逾25%"
+          "point": "一度大漲逾25%"
         },
         {
           "symbol": "6752",
@@ -90,7 +90,7 @@
           "name": "中華資安",
           "point": "亮燈漲停",
           "status": "逼近新高",
-          "dist": -6.7,
+          "dist": -6.6,
           "luw": 2,
           "luwd": [
             "12/14",
@@ -102,14 +102,14 @@
           "name": "全景軟體",
           "point": "亮燈漲停",
           "status": "逼近新高",
-          "dist": -5.4
+          "dist": -6.1
         },
         {
           "symbol": "7767",
           "name": "仁大資訊",
           "point": "亮燈漲停",
           "status": "創新高",
-          "dist": 0,
+          "dist": 0.1,
           "luw": 5,
           "luwd": [
             "12/15",
@@ -124,7 +124,7 @@
           "name": "立端",
           "point": "亮燈漲停",
           "status": "逼近新高",
-          "dist": -6.7
+          "dist": -6
         },
         {
           "symbol": "6697",
@@ -144,14 +144,14 @@
           "name": "普鴻",
           "point": "亮燈漲停",
           "status": "逼近新高",
-          "dist": -9.7
+          "dist": -6.7
         },
         {
           "symbol": "2471",
           "name": "資通",
           "point": "亮燈漲停",
           "status": "創新高",
-          "dist": 0,
+          "dist": 1,
           "luw": 2,
           "luwd": [
             "12/15",
@@ -166,7 +166,7 @@
           "dist": -10
         }
       ],
-      "background": "AI快速發展導致網路攻擊手法日益複雜，微軟等大廠示警安全防禦需求升溫，企業資安預算持續擴大。",
+      "background": "AI技術快速發展推升網路攻擊風險，企業與政府對資安防禦需求急速升溫，資金積極進駐帶動族群走強。",
       "themeTags": [
         "需求驅動",
         "國際大廠"
@@ -292,19 +292,17 @@
         {
           "symbol": "2313",
           "name": "華通",
-          "point": "盤中打至跌停"
+          "point": "盤中跌停作收"
         },
         {
           "symbol": "4958",
           "name": "臻鼎-KY",
-          "point": "股價同步重挫"
+          "point": "股價重挫收低"
         }
       ],
-      "background": "AI伺服器與高速運算推升光模塊mSAP需求，國際大廠訂單長期看好，高階產能供不應求。",
+      "background": "市場傳聞光模組PCB價格下滑引發恐慌，但台廠強調高階mSAP需求強勁且供不應求，無降價情事。",
       "themeTags": [
-        "需求驅動",
-        "國際大廠",
-        "循環位置"
+        "需求驅動"
       ]
     },
     {
