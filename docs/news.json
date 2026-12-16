@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-16T12:19:25.949+08:00",
-  "generatedAt": "2026-12-16T04:19:25.949Z",
+  "asOf": "2026-12-16T12:56:16.522+08:00",
+  "generatedAt": "2026-12-16T04:56:16.522Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -40,6 +40,19 @@
       ]
     },
     {
+      "symbol": "2330",
+      "name": "台積電",
+      "days": 4,
+      "dates": [
+        "12/16",
+        "12/14",
+        "12/11",
+        "12/10"
+      ],
+      "mentions": 5,
+      "limitUp": false
+    },
+    {
       "symbol": "1815",
       "name": "富喬",
       "days": 4,
@@ -63,7 +76,8 @@
         "12/11"
       ],
       "mentions": 4,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 9.9
     },
     {
       "symbol": "2313",
@@ -74,7 +88,7 @@
         "12/15",
         "12/14"
       ],
-      "mentions": 5,
+      "mentions": 7,
       "limitUp": false
     },
     {
@@ -89,6 +103,18 @@
       "mentions": 5,
       "status": "逼近新高",
       "dist": -0.9,
+      "limitUp": false
+    },
+    {
+      "symbol": "2383",
+      "name": "台光電",
+      "days": 3,
+      "dates": [
+        "12/16",
+        "12/15",
+        "12/14"
+      ],
+      "mentions": 4,
       "limitUp": false
     },
     {
@@ -122,8 +148,7 @@
       "mentions": 4,
       "status": "創新高",
       "dist": 0.1,
-      "limitUp": true,
-      "pct": 9.9,
+      "limitUp": false,
       "luw": 5,
       "luwd": [
         "12/15",
@@ -176,18 +201,6 @@
       "limitUp": false
     },
     {
-      "symbol": "2330",
-      "name": "台積電",
-      "days": 3,
-      "dates": [
-        "12/16",
-        "12/11",
-        "12/10"
-      ],
-      "mentions": 4,
-      "limitUp": false
-    },
-    {
       "symbol": "6274",
       "name": "台燿",
       "days": 3,
@@ -226,18 +239,6 @@
       "luwd": [
         "12/10"
       ]
-    },
-    {
-      "symbol": "2383",
-      "name": "台達電",
-      "days": 3,
-      "dates": [
-        "12/16",
-        "12/15",
-        "12/14"
-      ],
-      "mentions": 3,
-      "limitUp": false
     },
     {
       "symbol": "1802",
@@ -417,7 +418,18 @@
       ],
       "mentions": 3,
       "status": "逼近新高",
-      "dist": -5.6
+      "dist": -6.7
+    },
+    {
+      "symbol": "3105",
+      "name": "穩懋",
+      "days": 2,
+      "dates": [
+        "12/16",
+        "12/14"
+      ],
+      "mentions": 2,
+      "limitUp": false
     },
     {
       "symbol": "2368",
@@ -429,24 +441,91 @@
       ],
       "mentions": 2,
       "limitUp": false
-    },
-    {
-      "symbol": "8033",
-      "name": "雷虎",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/15"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "12/15"
-      ]
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxQekJ6XzBmay1yY2RmRC1ZeDcwUFVKSExLc1YwOWFZNnlCU3ZQUm1DTkFkQUgxZlNOdGNJMi1oRlBQSEJfMERaSEM4ak91T1pGQWlYN3FjU2xobEN2OHZUTG1HY2J1cjhET0c3ZjVnY2JrZFVXTl9UT0RCUXVzZ2ctV0sxWVRzeDFo",
+      "tkey": "熱門族群低軌衛星紅通通！華通回神、友達鎖燈、萊德月噴3成",
+      "title": "《熱門族群》低軌衛星紅通通！華通回神、友達鎖燈、萊德月噴3成 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6393358001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Wed, 16 Dec 2026 04:15:00 GMT",
+      "stocks": [
+        {
+          "symbol": "7717",
+          "name": "萊德光電-KY",
+          "point": "月噴3成、強鎖紅燈",
+          "limitUp": false
+        },
+        {
+          "symbol": "6285",
+          "name": "啟碁",
+          "point": "強勢亮燈漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "2409",
+          "name": "友達",
+          "point": "盤中鎖燈漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "6672",
+          "name": "騰輝電子-KY",
+          "point": "強拉漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "3481",
+          "name": "群創",
+          "point": "跟進走強",
+          "limitUp": false
+        },
+        {
+          "symbol": "3491",
+          "name": "昇達科",
+          "point": "殺跌停後反彈",
+          "limitUp": false
+        },
+        {
+          "symbol": "3105",
+          "name": "穩懋",
+          "point": "跟進走強",
+          "limitUp": false
+        },
+        {
+          "symbol": "2313",
+          "name": "華通",
+          "point": "低接買盤止跌翻紅",
+          "limitUp": false
+        },
+        {
+          "symbol": "4906",
+          "name": "正文",
+          "point": "跟進走強",
+          "limitUp": false
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "point": "跟進走強",
+          "limitUp": false
+        },
+        {
+          "symbol": "2367",
+          "name": "燿華",
+          "point": "跟進走強",
+          "limitUp": false
+        }
+      ],
+      "background": "SpaceX太空布局與美國鬆綁太空法規監管，帶動低軌衛星需求，國際大廠SpaceX為指標，產業處於應用擴張期。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠",
+        "政策關稅"
+      ]
+    },
     {
       "gid": "CBMikgFBVV95cUxPaWE3dzVzN2JvRUdPd01WaDM0VTNVLVJzdXFROUF2QmdzZDh4VndiWnpfVXhRY2RvUXROeWQ2N3lPLWhZelRCVWRITVVSdk1BN21zYXdUTDJLYjlPSFpkOFByS0Q2MnJUZkxLSW5sSmJKVGZpdjdrQXZZUnBvRDVQTF9fUHlOeWN4OVFqMXlvRkpjQQ",
       "tkey": "熱門族群PCB上演破底翻華通、金居等跌深股由黑轉紅",
@@ -507,7 +586,8 @@
           "symbol": "6213",
           "name": "聯茂",
           "point": "盤中跌深搶反彈",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "5340",
@@ -573,8 +653,7 @@
           "symbol": "6614",
           "name": "資拓宏宇",
           "point": "強勢亮燈攻頂",
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 3,
           "luwd": [
             "12/15",
@@ -603,8 +682,7 @@
           "point": "同步改寫歷史高",
           "status": "創新高",
           "dist": 0.1,
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 5,
           "luwd": [
             "12/15",
@@ -750,8 +828,7 @@
           "symbol": "3661",
           "name": "世芯-KY",
           "point": "失守四千元整數關卡",
-          "limitUp": true,
-          "pct": 9.9
+          "limitUp": false
         },
         {
           "symbol": "6223",

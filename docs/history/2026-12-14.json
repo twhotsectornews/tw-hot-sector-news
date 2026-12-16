@@ -1,16 +1,62 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-16T04:19:25.947Z",
+  "updatedAt": "2026-12-16T04:56:16.520Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQWUt3bEhzTldVdWVQdHdZeklqeEhmdGRuRlNyRDhNeGFaX1NuLXZRQTFBLWJqRHdGUVoxSkdpMzVLS0FIYnVjdkZFTzlKS0E1Zkt5Zl9IalIyVV9ZWnN3akVFUVROSWJ1dlVGRE1QdkNhYWNwbFYyOVEwRU9xWTNEYzZacUtoMTdv",
       "tkey": "熱門族群三星、蘋果決戰2027年首季雙吃供應鏈迎新機商機",
       "title": "《熱門族群》三星、蘋果決戰2027年首季「雙吃供應鏈」迎新機商機 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWUt3bEhzTldVdWVQdHdZeklqeEhmdGRuRlNyRDhNeGFaX1NuLXZRQTFBLWJqRHdGUVoxSkdpMzVLS0FIYnVjdkZFTzlKS0E1Zkt5Zl9IalIyVV9ZWnN3akVFUVROSWJ1dlVGRE1QdkNhYWNwbFYyOVEwRU9xWTNEYzZacUtoMTdv?oc=5",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6391258001&PU=1002",
       "source": "富聯網",
       "pubDate": "Mon, 14 Dec 2026 07:36:00 GMT",
-      "stocks": [],
-      "background": "三星與蘋果等國際大廠積極佈局新機，帶動供應鏈迎來新一波商機與拉貨動能。",
+      "stocks": [
+        {
+          "symbol": "3376",
+          "name": "新日興",
+          "point": "雙吃供應鏈"
+        },
+        {
+          "symbol": "2313",
+          "name": "華通",
+          "point": "跌停鎖死"
+        },
+        {
+          "symbol": "3105",
+          "name": "穩懋",
+          "point": "勉力收紅"
+        },
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "勉力收紅"
+        },
+        {
+          "symbol": "3008",
+          "name": "大立光",
+          "point": "勉力收紅"
+        },
+        {
+          "symbol": "3042",
+          "name": "晶技",
+          "point": "雙吃供應鏈"
+        },
+        {
+          "symbol": "2327",
+          "name": "國巨",
+          "point": "雙吃供應鏈"
+        },
+        {
+          "symbol": "6239",
+          "name": "力成",
+          "point": "雙吃供應鏈"
+        },
+        {
+          "symbol": "8150",
+          "name": "南茂",
+          "point": "雙吃供應鏈"
+        }
+      ],
+      "background": "三星與蘋果兩大國際品牌預計推出新機搶市，國際大廠備貨需求帶動相關供應鏈營運商機。",
       "themeTags": [
         "需求驅動",
         "國際大廠"
@@ -27,24 +73,24 @@
         {
           "symbol": "8298",
           "name": "威睿",
-          "point": "興櫃盤中大漲逾25%"
+          "point": "興櫃大漲逾25%"
         },
         {
           "symbol": "6752",
           "name": "叡揚",
-          "point": "亮燈漲停收尾"
+          "point": "亮燈漲停"
         },
         {
           "symbol": "6938",
           "name": "藍新資訊",
-          "point": "同步亮燈漲停"
+          "point": "亮燈漲停"
         },
         {
           "symbol": "7765",
           "name": "中華資安",
-          "point": "強勢亮燈漲停",
+          "point": "亮燈漲停",
           "status": "逼近新高",
-          "dist": -5.3,
+          "dist": -6.7,
           "luw": 2,
           "luwd": [
             "12/14",
@@ -54,16 +100,16 @@
         {
           "symbol": "8272",
           "name": "全景軟體",
-          "point": "亮燈漲停收市",
+          "point": "亮燈漲停",
           "status": "逼近新高",
-          "dist": -3.7
+          "dist": -5.4
         },
         {
           "symbol": "7767",
           "name": "仁大資訊",
-          "point": "強勢漲停作收",
+          "point": "亮燈漲停",
           "status": "創新高",
-          "dist": 0.1,
+          "dist": 0,
           "luw": 5,
           "luwd": [
             "12/15",
@@ -76,14 +122,14 @@
         {
           "symbol": "6245",
           "name": "立端",
-          "point": "網安硬體亮燈漲停",
+          "point": "亮燈漲停",
           "status": "逼近新高",
-          "dist": -5.6
+          "dist": -6.7
         },
         {
           "symbol": "6697",
           "name": "東捷資訊",
-          "point": "亮燈收尾",
+          "point": "亮燈漲停",
           "luw": 5,
           "luwd": [
             "12/15",
@@ -96,16 +142,16 @@
         {
           "symbol": "6590",
           "name": "普鴻",
-          "point": "漲停作收",
+          "point": "亮燈漲停",
           "status": "逼近新高",
-          "dist": -2.2
+          "dist": -9.7
         },
         {
           "symbol": "2471",
           "name": "資通",
-          "point": "強勢亮燈漲停",
+          "point": "亮燈漲停",
           "status": "創新高",
-          "dist": 1,
+          "dist": 0,
           "luw": 2,
           "luwd": [
             "12/15",
@@ -115,14 +161,15 @@
         {
           "symbol": "6690",
           "name": "安碁資訊",
-          "point": "漲停收尾",
+          "point": "亮燈漲停",
           "status": "逼近新高",
-          "dist": -7.6
+          "dist": -10
         }
       ],
-      "background": "AI技術快速演進推升網路攻擊威脅，企業與政府對資安防禦及漏洞管理需求殷切，帶動資安族群逆勢大漲。",
+      "background": "AI快速發展導致網路攻擊手法日益複雜，微軟等大廠示警安全防禦需求升溫，企業資安預算持續擴大。",
       "themeTags": [
-        "需求驅動"
+        "需求驅動",
+        "國際大廠"
       ]
     },
     {
@@ -245,15 +292,15 @@
         {
           "symbol": "2313",
           "name": "華通",
-          "point": "受謠言影響跌停"
+          "point": "盤中打至跌停"
         },
         {
           "symbol": "4958",
           "name": "臻鼎-KY",
-          "point": "盤中重挫失守300元"
+          "point": "股價同步重挫"
         }
       ],
-      "background": "高階光模塊mSAP需求強勁且產能持續供不應求，業者澄清並無降價情事，中長期展望維持成長。",
+      "background": "AI伺服器與高速運算推升光模塊mSAP需求，國際大廠訂單長期看好，高階產能供不應求。",
       "themeTags": [
         "需求驅動",
         "國際大廠",
@@ -296,107 +343,107 @@
         {
           "symbol": "2610",
           "name": "華航",
-          "point": "油價下跌盤中大漲逾7%"
+          "point": "盤中漲幅逾7%"
         },
         {
           "symbol": "2618",
           "name": "長榮航",
-          "point": "受惠低油價成本降低",
+          "point": "盤中漲幅逾7%",
           "status": "高檔修正",
-          "dist": -12.3
+          "dist": -11
         },
         {
           "symbol": "6757",
           "name": "台灣虎航",
-          "point": "盤中強勢大漲逾7%"
+          "point": "盤中漲幅逾7%"
         },
         {
           "symbol": "2646",
           "name": "星宇航空",
-          "point": "隨航空股同步走揚"
+          "point": "同步走揚"
         },
         {
           "symbol": "2105",
           "name": "正新",
-          "point": "原料成本下降受惠"
+          "point": "低油價受惠股"
         },
         {
           "symbol": "2106",
           "name": "建大",
-          "point": "輪胎成本壓力緩解"
+          "point": "低油價受惠股"
         },
         {
           "symbol": "2101",
           "name": "南港",
-          "point": "低油價帶動毛利回升"
+          "point": "低油價受惠股"
         },
         {
           "symbol": "2102",
           "name": "泰豐",
-          "point": "受惠原物料報價走弱"
+          "point": "低油價受惠股"
         },
         {
           "symbol": "9939",
           "name": "宏全",
-          "point": "包材成本降低受惠"
+          "point": "低油價受惠股"
         },
         {
           "symbol": "1307",
           "name": "三芳",
-          "point": "合成皮成本下滑受惠"
+          "point": "低油價受惠股"
         },
         {
           "symbol": "1476",
           "name": "儒鴻",
-          "point": "紡織製鞋成本減輕"
+          "point": "低油價受惠股"
         },
         {
           "symbol": "1477",
           "name": "聚陽",
-          "point": "低油價衍生獲利空間"
+          "point": "低油價受惠股"
         },
         {
           "symbol": "9904",
           "name": "寶成",
-          "point": "製鞋大廠運輸成本降"
+          "point": "低油價受惠股"
         },
         {
           "symbol": "9910",
           "name": "豐泰",
-          "point": "受惠石化與運輸成本跌"
+          "point": "低油價受惠股"
         },
         {
           "symbol": "2603",
           "name": "長榮",
-          "point": "貨櫃航運燃油支出減",
+          "point": "低油價受惠股",
           "status": "高檔修正",
-          "dist": -12.2
+          "dist": -12
         },
         {
           "symbol": "2609",
           "name": "陽明",
-          "point": "具降低燃料支出空間"
+          "point": "低油價受惠股"
         },
         {
           "symbol": "2615",
           "name": "萬海",
-          "point": "油價走跌受惠股"
+          "point": "低油價受惠股"
         },
         {
           "symbol": "2607",
           "name": "榮運",
-          "point": "物流運輸成本降低"
+          "point": "低油價受惠股"
         },
         {
           "symbol": "2642",
           "name": "宅配通",
-          "point": "油價下跌帶動營運成本改善"
+          "point": "低油價受惠股"
         }
       ],
-      "background": "中東地緣政治風險降溫使國際油價下探，降低航空燃油與石化原料成本，使航空、輪胎及紡織等下游產業迎來成本下降轉機。",
+      "background": "中東地緣政治風險降溫致國際油價走跌，降低航空燃油與石化原料成本，改善相關產業毛利率。",
       "themeTags": [
-        "需求驅動",
-        "政策關稅"
+        "政策關稅",
+        "循環位置"
       ]
     },
     {
