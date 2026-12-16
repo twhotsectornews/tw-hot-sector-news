@@ -1,0 +1,669 @@
+{
+  "date": "2026-12-16",
+  "updatedAt": "2026-12-16T19:25:26.845Z",
+  "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxQekJ6XzBmay1yY2RmRC1ZeDcwUFVKSExLc1YwOWFZNnlCU3ZQUm1DTkFkQUgxZlNOdGNJMi1oRlBQSEJfMERaSEM4ak91T1pGQWlYN3FjU2xobEN2OHZUTG1HY2J1cjhET0c3ZjVnY2JrZFVXTl9UT0RCUXVzZ2ctV0sxWVRzeDFo",
+      "tkey": "熱門族群低軌衛星紅通通！華通回神、友達鎖燈、萊德月噴3成",
+      "title": "《熱門族群》低軌衛星紅通通！華通回神、友達鎖燈、萊德月噴3成 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6393358001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Wed, 16 Dec 2026 04:15:00 GMT",
+      "stocks": [
+        {
+          "symbol": "7717",
+          "name": "萊德光電-KY",
+          "point": "月噴3成、強鎖紅燈",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "6285",
+          "name": "啟碁",
+          "point": "強勢亮燈漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "2409",
+          "name": "友達",
+          "point": "盤中鎖燈漲停",
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "6672",
+          "name": "騰輝電子-KY",
+          "point": "強拉漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "3481",
+          "name": "群創",
+          "point": "跟進走強",
+          "limitUp": false
+        },
+        {
+          "symbol": "3491",
+          "name": "昇達科",
+          "point": "殺跌停後反彈",
+          "limitUp": false
+        },
+        {
+          "symbol": "3105",
+          "name": "穩懋",
+          "point": "跟進走強",
+          "limitUp": false
+        },
+        {
+          "symbol": "2313",
+          "name": "華通",
+          "point": "低接買盤止跌翻紅",
+          "limitUp": false
+        },
+        {
+          "symbol": "4906",
+          "name": "正文",
+          "point": "跟進走強",
+          "limitUp": false
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "point": "跟進走強",
+          "limitUp": false
+        },
+        {
+          "symbol": "2367",
+          "name": "燿華",
+          "point": "跟進走強",
+          "limitUp": false
+        }
+      ],
+      "background": "SpaceX太空布局與美國鬆綁太空法規監管，帶動低軌衛星需求，國際大廠SpaceX為指標，產業處於應用擴張期。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠",
+        "政策關稅"
+      ]
+    },
+    {
+      "gid": "CBMikgFBVV95cUxPaWE3dzVzN2JvRUdPd01WaDM0VTNVLVJzdXFROUF2QmdzZDh4VndiWnpfVXhRY2RvUXROeWQ2N3lPLWhZelRCVWRITVVSdk1BN21zYXdUTDJLYjlPSFpkOFByS0Q2MnJUZkxLSW5sSmJKVGZpdjdrQXZZUnBvRDVQTF9fUHlOeWN4OVFqMXlvRkpjQQ",
+      "tkey": "熱門族群PCB上演破底翻華通、金居等跌深股由黑轉紅",
+      "title": "《熱門族群》PCB上演破底翻 華通、金居等跌深股由黑轉紅 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?sn=6393328001&pu=News_0002_3",
+      "source": "富聯網",
+      "pubDate": "Wed, 16 Dec 2026 03:52:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2313",
+          "name": "華通",
+          "point": "跌深反彈翻紅",
+          "limitUp": false
+        },
+        {
+          "symbol": "2368",
+          "name": "金像電",
+          "point": "盤中股價創新低後反彈",
+          "limitUp": false
+        },
+        {
+          "symbol": "8358",
+          "name": "金居",
+          "point": "由黑轉紅止跌",
+          "limitUp": false
+        },
+        {
+          "symbol": "8021",
+          "name": "尖點",
+          "point": "跌深後買盤進場反彈",
+          "limitUp": false
+        },
+        {
+          "symbol": "1815",
+          "name": "富喬",
+          "point": "盤中翻紅止跌",
+          "limitUp": false
+        },
+        {
+          "symbol": "6274",
+          "name": "台燿",
+          "point": "盤中跌深搶反彈翻紅",
+          "limitUp": false
+        },
+        {
+          "symbol": "4927",
+          "name": "泰鼎-KY",
+          "point": "早盤跌停後反彈",
+          "limitUp": false
+        },
+        {
+          "symbol": "8155",
+          "name": "博智",
+          "point": "早盤亮燈跌停",
+          "limitUp": false
+        },
+        {
+          "symbol": "6213",
+          "name": "聯茂",
+          "point": "盤中跌深搶反彈",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "5340",
+          "name": "建榮",
+          "point": "早盤跌停後止跌",
+          "limitUp": false
+        },
+        {
+          "symbol": "8039",
+          "name": "台虹",
+          "point": "早盤跌停後跟隨反彈",
+          "limitUp": false
+        },
+        {
+          "symbol": "4958",
+          "name": "臻鼎-KY",
+          "point": "盤中重挫後反彈",
+          "limitUp": false
+        }
+      ],
+      "background": "AI基礎建設與高階伺服器PCB、載板及低軌衛星需求持續看好，美系CSP廠及輝達推動去中化紅利，帶動台廠搶反彈。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠",
+        "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxOQjhRYmVzWnlOWFlZQVBHWmVuYzZDTmk2M0R0WlZfaTRnTVMxT2EtQWhadE0zU1AzUVNGUFhrQXJBV21idTNIbGd5Szl2OUhpVmxmQjdjRER4OTVUQjBhczd5eDFOVDhDVUM1Y3h4ZjlZdlo0Mk9RNXFNbnNTTW5rWkRRUHZxZXlz",
+      "tkey": "熱門族群黑暗中明燈！資安就是狂3檔飆天價中華資安月噴6成",
+      "title": "《熱門族群》黑暗中明燈！資安就是狂 3檔飆天價 中華資安月噴6成 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6393306001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Wed, 16 Dec 2026 03:30:00 GMT",
+      "stocks": [
+        {
+          "symbol": "7765",
+          "name": "中華資安",
+          "point": "亮燈攻頂改寫歷史高",
+          "status": "逼近新高",
+          "dist": -5.3,
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/14",
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "2471",
+          "name": "資通",
+          "point": "逆風亮燈漲停",
+          "status": "創新高",
+          "dist": 1,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 3,
+          "luwd": [
+            "12/16",
+            "12/15",
+            "12/14"
+          ]
+        },
+        {
+          "symbol": "6614",
+          "name": "資拓宏宇",
+          "point": "強勢亮燈攻頂",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 4,
+          "luwd": [
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11"
+          ]
+        },
+        {
+          "symbol": "6697",
+          "name": "東捷資訊",
+          "point": "隨資安題材亮燈漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "7767",
+          "name": "仁大資訊",
+          "point": "同步改寫歷史高",
+          "status": "創新高",
+          "dist": 0.1,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "8272",
+          "name": "全景軟體",
+          "point": "亮燈攻頂強勢表現",
+          "status": "逼近新高",
+          "dist": -3.7,
+          "limitUp": false
+        },
+        {
+          "symbol": "6590",
+          "name": "普鴻",
+          "point": "受惠資安需求漲停",
+          "status": "逼近新高",
+          "dist": -2.2,
+          "limitUp": false
+        },
+        {
+          "symbol": "6690",
+          "name": "安碁資訊",
+          "point": "解禁出關改寫歷史高",
+          "status": "逼近新高",
+          "dist": -7.6,
+          "limitUp": false
+        },
+        {
+          "symbol": "2412",
+          "name": "中華電",
+          "point": "母以子貴創新高",
+          "status": "逼近新高",
+          "dist": -0.9,
+          "limitUp": false
+        }
+      ],
+      "background": "美國國家安全局推動後量子密碼(PQC)，加上AI技術降低網路攻擊門檻，推升全球關鍵基礎設施的資安防護需求。",
+      "themeTags": [
+        "需求驅動",
+        "政策關稅"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxOVUtuZjNXSkFNYkF6SGtRdHVmNVN0aFoteG1UMHNycEVaU21SUzQ0ejl1ZVotNEo1ZHctN3BkQ1BxazFJTDd3UmhpMXZJU3BEc2RpTkU5a0oxajVBVkxzdlF6NW96cHU1M0Y4ZEJSOWo1MnIyVzEtNEkwdm9mWHlIb3dKRUxFM2pp",
+      "tkey": "熱門族群國防部標案帶動避險資金追搶無人機升空後遇亂流",
+      "title": "《熱門族群》國防部標案帶動避險資金追搶 無人機升空後遇亂流 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6393272001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Wed, 16 Dec 2026 03:05:00 GMT",
+      "stocks": [
+        {
+          "symbol": "5314",
+          "name": "世紀*",
+          "point": "取得訂單後漲勢收斂",
+          "limitUp": false
+        },
+        {
+          "symbol": "8033",
+          "name": "雷虎",
+          "point": "避險資金敲進開高",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/15"
+          ]
+        },
+        {
+          "symbol": "3718",
+          "name": "中光電投控",
+          "point": "受惠無人機標案題材",
+          "limitUp": false
+        },
+        {
+          "symbol": "2630",
+          "name": "亞航",
+          "point": "急拉漲停後翻黑震盪",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/15"
+          ]
+        },
+        {
+          "symbol": "6753",
+          "name": "龍德造船",
+          "point": "隨軍工題材創新高後收斂",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/10"
+          ]
+        }
+      ],
+      "background": "國防部釋出大規模無人機採購標案與追加預算，避險資金轉進軍工族群，推動產業由政策題材轉向實質訂單。",
+      "themeTags": [
+        "需求驅動",
+        "政策關稅"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxPX2RrSnUyaGdSRjhuODJEdVdlbXBLbWVldGZKdUcxMFpuN0hJWXhtcWV5dFU1WHZLaVNRd3FIVXBIYXAwUW1vZDRKUzRVUXlVQ09HaHcyZ1pETHIwTmk3c3FKS2swQjk4QkszMTZIaV96MVkweUlJRm1jYU5KdHIwanpqWVMtd2U1",
+      "tkey": "熱門族群千金股崩跌潮！信驊失守萬元成員剩30檔",
+      "title": "《熱門族群》千金股崩跌潮！信驊失守萬元 成員剩30檔 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6393222001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Wed, 16 Dec 2026 02:16:00 GMT",
+      "stocks": [
+        {
+          "symbol": "3665",
+          "name": "信驊",
+          "point": "股王失守萬元大關",
+          "limitUp": false
+        },
+        {
+          "symbol": "3529",
+          "name": "創意",
+          "point": "跌破六千元大關",
+          "limitUp": true,
+          "pct": 9.5
+        },
+        {
+          "symbol": "3661",
+          "name": "世芯-KY",
+          "point": "失守四千元整數關卡",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "6223",
+          "name": "旺矽",
+          "point": "盤中打入跌停",
+          "limitUp": false
+        },
+        {
+          "symbol": "6515",
+          "name": "穎崴",
+          "point": "盤中打入跌停",
+          "limitUp": false
+        },
+        {
+          "symbol": "6510",
+          "name": "精測",
+          "point": "盤中打入跌停",
+          "limitUp": false
+        },
+        {
+          "symbol": "7734",
+          "name": "印能科技",
+          "point": "盤中打入跌停",
+          "limitUp": false
+        },
+        {
+          "symbol": "7856",
+          "name": "漢測",
+          "point": "盤中打入跌停",
+          "limitUp": false
+        },
+        {
+          "symbol": "3081",
+          "name": "聯亞",
+          "point": "盤中打入跌停",
+          "limitUp": false
+        },
+        {
+          "symbol": "7769",
+          "name": "鴻勁",
+          "point": "跌幅超過9%",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "3491",
+          "name": "昇達科",
+          "point": "跌幅超過9%",
+          "limitUp": false
+        },
+        {
+          "symbol": "6805",
+          "name": "富世達",
+          "point": "跌幅超過9%",
+          "limitUp": false
+        },
+        {
+          "symbol": "7828",
+          "name": "創新服務",
+          "point": "跌幅超過9%",
+          "limitUp": false
+        },
+        {
+          "symbol": "8996",
+          "name": "高力",
+          "point": "摜至跌停失守千元",
+          "limitUp": false
+        },
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "權值股一度下跌40元",
+          "limitUp": false
+        }
+      ],
+      "background": "美股四大指數全數收黑，台股大盤重挫跌破35000點，市場風險趨避情緒升高，高價千金股賣壓沉重。",
+      "themeTags": [
+        "國際大廠"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxQeGF1R1BCV3UzdGZ3VEt0OHF6V0pHRnd2SjlMZDZ0dU1ObW5EdGl6MTlLUXg4OXphdFJtQjduVWNma1BfcHV4eFBoTV9vZlVqTHZrVHFwWG90bFpEOXlhZ3FqWERVWHZJcWN3Z2hmc09IUDA3ZHBLQ1BjcGJLV1B6RGxMTUtOaTdr",
+      "tkey": "熱門族群國防部釋無人機大單軍工股起飛",
+      "title": "《熱門族群》國防部釋無人機大單 軍工股起飛 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6392966001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Wed, 16 Dec 2026 00:06:00 GMT",
+      "stocks": [
+        {
+          "symbol": "3718",
+          "name": "中光電",
+          "point": "軍用商規無人機量產",
+          "limitUp": false
+        },
+        {
+          "symbol": "2634",
+          "name": "漢翔",
+          "point": "強勢響應國防無人機大單",
+          "limitUp": false
+        },
+        {
+          "symbol": "2630",
+          "name": "亞航",
+          "point": "攻占漲停搶攻非紅供應鏈",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/15"
+          ]
+        },
+        {
+          "symbol": "1536",
+          "name": "和大",
+          "point": "籌組無人載具小聯盟",
+          "limitUp": false
+        },
+        {
+          "symbol": "5314",
+          "name": "世紀*",
+          "point": "漲停並拿下多元無人機案",
+          "limitUp": false
+        },
+        {
+          "symbol": "3149",
+          "name": "正達",
+          "point": "漲停且苗栗銅鑼基地出貨",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/15",
+            "12/14"
+          ]
+        },
+        {
+          "symbol": "6231",
+          "name": "系微",
+          "point": "卡位無人機供應鏈",
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 5,
+          "luwd": [
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "4583",
+          "name": "高鋒",
+          "point": "加入無人載具小聯盟",
+          "limitUp": false
+        },
+        {
+          "symbol": "6937",
+          "name": "格斯科技",
+          "point": "電池大廠領軍聯盟",
+          "limitUp": false
+        }
+      ],
+      "background": "國防部釋出大規模無人機採購案，並嚴格要求全機零組件必須採用非紅供應鏈，帶動國內軍工概念股強勢起飛。",
+      "themeTags": [
+        "需求驅動",
+        "政策關稅"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxPZ2d6cl9hQ01qWGlwVW53TThFN3p4R0xlNTJ0cmtpOHp6Znc1aVpJZklLUFMxTFMyM1I4OFo3NUZSSWZFcEstd2ZZWEFqdXBDVndXdXRDTG04dHFOSmEzaTZDUUdHUFVCQkE0MENfWFlLdzMtR2dQV1NjcGY4dzlFbFk4RWd4Tjct",
+      "tkey": "熱門族群PQC帶動資安換機商機通寶、全景卡位",
+      "title": "《熱門族群》PQC帶動資安換機商機 通寶、全景卡位 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6392958001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Wed, 16 Dec 2026 00:04:00 GMT",
+      "stocks": [
+        {
+          "symbol": "6906",
+          "name": "通寶",
+          "point": "PQC晶片獲國際導入",
+          "limitUp": false
+        },
+        {
+          "symbol": "6811",
+          "name": "全景軟體",
+          "point": "PQC安控系統正式上線",
+          "limitUp": false
+        }
+      ],
+      "background": "量子運算技術成熟加上AI攻擊威脅，美國推動後量子密碼學遷移，帶動全球科技廠資安換機需求提前發酵。",
+      "themeTags": [
+        "需求驅動",
+        "政策關稅"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxPR2hsalkxSkxsSF9PZjZna28zZW9LWGhVeC1xWmVZRWYxYXh1SXNJSlh2Yk8xUWJ1aGtfdE9JaE9tNG9QODZBSVl1VkhaWjlyZ29PZnE3SE1tREhqaWZkM1pUVzR6T0pjaWhVT1hYeVhQcENvY2Qzd2s4bmp0cXRZVHJ3RGdFQjh6",
+      "tkey": "熱門族群甲骨文資金無虞台AI鏈沾光",
+      "title": "《熱門族群》甲骨文資金無虞 台AI鏈沾光 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealTimeNews/NewsContent.aspx?SN=6392926001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Tue, 15 Dec 2026 23:54:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2317",
+          "name": "鴻海",
+          "point": "承接AI伺服器整櫃組裝",
+          "limitUp": false
+        },
+        {
+          "symbol": "2382",
+          "name": "廣達",
+          "point": "參與AI伺服器系統整合",
+          "limitUp": false
+        },
+        {
+          "symbol": "6669",
+          "name": "緯穎",
+          "point": "參與AI伺服器系統整合",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "2359",
+          "name": "神達",
+          "point": "既有伺服器供應商",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "2421",
+          "name": "奇鋐",
+          "point": "供應AI晶片水冷板",
+          "limitUp": false
+        },
+        {
+          "symbol": "3017",
+          "name": "奇鋐",
+          "point": "供應AI晶片水冷板",
+          "limitUp": false
+        },
+        {
+          "symbol": "2383",
+          "name": "台達電",
+          "point": "供應冷卻液分配裝置",
+          "limitUp": false
+        }
+      ],
+      "background": "國際雲端巨頭甲骨文公布財報並重申龐大資本支出，搭配輝達祭出先拿貨後付款策略，消除市場對AI泡沫與砍單疑慮。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    }
+  ]
+}
