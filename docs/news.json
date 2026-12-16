@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-16T12:08:17.911+08:00",
-  "generatedAt": "2026-12-16T04:08:17.911Z",
+  "asOf": "2026-12-16T12:19:25.949+08:00",
+  "generatedAt": "2026-12-16T04:19:25.949Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -16,7 +16,7 @@
         "12/14",
         "12/11"
       ],
-      "mentions": 5,
+      "mentions": 6,
       "limitUp": false
     },
     {
@@ -29,7 +29,7 @@
         "12/14",
         "12/11"
       ],
-      "mentions": 5,
+      "mentions": 6,
       "status": "逼近新高",
       "dist": -5.3,
       "limitUp": false,
@@ -38,19 +38,6 @@
         "12/14",
         "12/10"
       ]
-    },
-    {
-      "symbol": "2330",
-      "name": "台積電",
-      "days": 4,
-      "dates": [
-        "12/16",
-        "12/14",
-        "12/11",
-        "12/10"
-      ],
-      "mentions": 5,
-      "limitUp": false
     },
     {
       "symbol": "1815",
@@ -105,6 +92,102 @@
       "limitUp": false
     },
     {
+      "symbol": "2471",
+      "name": "資通",
+      "days": 3,
+      "dates": [
+        "12/16",
+        "12/15",
+        "12/14"
+      ],
+      "mentions": 4,
+      "status": "創新高",
+      "dist": 1,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/15",
+        "12/14"
+      ]
+    },
+    {
+      "symbol": "7767",
+      "name": "仁大資訊",
+      "days": 3,
+      "dates": [
+        "12/16",
+        "12/15",
+        "12/14"
+      ],
+      "mentions": 4,
+      "status": "創新高",
+      "dist": 0.1,
+      "limitUp": true,
+      "pct": 9.9,
+      "luw": 5,
+      "luwd": [
+        "12/15",
+        "12/14",
+        "12/11",
+        "12/10",
+        "12/9"
+      ]
+    },
+    {
+      "symbol": "8272",
+      "name": "全景軟體",
+      "days": 3,
+      "dates": [
+        "12/16",
+        "12/14",
+        "12/11"
+      ],
+      "mentions": 4,
+      "status": "逼近新高",
+      "dist": -3.7,
+      "limitUp": false
+    },
+    {
+      "symbol": "6590",
+      "name": "普鴻",
+      "days": 3,
+      "dates": [
+        "12/16",
+        "12/14",
+        "12/11"
+      ],
+      "mentions": 4,
+      "status": "逼近新高",
+      "dist": -2.2,
+      "limitUp": false
+    },
+    {
+      "symbol": "6690",
+      "name": "安碁資訊",
+      "days": 3,
+      "dates": [
+        "12/16",
+        "12/15",
+        "12/14"
+      ],
+      "mentions": 4,
+      "status": "逼近新高",
+      "dist": -7.6,
+      "limitUp": false
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "days": 3,
+      "dates": [
+        "12/16",
+        "12/11",
+        "12/10"
+      ],
+      "mentions": 4,
+      "limitUp": false
+    },
+    {
       "symbol": "6274",
       "name": "台燿",
       "days": 3,
@@ -126,89 +209,6 @@
         "12/10"
       ],
       "mentions": 3,
-      "limitUp": false
-    },
-    {
-      "symbol": "2471",
-      "name": "資通",
-      "days": 3,
-      "dates": [
-        "12/16",
-        "12/15",
-        "12/14"
-      ],
-      "mentions": 3,
-      "status": "創新高",
-      "dist": 1,
-      "limitUp": false,
-      "luw": 2,
-      "luwd": [
-        "12/15",
-        "12/14"
-      ]
-    },
-    {
-      "symbol": "7767",
-      "name": "仁大資訊",
-      "days": 3,
-      "dates": [
-        "12/16",
-        "12/15",
-        "12/14"
-      ],
-      "mentions": 3,
-      "status": "創新高",
-      "dist": 0.1,
-      "limitUp": false,
-      "luw": 5,
-      "luwd": [
-        "12/15",
-        "12/14",
-        "12/11",
-        "12/10",
-        "12/9"
-      ]
-    },
-    {
-      "symbol": "8272",
-      "name": "全景軟體",
-      "days": 3,
-      "dates": [
-        "12/16",
-        "12/14",
-        "12/11"
-      ],
-      "mentions": 3,
-      "status": "逼近新高",
-      "dist": -3.7,
-      "limitUp": false
-    },
-    {
-      "symbol": "6590",
-      "name": "普鴻",
-      "days": 3,
-      "dates": [
-        "12/16",
-        "12/14",
-        "12/11"
-      ],
-      "mentions": 3,
-      "status": "逼近新高",
-      "dist": -2.2,
-      "limitUp": false
-    },
-    {
-      "symbol": "6690",
-      "name": "安碁資訊",
-      "days": 3,
-      "dates": [
-        "12/16",
-        "12/15",
-        "12/14"
-      ],
-      "mentions": 3,
-      "status": "逼近新高",
-      "dist": -7.6,
       "limitUp": false
     },
     {
@@ -313,6 +313,26 @@
       ]
     },
     {
+      "symbol": "6697",
+      "name": "東捷資訊",
+      "days": 2,
+      "dates": [
+        "12/16",
+        "12/14"
+      ],
+      "mentions": 3,
+      "limitUp": true,
+      "pct": 9.9,
+      "luw": 5,
+      "luwd": [
+        "12/15",
+        "12/14",
+        "12/11",
+        "12/10",
+        "12/9"
+      ]
+    },
+    {
       "symbol": "5314",
       "name": "世紀*",
       "days": 2,
@@ -366,6 +386,40 @@
       ]
     },
     {
+      "symbol": "6752",
+      "name": "叡揚",
+      "days": 2,
+      "dates": [
+        "12/15",
+        "12/14"
+      ],
+      "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "6938",
+      "name": "藍新資訊",
+      "days": 2,
+      "dates": [
+        "12/15",
+        "12/14"
+      ],
+      "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "6245",
+      "name": "立端",
+      "days": 2,
+      "dates": [
+        "12/14",
+        "12/13"
+      ],
+      "mentions": 3,
+      "status": "逼近新高",
+      "dist": -5.6
+    },
+    {
       "symbol": "2368",
       "name": "金像電",
       "days": 2,
@@ -375,25 +429,6 @@
       ],
       "mentions": 2,
       "limitUp": false
-    },
-    {
-      "symbol": "6697",
-      "name": "東捷資訊",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/14"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 5,
-      "luwd": [
-        "12/15",
-        "12/14",
-        "12/11",
-        "12/10",
-        "12/9"
-      ]
     },
     {
       "symbol": "8033",
@@ -409,39 +444,6 @@
       "luwd": [
         "12/15"
       ]
-    },
-    {
-      "symbol": "3665",
-      "name": "信驊",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/10"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "3529",
-      "name": "創意",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/10"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "2634",
-      "name": "漢翔",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/15"
-      ],
-      "mentions": 2,
-      "limitUp": false
     }
   ],
   "news": [
@@ -584,7 +586,8 @@
           "symbol": "6697",
           "name": "東捷資訊",
           "point": "隨資安題材亮燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/15",
@@ -600,7 +603,8 @@
           "point": "同步改寫歷史高",
           "status": "創新高",
           "dist": 0.1,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/15",
@@ -746,7 +750,8 @@
           "symbol": "3661",
           "name": "世芯-KY",
           "point": "失守四千元整數關卡",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "6223",

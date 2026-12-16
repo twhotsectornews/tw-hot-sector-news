@@ -1,62 +1,16 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-16T04:08:17.908Z",
+  "updatedAt": "2026-12-16T04:19:25.947Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQWUt3bEhzTldVdWVQdHdZeklqeEhmdGRuRlNyRDhNeGFaX1NuLXZRQTFBLWJqRHdGUVoxSkdpMzVLS0FIYnVjdkZFTzlKS0E1Zkt5Zl9IalIyVV9ZWnN3akVFUVROSWJ1dlVGRE1QdkNhYWNwbFYyOVEwRU9xWTNEYzZacUtoMTdv",
       "tkey": "熱門族群三星、蘋果決戰2027年首季雙吃供應鏈迎新機商機",
       "title": "《熱門族群》三星、蘋果決戰2027年首季「雙吃供應鏈」迎新機商機 - 富聯網",
-      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6391258001&PU=1002",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWUt3bEhzTldVdWVQdHdZeklqeEhmdGRuRlNyRDhNeGFaX1NuLXZRQTFBLWJqRHdGUVoxSkdpMzVLS0FIYnVjdkZFTzlKS0E1Zkt5Zl9IalIyVV9ZWnN3akVFUVROSWJ1dlVGRE1QdkNhYWNwbFYyOVEwRU9xWTNEYzZacUtoMTdv?oc=5",
       "source": "富聯網",
       "pubDate": "Mon, 14 Dec 2026 07:36:00 GMT",
-      "stocks": [
-        {
-          "symbol": "3376",
-          "name": "新日興",
-          "point": "雙吃供應鏈備貨受惠"
-        },
-        {
-          "symbol": "2313",
-          "name": "華通",
-          "point": "受借券與出關賣壓跌停"
-        },
-        {
-          "symbol": "3105",
-          "name": "穩懋",
-          "point": "大盤不佳下勉力收紅"
-        },
-        {
-          "symbol": "2330",
-          "name": "台積電",
-          "point": "蘋果三星新機供應鏈"
-        },
-        {
-          "symbol": "3008",
-          "name": "大立光",
-          "point": "新機題材逆勢收紅"
-        },
-        {
-          "symbol": "3042",
-          "name": "晶技",
-          "point": "雙吃概念股備貨中"
-        },
-        {
-          "symbol": "2327",
-          "name": "國巨",
-          "point": "被動元件雙吃供應鏈"
-        },
-        {
-          "symbol": "6239",
-          "name": "力成",
-          "point": "受惠手機雙雄新機備貨"
-        },
-        {
-          "symbol": "8150",
-          "name": "南茂",
-          "point": "涵蓋於蘋果三星供應鏈"
-        }
-      ],
-      "background": "三星與蘋果預計於2027年春季同時推出旗艦與新機，相關供應鏈廠商受惠於提前備貨需求。",
+      "stocks": [],
+      "background": "三星與蘋果等國際大廠積極佈局新機，帶動供應鏈迎來新一波商機與拉貨動能。",
       "themeTags": [
         "需求驅動",
         "國際大廠"
@@ -172,6 +126,115 @@
       ]
     },
     {
+      "gid": "CBMiiAFBVV95cUxPV25oVW51dkFscTdwUFBoamFRS3hfR0F3YkFHT3pXcVB4WlBIelpvNUNlQ0ZiUk10U0laREYwSkNYN1NwdzBGU3F6TXdHdWhIZFNLaHBYeGtJd2VSbnl5Wkh6OVhLMFJmWV9xX1Y4aC1kU3VMYUNxblFadXhsN1pGMTloRmVrMERx",
+      "tkey": "熱門族群AI駭攻止不住資安族群逆勢噴出、10檔漲停收尾",
+      "title": "《熱門族群》AI駭攻止不住 資安族群逆勢噴出、10檔漲停收尾 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6391144001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Mon, 14 Dec 2026 05:51:00 GMT",
+      "stocks": [
+        {
+          "symbol": "8298",
+          "name": "威睿",
+          "point": "興櫃股一度大漲逾25%"
+        },
+        {
+          "symbol": "6752",
+          "name": "叡揚",
+          "point": "亮燈漲停"
+        },
+        {
+          "symbol": "6938",
+          "name": "藍新資訊",
+          "point": "亮燈漲停"
+        },
+        {
+          "symbol": "7765",
+          "name": "中華資安",
+          "point": "亮燈漲停",
+          "status": "逼近新高",
+          "dist": -5.4,
+          "luw": 2,
+          "luwd": [
+            "12/14",
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "8272",
+          "name": "全景軟體",
+          "point": "亮燈漲停",
+          "status": "逼近新高",
+          "dist": -4.4
+        },
+        {
+          "symbol": "7767",
+          "name": "仁大資訊",
+          "point": "亮燈漲停",
+          "status": "創新高",
+          "dist": 0.1,
+          "luw": 5,
+          "luwd": [
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10",
+            "12/9"
+          ]
+        },
+        {
+          "symbol": "6245",
+          "name": "立端",
+          "point": "亮燈漲停",
+          "status": "逼近新高",
+          "dist": -7.1
+        },
+        {
+          "symbol": "6697",
+          "name": "東捷資訊",
+          "point": "亮燈漲停",
+          "luw": 5,
+          "luwd": [
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10",
+            "12/9"
+          ]
+        },
+        {
+          "symbol": "6590",
+          "name": "普鴻",
+          "point": "亮燈漲停",
+          "status": "逼近新高",
+          "dist": -1.6
+        },
+        {
+          "symbol": "2471",
+          "name": "資通",
+          "point": "亮燈漲停",
+          "status": "創新高",
+          "dist": 1,
+          "luw": 2,
+          "luwd": [
+            "12/15",
+            "12/14"
+          ]
+        },
+        {
+          "symbol": "6690",
+          "name": "安碁資訊",
+          "point": "亮燈漲停",
+          "status": "逼近新高",
+          "dist": -8.3
+        }
+      ],
+      "background": "AI技術快速發展與駭客威脅升高，帶動企業與政府對資安防禦需求強勁成長，推升資安類股買氣。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxQWmZnZDduTkZmRVAxbXlhLWp3cnpia3Nia05OeFZIODNXaWtvcjV0VDJLeGpxSm01aTllMGtKVHlSbld3TWZWV1ZaWnpJdEY4U1VQWk52VVZxeUx4T3lNZHFGR1NvcWxBUnNxN2RqOWJaV3Zfa19fMHpZWTZaVEdNejVDTUZyTnZJ",
       "tkey": "熱門族群光模塊PCB跌價風聲華通跌停、臻鼎-KY重挫",
       "title": "《熱門族群》光模塊PCB跌價風聲 華通跌停、臻鼎-KY重挫 - 富聯網",
@@ -195,6 +258,31 @@
         "需求驅動",
         "國際大廠",
         "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxPaGRSU1pvNVFPRkVfcXBtS2pfUjVvcXRSeU9DQTFSLWdJZWFsOU4wMVJkUDQ1MmJ5aWszV3Z2NmN6ajJfZGJjc1VyNTRYLWdkblRNY2gxSkhqMUFFR1dJZXlrUnZiY2V4VnZSNnpyZ1RwcHJfS1dvalpqQURBTUJlMHQ3eEdrZ0dE",
+      "tkey": "熱門族群光模塊PCB跌價風聲華通跌停、臻鼎-KY重挫",
+      "title": "《熱門族群》光模塊PCB跌價風聲 華通跌停、臻鼎-KY重挫 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6391099001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Mon, 14 Dec 2026 05:09:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2313",
+          "name": "華通",
+          "point": "盤中跌停作收"
+        },
+        {
+          "symbol": "4958",
+          "name": "臻鼎-KY",
+          "point": "股價重挫收低"
+        }
+      ],
+      "background": "光模塊mSAP板受惠AI國際大廠需求持續供不應求，產業長線成長動能強勁。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
       ]
     },
     {
@@ -309,6 +397,19 @@
       "themeTags": [
         "需求驅動",
         "政策關稅"
+      ]
+    },
+    {
+      "gid": "CBMikgFBVV95cUxOX28xZHZPbkNvRkpXYzNMYUxaNF9BNC1nRGhwMDZjY0V0THVGUE9xYUhrWXFLSGlaaEpHcGlZVVhVcVJ2RlQyakliOWMta3BvbU15d2JwYmotVnJQbnZYMk1MTGhuVGIzbU1tNnBxTUljQ2E4R2hHODVYV21qYS1ULWlJSWViakRQT0t1QS1TMTczdw",
+      "tkey": "熱門族群低油價商機！從航空四雄、輪胎到製鞋19檔受惠股出列",
+      "title": "《熱門族群》低油價商機！從航空四雄、輪胎到製鞋 19檔受惠股出列 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX28xZHZPbkNvRkpXYzNMYUxaNF9BNC1nRGhwMDZjY0V0THVGUE9xYUhrWXFLSGlaaEpHcGlZVVhVcVJ2RlQyakliOWMta3BvbU15d2JwYmotVnJQbnZYMk1MTGhuVGIzbU1tNnBxTUljQ2E4R2hHODVYV21qYS1ULWlJSWViakRQT0t1QS1TMTczdw?oc=5",
+      "source": "富聯網",
+      "pubDate": "Mon, 14 Dec 2026 04:53:00 GMT",
+      "stocks": [],
+      "background": "國際油價處於相對低檔，降低運輸及原料成本，對航空、輪胎及製鞋等相關族群帶來營運受惠利多。",
+      "themeTags": [
+        "需求驅動"
       ]
     },
     {
