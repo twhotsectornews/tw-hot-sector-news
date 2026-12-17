@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-17T17:06:36.726+08:00",
-  "generatedAt": "2026-12-17T09:06:36.726Z",
+  "asOf": "2026-12-17T17:43:04.690+08:00",
+  "generatedAt": "2026-12-17T09:43:04.690Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -68,7 +68,8 @@
         "12/14"
       ],
       "mentions": 4,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.8,
       "luw": 5,
       "luwd": [
         "12/16",
@@ -270,7 +271,8 @@
         "12/14"
       ],
       "mentions": 3,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 10,
       "luw": 5,
       "luwd": [
         "12/16",
@@ -445,7 +447,8 @@
         "12/16"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 5,
       "luwd": [
         "12/16",
@@ -464,7 +467,8 @@
         "12/14"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.7,
       "luw": 5,
       "luwd": [
         "12/16",
@@ -488,7 +492,8 @@
           "symbol": "3081",
           "name": "聯亞",
           "point": "盤中亮燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/16",
@@ -502,7 +507,8 @@
           "symbol": "3163",
           "name": "波若威",
           "point": "盤中亮燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/16",
@@ -516,7 +522,8 @@
           "symbol": "4979",
           "name": "華星光",
           "point": "盤中亮燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/16",
@@ -530,7 +537,8 @@
           "symbol": "3234",
           "name": "光環",
           "point": "盤中亮燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.6,
           "luw": 5,
           "luwd": [
             "12/16",
@@ -558,7 +566,8 @@
           "symbol": "4991",
           "name": "環宇-KY",
           "point": "盤中亮燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/16",
@@ -599,7 +608,8 @@
           "symbol": "1815",
           "name": "富喬",
           "point": "亮燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.8,
           "luw": 5,
           "luwd": [
             "12/16",
@@ -613,7 +623,8 @@
           "symbol": "5475",
           "name": "德宏",
           "point": "亮燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.7,
           "luw": 5,
           "luwd": [
             "12/16",
@@ -634,7 +645,8 @@
           "symbol": "5340",
           "name": "建榮",
           "point": "股價同步大漲",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/16",
@@ -686,7 +698,8 @@
           "symbol": "6241",
           "name": "鑫永洋",
           "point": "早盤漲幅約3%",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/16",
