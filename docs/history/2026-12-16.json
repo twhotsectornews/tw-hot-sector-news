@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-17T06:04:54.784Z",
+  "updatedAt": "2026-12-17T09:06:36.722Z",
   "news": [
     {
       "gid": "CBMiWEFVX3lxTFBadjZpa3NrdV94NmF5NUt6eVROc0VFeU9adnYxaXJPNXlwaE1MT2M2WjRTck9ESV84NGN3NldscDhGVm5SVnVsZEdKU1pqR0hSdXc1bXg4cng",
@@ -95,15 +95,7 @@
           "name": "萊德光電-KY",
           "point": "月噴3成、強鎖紅燈",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/16",
-            "12/15",
-            "12/14",
-            "12/11",
-            "12/10"
-          ]
+          "pct": 10
         },
         {
           "symbol": "6285",
@@ -156,7 +148,15 @@
           "point": "跟進走強",
           "limitUp": false,
           "status": "逼近新高",
-          "dist": -7.8
+          "dist": -7.8,
+          "luw": 5,
+          "luwd": [
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10"
+          ]
         },
         {
           "symbol": "2313",
@@ -226,13 +226,29 @@
           "symbol": "1815",
           "name": "富喬",
           "point": "盤中翻紅止跌",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10"
+          ]
         },
         {
           "symbol": "6274",
           "name": "台燿",
           "point": "盤中跌深搶反彈翻紅",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10"
+          ]
         },
         {
           "symbol": "4927",
@@ -261,7 +277,15 @@
           "symbol": "5340",
           "name": "建榮",
           "point": "早盤跌停後止跌",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10"
+          ]
         },
         {
           "symbol": "8039",
@@ -339,7 +363,15 @@
           "symbol": "6697",
           "name": "東捷資訊",
           "point": "隨資安題材亮燈漲停",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10"
+          ]
         },
         {
           "symbol": "7767",
@@ -364,7 +396,15 @@
           "point": "亮燈攻頂強勢表現",
           "status": "逼近新高",
           "dist": -3.7,
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10"
+          ]
         },
         {
           "symbol": "6590",
@@ -380,7 +420,15 @@
           "point": "解禁出關改寫歷史高",
           "status": "逼近新高",
           "dist": -7.6,
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10"
+          ]
         },
         {
           "symbol": "2412",
@@ -508,7 +556,15 @@
           "symbol": "7734",
           "name": "印能科技",
           "point": "盤中打入跌停",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10"
+          ]
         },
         {
           "symbol": "7856",
@@ -520,7 +576,15 @@
           "symbol": "3081",
           "name": "聯亞",
           "point": "盤中打入跌停",
-          "limitUp": false
+          "limitUp": false,
+          "luw": 5,
+          "luwd": [
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11",
+            "12/10"
+          ]
         },
         {
           "symbol": "7769",
