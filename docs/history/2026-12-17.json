@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-17",
+  "updatedAt": "2026-12-17T16:56:38.307Z",
+  "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxPMmZNZnlBTFJzSUxNc3RyaGlydUJSc0hmdjU4MThDYXIwZVVMRDk3Z3hxdllDSFBfWnB6WDRsTU9acnlxWnhTcmNSZ2tNT0czcGN1SXFHSEVTUENzTmRrUm9pWm9JY1UyUHo2X3pHbllyOVhhYnhmT3AyVEFJSUJrS1M2VDEwRzZZ",
+      "tkey": "熱門族群光通訊大復活！聯亞、波若威、光聖等7檔齊飆漲停",
+      "title": "《熱門族群》光通訊大復活！聯亞、波若威、光聖等7檔齊飆漲停 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6394572001&PU=0031",
+      "source": "富聯網",
+      "pubDate": "Thu, 17 Dec 2026 05:32:00 GMT",
+      "stocks": [
+        {
+          "symbol": "3081",
+          "name": "聯亞",
+          "point": "盤中亮燈漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/17",
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11"
+          ]
+        },
+        {
+          "symbol": "3163",
+          "name": "波若威",
+          "point": "盤中亮燈漲停",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/17",
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11"
+          ]
+        },
+        {
+          "symbol": "4979",
+          "name": "華星光",
+          "point": "盤中亮燈漲停",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/17",
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11"
+          ]
+        },
+        {
+          "symbol": "3234",
+          "name": "光環",
+          "point": "盤中亮燈漲停",
+          "limitUp": true,
+          "pct": 9.6,
+          "luw": 5,
+          "luwd": [
+            "12/17",
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11"
+          ]
+        },
+        {
+          "symbol": "6442",
+          "name": "光聖",
+          "point": "盤中亮燈漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "6426",
+          "name": "統新",
+          "point": "盤中亮燈漲停",
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "4991",
+          "name": "環宇-KY",
+          "point": "盤中亮燈漲停",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/17",
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11"
+          ]
+        }
+      ],
+      "background": "受美國光通訊大廠 Lumentum 股價大漲激勵，AI 資料中心高速傳輸帶動「光進銅退」趨勢，矽光子與 800G 光模組需求升溫，產業迎來新一波成長動能。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠",
+        "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxPT2prcmw1SW4zcXc2WXV3NDlpUmxaZjhSTk53RkJ6ZHlOdG1sX1N3X05ZcDdZS244MTJOQkN3RnZrZ0RpbjFCSWl2cG9LMFRlNHF3YW1JcU5ETzJTRm53Y3JCaDdTSWRfVjhpemNVQ1VJcnd1NGZ0NlFDNnRwY2s3V1h6MEJpMlA1",
+      "tkey": "熱門族群玻纖布重返主場台玻、富喬、德宏亮燈漲停",
+      "title": "《熱門族群》玻纖布重返主場 台玻、富喬、德宏亮燈漲停 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealTimeNews/NewsContent.aspx?SN=6394352001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Thu, 17 Dec 2026 02:14:00 GMT",
+      "stocks": [
+        {
+          "symbol": "1802",
+          "name": "台玻",
+          "point": "亮燈漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "1815",
+          "name": "富喬",
+          "point": "亮燈漲停",
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 5,
+          "luwd": [
+            "12/17",
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11"
+          ]
+        },
+        {
+          "symbol": "5475",
+          "name": "德宏",
+          "point": "亮燈漲停",
+          "limitUp": true,
+          "pct": 9.7,
+          "luw": 5,
+          "luwd": [
+            "12/17",
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11"
+          ]
+        },
+        {
+          "symbol": "1303",
+          "name": "南亞",
+          "point": "股價同步大漲",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "5340",
+          "name": "建榮",
+          "point": "股價同步大漲",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/17",
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11"
+          ]
+        },
+        {
+          "symbol": "1809",
+          "name": "中釉",
+          "point": "股價同步大漲",
+          "limitUp": false
+        }
+      ],
+      "background": "AI伺服器強勁需求帶動高階電子級玻纖布供應吃緊，大陸廠商陸續調漲報價，供給失衡狀況有望延續。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxONmN5dUJTQmQyS1QzUVhqbDFxS0dIV0xmQXppa2dnd1lPdEtvVWJZNXJJX29EOVFlQkJJY0JYS2NmLVZFWmxLclNoWE1Fa21EZnBkUFlPUEpXb1BXY3NnaW1XQzdSdEJmWUlJekFwZTNYWGYxcEtPUkdvM09ZY2ljLTdqUmp0SXFJ",
+      "tkey": "熱門族群台鋼集團打造AI光通訊一條龍聯光通領軍衝鋒、四檔齊揚",
+      "title": "《熱門族群》台鋼集團打造AI光通訊一條龍 聯光通領軍衝鋒、四檔齊揚 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6394331001&PU=0031",
+      "source": "富聯網",
+      "pubDate": "Thu, 17 Dec 2026 02:04:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2332",
+          "name": "友訊",
+          "point": "早盤漲幅約3%",
+          "limitUp": false
+        },
+        {
+          "symbol": "6142",
+          "name": "友勁",
+          "point": "早盤漲幅約3%",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/16",
+            "12/15"
+          ]
+        },
+        {
+          "symbol": "6241",
+          "name": "鑫永洋",
+          "point": "早盤漲幅約3%",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/17",
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11"
+          ]
+        },
+        {
+          "symbol": "4903",
+          "name": "聯光通",
+          "point": "一度大漲約7%",
+          "limitUp": false
+        },
+        {
+          "symbol": "5011",
+          "name": "久陽",
+          "point": "參與AI光通訊一條龍",
+          "limitUp": false
+        }
+      ],
+      "background": "AI算力需求快速攀升，資料中心傳輸架構朝光進銅退發展，台鋼集團攜手工研院打造AI光通訊一條龍搶攻主權AI商機。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    }
+  ]
+}
