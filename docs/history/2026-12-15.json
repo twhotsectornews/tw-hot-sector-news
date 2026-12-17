@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-17T05:06:57.950Z",
+  "updatedAt": "2026-12-17T06:04:54.785Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQelNCWHlTUV9CcXFuaWtBa2VBRHZma0x2X2lDd3cxSXpHN0RESG5RNjNZaFc0Tnd1eDF5MlVZQjdoX2pIc3AydEk3cUNWOTBJaVNkY2VrMTdMY2Jkc1A2dV9NWC1DWW53SU9xU0pPM3VGeFVhVWVoekFEZWJNMHRrNFF1OVFKR0E5",
@@ -13,14 +13,14 @@
         {
           "symbol": "2412",
           "name": "中華電",
-          "point": "股價創新高撐台股",
+          "point": "股價創歷史新高",
           "status": "逼近新高",
-          "dist": -1.7
+          "dist": -2
         },
         {
           "symbol": "7765",
           "name": "中華資安",
-          "point": "股價創新高擁PQC雙題材",
+          "point": "股價創歷史新高",
           "status": "逼近新高",
           "dist": -0.6,
           "luw": 2,
@@ -30,9 +30,10 @@
           ]
         }
       ],
-      "background": "電信三雄發揮防禦與護盤功能，搭配資安題材逆勢抗跌。",
+      "background": "電信三雄逆勢護盤，中華電受惠持股中華資安題材，母以子貴聯袂創高，展現防禦型權值股特性。",
       "themeTags": [
-        "需求驅動"
+        "需求驅動",
+        "循環位置"
       ]
     },
     {

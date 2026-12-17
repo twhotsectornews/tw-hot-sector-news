@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-17T13:06:57.952+08:00",
-  "generatedAt": "2026-12-17T05:06:57.952Z",
+  "asOf": "2026-12-17T14:04:54.789+08:00",
+  "generatedAt": "2026-12-17T06:04:54.789Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -50,7 +50,8 @@
         "12/14"
       ],
       "mentions": 4,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 1,
       "luwd": [
         "12/10"
@@ -67,8 +68,7 @@
         "12/14"
       ],
       "mentions": 4,
-      "limitUp": true,
-      "pct": 9.8
+      "limitUp": false
     },
     {
       "symbol": "6213",
@@ -233,7 +233,8 @@
         "12/14"
       ],
       "mentions": 3,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 9.9
     },
     {
       "symbol": "5340",
@@ -388,6 +389,17 @@
       "dist": -6
     },
     {
+      "symbol": "3081",
+      "name": "聯亞",
+      "days": 2,
+      "dates": [
+        "12/17",
+        "12/16"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
       "symbol": "5475",
       "name": "德宏",
       "days": 2,
@@ -397,19 +409,69 @@
       ],
       "mentions": 2,
       "limitUp": false
-    },
-    {
-      "symbol": "3231",
-      "name": "緯創",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/11"
-      ],
-      "mentions": 2
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxPMmZNZnlBTFJzSUxNc3RyaGlydUJSc0hmdjU4MThDYXIwZVVMRDk3Z3hxdllDSFBfWnB6WDRsTU9acnlxWnhTcmNSZ2tNT0czcGN1SXFHSEVTUENzTmRrUm9pWm9JY1UyUHo2X3pHbllyOVhhYnhmT3AyVEFJSUJrS1M2VDEwRzZZ",
+      "tkey": "熱門族群光通訊大復活！聯亞、波若威、光聖等7檔齊飆漲停",
+      "title": "《熱門族群》光通訊大復活！聯亞、波若威、光聖等7檔齊飆漲停 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6394572001&PU=0031",
+      "source": "富聯網",
+      "pubDate": "Thu, 17 Dec 2026 05:32:00 GMT",
+      "stocks": [
+        {
+          "symbol": "3081",
+          "name": "聯亞",
+          "point": "盤中亮燈漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "3163",
+          "name": "波若威",
+          "point": "盤中亮燈漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "4979",
+          "name": "華星光",
+          "point": "盤中亮燈漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "3234",
+          "name": "光環",
+          "point": "盤中亮燈漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "6442",
+          "name": "光聖",
+          "point": "盤中亮燈漲停",
+          "limitUp": true,
+          "pct": 9.9
+        },
+        {
+          "symbol": "6426",
+          "name": "統新",
+          "point": "盤中亮燈漲停",
+          "limitUp": true,
+          "pct": 9.8
+        },
+        {
+          "symbol": "4991",
+          "name": "環宇-KY",
+          "point": "盤中亮燈漲停",
+          "limitUp": false
+        }
+      ],
+      "background": "受美國光通訊大廠 Lumentum 股價大漲激勵，AI 資料中心高速傳輸帶動「光進銅退」趨勢，矽光子與 800G 光模組需求升溫，產業迎來新一波成長動能。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠",
+        "循環位置"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxPT2prcmw1SW4zcXc2WXV3NDlpUmxaZjhSTk53RkJ6ZHlOdG1sX1N3X05ZcDdZS244MTJOQkN3RnZrZ0RpbjFCSWl2cG9LMFRlNHF3YW1JcU5ETzJTRm53Y3JCaDdTSWRfVjhpemNVQ1VJcnd1NGZ0NlFDNnRwY2s3V1h6MEJpMlA1",
       "tkey": "熱門族群玻纖布重返主場台玻、富喬、德宏亮燈漲停",
@@ -422,7 +484,8 @@
           "symbol": "1802",
           "name": "台玻",
           "point": "亮燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 1,
           "luwd": [
             "12/10"
@@ -432,8 +495,7 @@
           "symbol": "1815",
           "name": "富喬",
           "point": "亮燈漲停",
-          "limitUp": true,
-          "pct": 9.8
+          "limitUp": false
         },
         {
           "symbol": "5475",
@@ -445,7 +507,8 @@
           "symbol": "1303",
           "name": "南亞",
           "point": "股價同步大漲",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "5340",
@@ -495,7 +558,8 @@
           "symbol": "6241",
           "name": "鑫永洋",
           "point": "早盤漲幅約3%",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/16",
