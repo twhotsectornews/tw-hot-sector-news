@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-17T12:12:38.888+08:00",
-  "generatedAt": "2026-12-17T04:12:38.888Z",
+  "asOf": "2026-12-17T13:06:57.952+08:00",
+  "generatedAt": "2026-12-17T05:06:57.952Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -50,8 +50,7 @@
         "12/14"
       ],
       "mentions": 4,
-      "limitUp": true,
-      "pct": 9.9,
+      "limitUp": false,
       "luw": 1,
       "luwd": [
         "12/10"
@@ -68,7 +67,8 @@
         "12/14"
       ],
       "mentions": 4,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 9.8
     },
     {
       "symbol": "6213",
@@ -354,18 +354,6 @@
       ]
     },
     {
-      "symbol": "3045",
-      "name": "台灣大",
-      "days": 2,
-      "dates": [
-        "12/15",
-        "12/11"
-      ],
-      "mentions": 3,
-      "status": "逼近新高",
-      "dist": -7
-    },
-    {
       "symbol": "6752",
       "name": "叡揚",
       "days": 2,
@@ -409,6 +397,16 @@
       ],
       "mentions": 2,
       "limitUp": false
+    },
+    {
+      "symbol": "3231",
+      "name": "緯創",
+      "days": 2,
+      "dates": [
+        "12/16",
+        "12/11"
+      ],
+      "mentions": 2
     }
   ],
   "news": [
@@ -424,8 +422,7 @@
           "symbol": "1802",
           "name": "台玻",
           "point": "亮燈漲停",
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 1,
           "luwd": [
             "12/10"
@@ -435,7 +432,8 @@
           "symbol": "1815",
           "name": "富喬",
           "point": "亮燈漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.8
         },
         {
           "symbol": "5475",

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-17T04:12:38.885Z",
+  "updatedAt": "2026-12-17T05:06:57.950Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQelNCWHlTUV9CcXFuaWtBa2VBRHZma0x2X2lDd3cxSXpHN0RESG5RNjNZaFc0Tnd1eDF5MlVZQjdoX2pIc3AydEk3cUNWOTBJaVNkY2VrMTdMY2Jkc1A2dV9NWC1DWW53SU9xU0pPM3VGeFVhVWVoekFEZWJNMHRrNFF1OVFKR0E5",
@@ -13,14 +13,14 @@
         {
           "symbol": "2412",
           "name": "中華電",
-          "point": "股價創歷史新高",
+          "point": "股價創新高撐台股",
           "status": "逼近新高",
-          "dist": -1.4
+          "dist": -1.7
         },
         {
           "symbol": "7765",
           "name": "中華資安",
-          "point": "PQC題材股價破紀錄",
+          "point": "股價創新高擁PQC雙題材",
           "status": "逼近新高",
           "dist": -0.6,
           "luw": 2,
@@ -28,26 +28,11 @@
             "12/14",
             "12/10"
           ]
-        },
-        {
-          "symbol": "3045",
-          "name": "台灣大",
-          "point": "電信三雄逆勢挺升",
-          "status": "逼近新高",
-          "dist": -7
-        },
-        {
-          "symbol": "4904",
-          "name": "遠傳",
-          "point": "電信三雄逆勢挺升",
-          "status": "高檔修正",
-          "dist": -11.1
         }
       ],
-      "background": "電信三雄具備穩定現金流與防禦特質，在台股震盪之際獲資金青睞，結合資安與量子加密政策題材推升股價。",
+      "background": "電信三雄發揮防禦與護盤功能，搭配資安題材逆勢抗跌。",
       "themeTags": [
-        "需求驅動",
-        "政策關稅"
+        "需求驅動"
       ]
     },
     {
