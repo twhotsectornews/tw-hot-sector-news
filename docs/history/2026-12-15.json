@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-17T03:19:26.959Z",
+  "updatedAt": "2026-12-17T04:12:38.885Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQelNCWHlTUV9CcXFuaWtBa2VBRHZma0x2X2lDd3cxSXpHN0RESG5RNjNZaFc0Tnd1eDF5MlVZQjdoX2pIc3AydEk3cUNWOTBJaVNkY2VrMTdMY2Jkc1A2dV9NWC1DWW53SU9xU0pPM3VGeFVhVWVoekFEZWJNMHRrNFF1OVFKR0E5",
@@ -13,29 +13,41 @@
         {
           "symbol": "2412",
           "name": "中華電",
-          "point": "股價創新高護盤",
-          "status": "創新高",
-          "dist": -0.3,
-          "limitUp": false
+          "point": "股價創歷史新高",
+          "status": "逼近新高",
+          "dist": -1.4
         },
         {
           "symbol": "7765",
           "name": "中華資安",
-          "point": "資安股王股價破紀錄",
+          "point": "PQC題材股價破紀錄",
           "status": "逼近新高",
-          "dist": -6.4,
-          "limitUp": false,
+          "dist": -0.6,
           "luw": 2,
           "luwd": [
             "12/14",
             "12/10"
           ]
+        },
+        {
+          "symbol": "3045",
+          "name": "台灣大",
+          "point": "電信三雄逆勢挺升",
+          "status": "逼近新高",
+          "dist": -7
+        },
+        {
+          "symbol": "4904",
+          "name": "遠傳",
+          "point": "電信三雄逆勢挺升",
+          "status": "高檔修正",
+          "dist": -11.1
         }
       ],
-      "background": "電信三雄抗跌撐台股，資安雙題材發酵，國安基金概念股成權值領頭羊。",
+      "background": "電信三雄具備穩定現金流與防禦特質，在台股震盪之際獲資金青睞，結合資安與量子加密政策題材推升股價。",
       "themeTags": [
-        "政策關稅",
-        "需求驅動"
+        "需求驅動",
+        "政策關稅"
       ]
     },
     {
@@ -46,9 +58,9 @@
       "source": "聚財網",
       "pubDate": "Tue, 15 Dec 2026 04:27:01 GMT",
       "stocks": [],
-      "background": "台股權值股反彈失靈，資金轉向資安與無人機等題材逆勢聚焦，反映地緣政治與資訊安全需求升溫。",
+      "background": "台股受國際股市與期指結算影響震盪，權值股反彈力道不足，資金轉向防禦型與具特殊題材的族群。",
       "themeTags": [
-        "需求驅動"
+        "循環位置"
       ]
     },
     {

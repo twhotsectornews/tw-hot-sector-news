@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-17T11:19:26.961+08:00",
-  "generatedAt": "2026-12-17T03:19:26.961Z",
+  "asOf": "2026-12-17T12:12:38.888+08:00",
+  "generatedAt": "2026-12-17T04:12:38.888Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -36,6 +36,24 @@
       "luw": 2,
       "luwd": [
         "12/14",
+        "12/10"
+      ]
+    },
+    {
+      "symbol": "1802",
+      "name": "台玻",
+      "days": 4,
+      "dates": [
+        "12/17",
+        "12/16",
+        "12/15",
+        "12/14"
+      ],
+      "mentions": 4,
+      "limitUp": true,
+      "pct": 9.9,
+      "luw": 1,
+      "luwd": [
         "12/10"
       ]
     },
@@ -97,6 +115,17 @@
       "limitUp": false
     },
     {
+      "symbol": "2330",
+      "name": "台積電",
+      "days": 3,
+      "dates": [
+        "12/16",
+        "12/14",
+        "12/11"
+      ],
+      "mentions": 4
+    },
+    {
       "symbol": "2383",
       "name": "台光電",
       "days": 3,
@@ -143,10 +172,11 @@
       "dist": 0.1,
       "limitUp": true,
       "pct": 9.9,
-      "luw": 4,
+      "luw": 5,
       "luwd": [
         "12/16",
         "12/15",
+        "12/14",
         "12/11",
         "12/10"
       ]
@@ -194,22 +224,6 @@
       "limitUp": false
     },
     {
-      "symbol": "1802",
-      "name": "台玻",
-      "days": 3,
-      "dates": [
-        "12/17",
-        "12/15",
-        "12/14"
-      ],
-      "mentions": 3,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "12/10"
-      ]
-    },
-    {
       "symbol": "1303",
       "name": "南亞",
       "days": 3,
@@ -241,18 +255,6 @@
         "12/16",
         "12/15",
         "12/14"
-      ],
-      "mentions": 3,
-      "limitUp": false
-    },
-    {
-      "symbol": "2330",
-      "name": "台積電",
-      "days": 3,
-      "dates": [
-        "12/16",
-        "12/14",
-        "12/11"
       ],
       "mentions": 3,
       "limitUp": false
@@ -292,6 +294,16 @@
       ],
       "mentions": 3,
       "limitUp": false
+    },
+    {
+      "symbol": "2382",
+      "name": "廣達",
+      "days": 2,
+      "dates": [
+        "12/16",
+        "12/11"
+      ],
+      "mentions": 3
     },
     {
       "symbol": "6697",
@@ -342,6 +354,18 @@
       ]
     },
     {
+      "symbol": "3045",
+      "name": "台灣大",
+      "days": 2,
+      "dates": [
+        "12/15",
+        "12/11"
+      ],
+      "mentions": 3,
+      "status": "逼近新高",
+      "dist": -7
+    },
+    {
       "symbol": "6752",
       "name": "叡揚",
       "days": 2,
@@ -385,34 +409,6 @@
       ],
       "mentions": 2,
       "limitUp": false
-    },
-    {
-      "symbol": "3105",
-      "name": "穩懋",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/14"
-      ],
-      "mentions": 2,
-      "status": "逼近新高",
-      "dist": -7.8,
-      "limitUp": false
-    },
-    {
-      "symbol": "8033",
-      "name": "雷虎",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/15"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "12/15"
-      ]
     }
   ],
   "news": [
@@ -428,7 +424,8 @@
           "symbol": "1802",
           "name": "台玻",
           "point": "亮燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 1,
           "luwd": [
             "12/10"
@@ -501,10 +498,11 @@
           "name": "鑫永洋",
           "point": "早盤漲幅約3%",
           "limitUp": false,
-          "luw": 4,
+          "luw": 5,
           "luwd": [
             "12/16",
             "12/15",
+            "12/14",
             "12/11",
             "12/10"
           ]
@@ -528,6 +526,86 @@
       ]
     },
     {
+      "gid": "CBMiWEFVX3lxTFBadjZpa3NrdV94NmF5NUt6eVROc0VFeU9adnYxaXJPNXlwaE1MT2M2WjRTck9ESV84NGN3NldscDhGVm5SVnVsZEdKU1pqR0hSdXc1bXg4cng",
+      "tkey": "1802台玻-熱門族群玻纖布重返主場台玻、富喬、德宏亮燈漲停_富聯網...-股市爆料同學會",
+      "title": "1802 台玻 - 《熱門族群》玻纖布重返主場 台玻、富喬、德宏亮燈漲停_富聯網... - 股市爆料同學會 - CMoney",
+      "url": "https://www.cmoney.tw/forum/article/191723741",
+      "source": "CMoney",
+      "pubDate": "Wed, 16 Dec 2026 10:56:32 GMT",
+      "stocks": [
+        {
+          "symbol": "1802",
+          "name": "台玻",
+          "point": "亮燈漲停",
+          "luw": 1,
+          "luwd": [
+            "12/10"
+          ]
+        },
+        {
+          "symbol": "5347",
+          "name": "世界",
+          "point": "高階玻纖布缺口大增"
+        },
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "本益比修正至13倍"
+        },
+        {
+          "symbol": "2382",
+          "name": "廣達",
+          "point": "AI伺服器代工廠"
+        },
+        {
+          "symbol": "3231",
+          "name": "緯創",
+          "point": "遭主動式ETF大砍"
+        },
+        {
+          "symbol": "6669",
+          "name": "緯穎",
+          "point": "獲ETF大舉加碼",
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "2882",
+          "name": "國泰金",
+          "point": "金融股受成分股調整影響"
+        },
+        {
+          "symbol": "2886",
+          "name": "兆豐金",
+          "point": "金融權值股"
+        },
+        {
+          "symbol": "2888",
+          "name": "新光金",
+          "point": "金融股關注焦點"
+        },
+        {
+          "symbol": "2891",
+          "name": "中信金",
+          "point": "現金併購安泰銀"
+        },
+        {
+          "symbol": "2849",
+          "name": "安泰銀",
+          "point": "遭中信金收購鎖漲停",
+          "status": "創新高",
+          "dist": 0
+        }
+      ],
+      "background": "AI伺服器與高階運算需求帶動PCB與被動元件規格升級，國際通膨與升息預期使資金轉往具剛性需求與供給缺口的核心族群。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxQekJ6XzBmay1yY2RmRC1ZeDcwUFVKSExLc1YwOWFZNnlCU3ZQUm1DTkFkQUgxZlNOdGNJMi1oRlBQSEJfMERaSEM4ak91T1pGQWlYN3FjU2xobEN2OHZUTG1HY2J1cjhET0c3ZjVnY2JrZFVXTl9UT0RCUXVzZ2ctV0sxWVRzeDFo",
       "tkey": "熱門族群低軌衛星紅通通！華通回神、友達鎖燈、萊德月噴3成",
       "title": "《熱門族群》低軌衛星紅通通！華通回神、友達鎖燈、萊德月噴3成 - 富聯網",
@@ -541,10 +619,11 @@
           "point": "月噴3成、強鎖紅燈",
           "limitUp": true,
           "pct": 10,
-          "luw": 4,
+          "luw": 5,
           "luwd": [
             "12/16",
             "12/15",
+            "12/14",
             "12/11",
             "12/10"
           ]
@@ -793,10 +872,11 @@
           "dist": 0.1,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 4,
+          "luw": 5,
           "luwd": [
             "12/16",
             "12/15",
+            "12/14",
             "12/11",
             "12/10"
           ]
@@ -1071,10 +1151,11 @@
           "point": "卡位無人機供應鏈",
           "limitUp": true,
           "pct": 9.8,
-          "luw": 4,
+          "luw": 5,
           "luwd": [
             "12/16",
             "12/15",
+            "12/14",
             "12/11",
             "12/10"
           ]
