@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-18T13:11:03.518+08:00",
-  "generatedAt": "2026-12-18T05:11:03.518Z",
+  "asOf": "2026-12-18T14:06:20.107+08:00",
+  "generatedAt": "2026-12-18T06:06:20.107Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -17,13 +17,12 @@
         "12/14"
       ],
       "mentions": 5,
-      "luw": 5,
+      "luw": 4,
       "luwd": [
         "12/17",
         "12/16",
         "12/15",
-        "12/14",
-        "12/11"
+        "12/14"
       ]
     },
     {
@@ -176,6 +175,22 @@
       ]
     },
     {
+      "symbol": "3661",
+      "name": "世芯-KY",
+      "days": 3,
+      "dates": [
+        "12/18",
+        "12/17",
+        "12/16"
+      ],
+      "mentions": 3,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/16"
+      ]
+    },
+    {
       "symbol": "2344",
       "name": "華邦電",
       "days": 3,
@@ -227,13 +242,12 @@
       "mentions": 3,
       "limitUp": true,
       "pct": 10,
-      "luw": 5,
+      "luw": 4,
       "luwd": [
         "12/17",
         "12/16",
         "12/15",
-        "12/14",
-        "12/11"
+        "12/14"
       ]
     },
     {
@@ -399,25 +413,57 @@
       "dist": -6
     },
     {
-      "symbol": "2395",
-      "name": "研華",
+      "symbol": "5274",
+      "name": "信驊",
       "days": 2,
       "dates": [
         "12/18",
-        "12/13"
+        "12/17"
       ],
       "mentions": 2,
-      "status": "創新高",
-      "dist": 0,
+      "limitUp": true,
+      "pct": 10,
+      "luw": 4,
+      "luwd": [
+        "12/17",
+        "12/16",
+        "12/15",
+        "12/14"
+      ]
+    },
+    {
+      "symbol": "3443",
+      "name": "創意",
+      "days": 2,
+      "dates": [
+        "12/18",
+        "12/17"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/16"
+      ]
+    },
+    {
+      "symbol": "2059",
+      "name": "川湖",
+      "days": 2,
+      "dates": [
+        "12/18",
+        "12/17"
+      ],
+      "mentions": 2,
       "limitUp": false
     },
     {
-      "symbol": "3022",
-      "name": "威強電",
+      "symbol": "3653",
+      "name": "健策",
       "days": 2,
       "dates": [
         "12/18",
-        "12/13"
+        "12/17"
       ],
       "mentions": 2,
       "limitUp": false,
@@ -425,59 +471,74 @@
       "luwd": [
         "12/17"
       ]
-    },
-    {
-      "symbol": "3081",
-      "name": "聯亞",
-      "days": 2,
-      "dates": [
-        "12/17",
-        "12/16"
-      ],
-      "mentions": 2,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 5,
-      "luwd": [
-        "12/17",
-        "12/16",
-        "12/15",
-        "12/14",
-        "12/11"
-      ]
-    },
-    {
-      "symbol": "2317",
-      "name": "鴻海",
-      "days": 2,
-      "dates": [
-        "12/17",
-        "12/16"
-      ],
-      "mentions": 2
-    },
-    {
-      "symbol": "5475",
-      "name": "德宏",
-      "days": 2,
-      "dates": [
-        "12/17",
-        "12/14"
-      ],
-      "mentions": 2,
-      "limitUp": true,
-      "pct": 9.7,
-      "luw": 5,
-      "luwd": [
-        "12/17",
-        "12/16",
-        "12/15",
-        "12/14",
-        "12/11"
-      ]
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxPcHZzeW5UYnBIMXBab0xncldZeENJWDcySkU4Q0YzWXNENm8wemdEWFgxNmMxNk9kYnNObmprcnBjU01mRlNNSDZTUkdqa290ZFhmZzRFSEt0X01fdzVCQTVTX0dOaVZHc0pWdXFfUnNSSGNDcWw4OEJac3ZqdU1IcWxNcy1aX0lE",
+      "tkey": "熱門族群五大高價股衝高變臉信驊收跌3%最傷、世芯-KY獨撐紅盤",
+      "title": "《熱門族群》五大高價股衝高變臉 信驊收跌3%最傷、世芯-KY獨撐紅盤 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6395706001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Fri, 18 Dec 2026 05:54:00 GMT",
+      "stocks": [
+        {
+          "symbol": "5274",
+          "name": "信驊",
+          "point": "衝高後收跌3%最傷",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 4,
+          "luwd": [
+            "12/17",
+            "12/16",
+            "12/15",
+            "12/14"
+          ]
+        },
+        {
+          "symbol": "3443",
+          "name": "創意",
+          "point": "早盤走強後調節",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "2059",
+          "name": "川湖",
+          "point": "早盤走強後調節",
+          "limitUp": false
+        },
+        {
+          "symbol": "3653",
+          "name": "健策",
+          "point": "早盤走強後調節",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "3661",
+          "name": "世芯-KY",
+          "point": "抗跌唯一收紅",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        }
+      ],
+      "background": "台股衝高震盪引發高檔獲利了結賣壓，高價AI族群分化，但雲端服務商自研晶片與ASIC長期需求仍帶動資金布局。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxPR2pmWW8wTy1HWm9BdFRON2NWREszWGo1ZlZFa1p3eVlMaDZEUXAwNWhKU1VRWmRkRHhPb2VGSU1YQWRTYjIwT0h6S3RqYzYwYVRKbThKMHJVRWwweGlqRVJaeEc3SWMyUUpkY2RKTzU0cVVLWEJveHdycG5LTlBYSm41dWlBWVZ1",
       "tkey": "熱門族群EdgeAI點火！研華漲停創天價帶旺工業電腦",
@@ -492,7 +553,8 @@
           "point": "營收創新高且漲停",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "6414",
@@ -510,7 +572,8 @@
           "symbol": "6206",
           "name": "飛捷",
           "point": "盤中攻上漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.8
         },
         {
           "symbol": "8114",
@@ -621,14 +684,14 @@
           "symbol": "8088",
           "name": "品安",
           "point": "逆勢抗跌走揚",
-          "limitUp": false,
-          "luw": 5,
+          "limitUp": true,
+          "pct": 10,
+          "luw": 4,
           "luwd": [
             "12/17",
             "12/16",
             "12/15",
-            "12/14",
-            "12/11"
+            "12/14"
           ]
         }
       ],
@@ -637,6 +700,65 @@
         "國際大廠",
         "需求驅動",
         "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiTEFVX3lxTFBXUmFOTDVqWl9jb3VaR3BGNGxtSGtCVmstWk1VSmdXZ3VBcXhIblBCbklXeUtVWUdWRTlTa3I0LVlrNWNrbXpvVWpnV1Y",
+      "tkey": "1218台股熱門族群與個股分析_PCB載板領漲，AI電子供應鏈回溫，記憶體分化",
+      "title": "1218 台股熱門族群與個股分析_PCB載板領漲，AI電子供應鏈回溫，記憶體分化 - 聚財網",
+      "url": "https://news.wearn.com/c2170548.html",
+      "source": "聚財網",
+      "pubDate": "Thu, 17 Dec 2026 05:38:24 GMT",
+      "stocks": [
+        {
+          "symbol": "5274",
+          "name": "信驊",
+          "point": "股價突破13000元",
+          "luw": 4,
+          "luwd": [
+            "12/17",
+            "12/16",
+            "12/15",
+            "12/14"
+          ]
+        },
+        {
+          "symbol": "3443",
+          "name": "創意",
+          "point": "同步走強",
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "2059",
+          "name": "川湖",
+          "point": "同步走強"
+        },
+        {
+          "symbol": "3653",
+          "name": "健策",
+          "point": "同步走強",
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "3661",
+          "name": "世芯-KY",
+          "point": "獨撐紅盤",
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        }
+      ],
+      "background": "AI晶片與雲端資料中心需求推動，加上大型雲端服務商加速自研晶片布局，ASIC相關業務前景備受市場青睞。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
       ]
     },
     {
@@ -653,13 +775,12 @@
           "point": "盤中亮燈漲停",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/17",
             "12/16",
             "12/15",
-            "12/14",
-            "12/11"
+            "12/14"
           ]
         },
         {
@@ -668,13 +789,12 @@
           "point": "盤中亮燈漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/17",
             "12/16",
             "12/15",
-            "12/14",
-            "12/11"
+            "12/14"
           ]
         },
         {
@@ -683,13 +803,12 @@
           "point": "盤中亮燈漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/17",
             "12/16",
             "12/15",
-            "12/14",
-            "12/11"
+            "12/14"
           ]
         },
         {
@@ -698,13 +817,12 @@
           "point": "盤中亮燈漲停",
           "limitUp": true,
           "pct": 9.6,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/17",
             "12/16",
             "12/15",
-            "12/14",
-            "12/11"
+            "12/14"
           ]
         },
         {
@@ -735,13 +853,12 @@
           "point": "盤中亮燈漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/17",
             "12/16",
             "12/15",
-            "12/14",
-            "12/11"
+            "12/14"
           ]
         }
       ],
@@ -773,13 +890,12 @@
           "symbol": "1815",
           "name": "富喬",
           "point": "玻纖布重返主場亮燈漲停",
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/17",
             "12/16",
             "12/15",
-            "12/14",
-            "12/11"
+            "12/14"
           ]
         },
         {
@@ -853,13 +969,12 @@
           "point": "亮燈漲停",
           "limitUp": true,
           "pct": 9.8,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/17",
             "12/16",
             "12/15",
-            "12/14",
-            "12/11"
+            "12/14"
           ]
         },
         {
@@ -868,13 +983,12 @@
           "point": "亮燈漲停",
           "limitUp": true,
           "pct": 9.7,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/17",
             "12/16",
             "12/15",
-            "12/14",
-            "12/11"
+            "12/14"
           ]
         },
         {
@@ -894,13 +1008,12 @@
           "point": "股價同步大漲",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/17",
             "12/16",
             "12/15",
-            "12/14",
-            "12/11"
+            "12/14"
           ]
         },
         {
@@ -947,13 +1060,12 @@
           "point": "早盤漲幅約3%",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/17",
             "12/16",
             "12/15",
-            "12/14",
-            "12/11"
+            "12/14"
           ]
         },
         {
