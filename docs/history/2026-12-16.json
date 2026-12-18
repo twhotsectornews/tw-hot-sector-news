@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-18T03:12:13.104Z",
+  "updatedAt": "2026-12-18T04:10:59.364Z",
   "news": [
     {
       "gid": "CBMiWEFVX3lxTFBadjZpa3NrdV94NmF5NUt6eVROc0VFeU9adnYxaXJPNXlwaE1MT2M2WjRTck9ESV84NGN3NldscDhGVm5SVnVsZEdKU1pqR0hSdXc1bXg4cng",
@@ -97,16 +97,12 @@
         {
           "symbol": "7717",
           "name": "萊德光電-KY",
-          "point": "月噴3成、強鎖紅燈",
-          "limitUp": true,
-          "pct": 10
+          "point": "強鎖紅燈、月噴3成"
         },
         {
           "symbol": "6285",
           "name": "啟碁",
-          "point": "強勢亮燈漲停",
-          "limitUp": true,
-          "pct": 9.9,
+          "point": "強拉漲停、終端持續放量",
           "luw": 2,
           "luwd": [
             "12/17",
@@ -116,9 +112,7 @@
         {
           "symbol": "2409",
           "name": "友達",
-          "point": "盤中鎖燈漲停",
-          "limitUp": true,
-          "pct": 9.8,
+          "point": "強拉漲停",
           "luw": 1,
           "luwd": [
             "12/16"
@@ -128,8 +122,6 @@
           "symbol": "6672",
           "name": "騰輝電子-KY",
           "point": "強拉漲停",
-          "limitUp": true,
-          "pct": 9.9,
           "luw": 2,
           "luwd": [
             "12/17",
@@ -139,22 +131,19 @@
         {
           "symbol": "3481",
           "name": "群創",
-          "point": "跟進走強",
-          "limitUp": false
+          "point": "跟進走強"
         },
         {
           "symbol": "3491",
           "name": "昇達科",
-          "point": "殺跌停後反彈",
-          "limitUp": false
+          "point": "低接買盤拉抬反彈"
         },
         {
           "symbol": "3105",
           "name": "穩懋",
           "point": "跟進走強",
-          "limitUp": false,
           "status": "逼近新高",
-          "dist": -7.8,
+          "dist": -7.4,
           "luw": 5,
           "luwd": [
             "12/17",
@@ -167,32 +156,27 @@
         {
           "symbol": "2313",
           "name": "華通",
-          "point": "低接買盤止跌翻紅",
-          "limitUp": false
+          "point": "低接買進止跌翻紅"
         },
         {
           "symbol": "4906",
           "name": "正文",
-          "point": "跟進走強",
-          "limitUp": false
+          "point": "跟進走強"
         },
         {
           "symbol": "2383",
           "name": "台光電",
-          "point": "跟進走強",
-          "limitUp": false
+          "point": "跟進走強"
         },
         {
           "symbol": "2367",
           "name": "燿華",
-          "point": "跟進走強",
-          "limitUp": false
+          "point": "跟進走強"
         }
       ],
-      "background": "SpaceX太空布局與美國鬆綁太空法規監管，帶動低軌衛星需求，國際大廠SpaceX為指標，產業處於應用擴張期。",
+      "background": "SpaceX加速太空布局與美國鬆綁法規監管，推升低軌衛星與太空AI題材，迎來新一波商機與供應鏈拉貨潮。",
       "themeTags": [
         "需求驅動",
-        "國際大廠",
         "政策關稅"
       ]
     },

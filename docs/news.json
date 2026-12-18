@@ -1,29 +1,11 @@
 {
-  "asOf": "2026-12-18T11:12:13.106+08:00",
-  "generatedAt": "2026-12-18T03:12:13.106Z",
+  "asOf": "2026-12-18T12:10:59.366+08:00",
+  "generatedAt": "2026-12-18T04:10:59.366Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
   "aiSource": "gemini",
   "hot7": [
-    {
-      "symbol": "1802",
-      "name": "台玻",
-      "days": 4,
-      "dates": [
-        "12/17",
-        "12/16",
-        "12/15",
-        "12/14"
-      ],
-      "mentions": 4,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 1,
-      "luwd": [
-        "12/17"
-      ]
-    },
     {
       "symbol": "1815",
       "name": "富喬",
@@ -34,9 +16,7 @@
         "12/15",
         "12/14"
       ],
-      "mentions": 4,
-      "limitUp": true,
-      "pct": 9.8,
+      "mentions": 5,
       "luw": 5,
       "luwd": [
         "12/17",
@@ -55,8 +35,7 @@
         "12/15",
         "12/14"
       ],
-      "mentions": 7,
-      "limitUp": false
+      "mentions": 7
     },
     {
       "symbol": "4958",
@@ -90,6 +69,36 @@
       ]
     },
     {
+      "symbol": "1802",
+      "name": "台玻",
+      "days": 3,
+      "dates": [
+        "12/17",
+        "12/15",
+        "12/14"
+      ],
+      "mentions": 4,
+      "luw": 1,
+      "luwd": [
+        "12/17"
+      ]
+    },
+    {
+      "symbol": "1303",
+      "name": "南亞",
+      "days": 3,
+      "dates": [
+        "12/17",
+        "12/15",
+        "12/14"
+      ],
+      "mentions": 4,
+      "luw": 1,
+      "luwd": [
+        "12/17"
+      ]
+    },
+    {
       "symbol": "2383",
       "name": "台光電",
       "days": 3,
@@ -98,8 +107,7 @@
         "12/15",
         "12/14"
       ],
-      "mentions": 4,
-      "limitUp": false
+      "mentions": 4
     },
     {
       "symbol": "2471",
@@ -168,21 +176,44 @@
       ]
     },
     {
-      "symbol": "1303",
-      "name": "南亞",
+      "symbol": "2344",
+      "name": "華邦電",
+      "days": 3,
+      "dates": [
+        "12/18",
+        "12/17",
+        "12/15"
+      ],
+      "mentions": 3,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/17",
+        "12/16"
+      ]
+    },
+    {
+      "symbol": "2408",
+      "name": "南亞科",
+      "days": 3,
+      "dates": [
+        "12/18",
+        "12/17",
+        "12/15"
+      ],
+      "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
       "days": 3,
       "dates": [
         "12/17",
-        "12/15",
+        "12/16",
         "12/14"
       ],
-      "mentions": 3,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 1,
-      "luwd": [
-        "12/17"
-      ]
+      "mentions": 3
     },
     {
       "symbol": "5340",
@@ -242,16 +273,6 @@
         "12/17",
         "12/16"
       ]
-    },
-    {
-      "symbol": "2330",
-      "name": "台積電",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/14"
-      ],
-      "mentions": 3
     },
     {
       "symbol": "6697",
@@ -378,31 +399,32 @@
       "dist": -6
     },
     {
-      "symbol": "2344",
-      "name": "華邦電",
+      "symbol": "2395",
+      "name": "研華",
       "days": 2,
       "dates": [
         "12/18",
-        "12/15"
+        "12/13"
+      ],
+      "mentions": 2,
+      "status": "創新高",
+      "dist": 0,
+      "limitUp": false
+    },
+    {
+      "symbol": "3022",
+      "name": "威強電",
+      "days": 2,
+      "dates": [
+        "12/18",
+        "12/13"
       ],
       "mentions": 2,
       "limitUp": false,
-      "luw": 2,
+      "luw": 1,
       "luwd": [
-        "12/17",
-        "12/16"
+        "12/17"
       ]
-    },
-    {
-      "symbol": "2408",
-      "name": "南亞科",
-      "days": 2,
-      "dates": [
-        "12/18",
-        "12/15"
-      ],
-      "mentions": 2,
-      "limitUp": false
     },
     {
       "symbol": "3081",
@@ -425,6 +447,16 @@
       ]
     },
     {
+      "symbol": "2317",
+      "name": "鴻海",
+      "days": 2,
+      "dates": [
+        "12/17",
+        "12/16"
+      ],
+      "mentions": 2
+    },
+    {
       "symbol": "5475",
       "name": "德宏",
       "days": 2,
@@ -443,58 +475,79 @@
         "12/14",
         "12/11"
       ]
-    },
-    {
-      "symbol": "3105",
-      "name": "穩懋",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/14"
-      ],
-      "mentions": 2,
-      "status": "逼近新高",
-      "dist": -7.8,
-      "limitUp": false,
-      "luw": 5,
-      "luwd": [
-        "12/17",
-        "12/16",
-        "12/15",
-        "12/14",
-        "12/11"
-      ]
-    },
-    {
-      "symbol": "2412",
-      "name": "中華電",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/15"
-      ],
-      "mentions": 2,
-      "status": "逼近新高",
-      "dist": -0.9,
-      "limitUp": false
-    },
-    {
-      "symbol": "8033",
-      "name": "雷虎",
-      "days": 2,
-      "dates": [
-        "12/16",
-        "12/15"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "12/15"
-      ]
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxPR2pmWW8wTy1HWm9BdFRON2NWREszWGo1ZlZFa1p3eVlMaDZEUXAwNWhKU1VRWmRkRHhPb2VGSU1YQWRTYjIwT0h6S3RqYzYwYVRKbThKMHJVRWwweGlqRVJaeEc3SWMyUUpkY2RKTzU0cVVLWEJveHdycG5LTlBYSm41dWlBWVZ1",
+      "tkey": "熱門族群EdgeAI點火！研華漲停創天價帶旺工業電腦",
+      "title": "《熱門族群》Edge AI點火！研華漲停創天價 帶旺工業電腦 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6395575001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Fri, 18 Dec 2026 03:41:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2395",
+          "name": "研華",
+          "point": "營收創新高且漲停",
+          "status": "創新高",
+          "dist": 0,
+          "limitUp": false
+        },
+        {
+          "symbol": "6414",
+          "name": "樺漢",
+          "point": "強勢亮燈、在手訂單逾2800億",
+          "limitUp": false
+        },
+        {
+          "symbol": "8050",
+          "name": "廣積",
+          "point": "盤中攻上漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "6206",
+          "name": "飛捷",
+          "point": "盤中攻上漲停",
+          "limitUp": true,
+          "pct": 9.8
+        },
+        {
+          "symbol": "8114",
+          "name": "振樺電",
+          "point": "維持逾7%漲幅",
+          "limitUp": false
+        },
+        {
+          "symbol": "3088",
+          "name": "艾訊",
+          "point": "維持逾7%漲幅",
+          "limitUp": false
+        },
+        {
+          "symbol": "3479",
+          "name": "安勤",
+          "point": "上漲逾5%",
+          "limitUp": false
+        },
+        {
+          "symbol": "3022",
+          "name": "威強電",
+          "point": "上漲逾5%",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        }
+      ],
+      "background": "工業電腦搭上邊緣AI、機器人與半導體擴廠需求，產業具備高可靠度與客製化優勢，迎來成長動能。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxQOFFVcG04ZmdnNW40Z0lERDRNRjRkSUZZT1VYWXZXa1BZOGdORnZJSGcwdXJtUzV5SFc1WmF2Um5CajVRRHBQNnFwSzlVb3Q5UTUzZ0ZXbGF0eDUxUUg0eVlpY1JEemprZTd6RURvRTlkc2QzdDluLTBoaExaUnZDSGtzdzQ3WEZn",
       "tkey": "熱門族群美光財報亮眼盤後卻重挫台系記憶體股被施累",
@@ -698,6 +751,82 @@
         "需求驅動",
         "國際大廠",
         "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiWEFVX3lxTFBadjZpa3NrdV94NmF5NUt6eVROc0VFeU9adnYxaXJPNXlwaE1MT2M2WjRTck9ESV84NGN3NldscDhGVm5SVnVsZEdKU1pqR0hSdXc1bXg4cng",
+      "tkey": "1802台玻-熱門族群玻纖布重返主場台玻、富喬、德宏亮燈漲停_富聯網...-股市爆料同學會",
+      "title": "1802 台玻 - 《熱門族群》玻纖布重返主場 台玻、富喬、德宏亮燈漲停_富聯網... - 股市爆料同學會 - CMoney",
+      "url": "https://www.cmoney.tw/forum/article/191723741",
+      "source": "CMoney",
+      "pubDate": "Thu, 17 Dec 2026 02:56:32 GMT",
+      "stocks": [
+        {
+          "symbol": "1802",
+          "name": "台玻",
+          "point": "玻纖布重返主場亮燈漲停",
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "1815",
+          "name": "富喬",
+          "point": "玻纖布重返主場亮燈漲停",
+          "luw": 5,
+          "luwd": [
+            "12/17",
+            "12/16",
+            "12/15",
+            "12/14",
+            "12/11"
+          ]
+        },
+        {
+          "symbol": "1303",
+          "name": "南亞",
+          "point": "股價拉回修正",
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "2344",
+          "name": "華邦電",
+          "point": "記憶體族群重挫",
+          "luw": 2,
+          "luwd": [
+            "12/17",
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "2408",
+          "name": "南亞科",
+          "point": "重挫逾4%"
+        },
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "權值股穩住指數"
+        },
+        {
+          "symbol": "2317",
+          "name": "鴻海",
+          "point": "熱門權值個股"
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "point": "熱門權值個股"
+        }
+      ],
+      "background": "受輝達等AI題材與高階PCB材料需求帶動，上游玻纖布與載板供應鏈受市場關注，伴隨大盤震盪調節。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
       ]
     },
     {
