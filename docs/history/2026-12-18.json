@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-18T16:31:01.077Z",
+  "news": [
+    {
+      "gid": "CBMiS0FVX3lxTE9sYVE3b3k4Q21wNmtnZVg3bmNMYllPYUpKSlloTE1RTjV4djFnNXNINXg5aDZWYVhvdEZvZk83eWE4SWU5c010UWdIbw",
+      "tkey": "鋒燦晶算師跨年封關倒數8天！還有做夢行情嗎？揭末班車佈局資安、機器人2大熱門族群快狠準打了就跑搶紅包",
+      "title": "《鋒燦晶算師》跨年封關倒數8天！還有做夢行情嗎？揭末班車佈局資安、機器人2大熱門族群「快狠準打了就跑」搶紅包 - FTNN 新聞網",
+      "url": "https://www.ftnn.com.tw/news/606451",
+      "source": "FTNN 新聞網",
+      "pubDate": "Fri, 18 Dec 2026 10:35:00 GMT",
+      "stocks": [],
+      "background": "跨年封關倒數受國安基金護盤帶動，資安與機器人題材吸引資金短線點火，操作宜快進快出。",
+      "themeTags": [
+        "政策關稅",
+        "需求驅動"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxPcHZzeW5UYnBIMXBab0xncldZeENJWDcySkU4Q0YzWXNENm8wemdEWFgxNmMxNk9kYnNObmprcnBjU01mRlNNSDZTUkdqa290ZFhmZzRFSEt0X01fdzVCQTVTX0dOaVZHc0pWdXFfUnNSSGNDcWw4OEJac3ZqdU1IcWxNcy1aX0lE",
+      "tkey": "熱門族群五大高價股衝高變臉信驊收跌3%最傷、世芯-KY獨撐紅盤",
+      "title": "《熱門族群》五大高價股衝高變臉 信驊收跌3%最傷、世芯-KY獨撐紅盤 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6395706001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Fri, 18 Dec 2026 05:54:00 GMT",
+      "stocks": [
+        {
+          "symbol": "5274",
+          "name": "信驊",
+          "point": "衝高後收跌3%最傷",
+          "limitUp": false
+        },
+        {
+          "symbol": "3443",
+          "name": "創意",
+          "point": "早盤走強後調節",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "2059",
+          "name": "川湖",
+          "point": "早盤走強後調節",
+          "limitUp": false
+        },
+        {
+          "symbol": "3653",
+          "name": "健策",
+          "point": "早盤走強後調節",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "3661",
+          "name": "世芯-KY",
+          "point": "抗跌唯一收紅",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        }
+      ],
+      "background": "台股衝高震盪引發高檔獲利了結賣壓，高價AI族群分化，但雲端服務商自研晶片與ASIC長期需求仍帶動資金布局。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxPR2pmWW8wTy1HWm9BdFRON2NWREszWGo1ZlZFa1p3eVlMaDZEUXAwNWhKU1VRWmRkRHhPb2VGSU1YQWRTYjIwT0h6S3RqYzYwYVRKbThKMHJVRWwweGlqRVJaeEc3SWMyUUpkY2RKTzU0cVVLWEJveHdycG5LTlBYSm41dWlBWVZ1",
+      "tkey": "熱門族群EdgeAI點火！研華漲停創天價帶旺工業電腦",
+      "title": "《熱門族群》Edge AI點火！研華漲停創天價 帶旺工業電腦 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6395575001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Fri, 18 Dec 2026 03:41:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2395",
+          "name": "研華",
+          "point": "營收創新高且漲停",
+          "status": "創新高",
+          "dist": 0,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/18"
+          ]
+        },
+        {
+          "symbol": "6414",
+          "name": "樺漢",
+          "point": "強勢亮燈、在手訂單逾2800億",
+          "limitUp": false
+        },
+        {
+          "symbol": "8050",
+          "name": "廣積",
+          "point": "盤中攻上漲停",
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 5,
+          "luwd": [
+            "12/18",
+            "12/17",
+            "12/16",
+            "12/15",
+            "12/14"
+          ]
+        },
+        {
+          "symbol": "6206",
+          "name": "飛捷",
+          "point": "盤中攻上漲停",
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 1,
+          "luwd": [
+            "12/18"
+          ]
+        },
+        {
+          "symbol": "8114",
+          "name": "振樺電",
+          "point": "維持逾7%漲幅",
+          "limitUp": false
+        },
+        {
+          "symbol": "3088",
+          "name": "艾訊",
+          "point": "維持逾7%漲幅",
+          "limitUp": false
+        },
+        {
+          "symbol": "3479",
+          "name": "安勤",
+          "point": "上漲逾5%",
+          "limitUp": false
+        },
+        {
+          "symbol": "3022",
+          "name": "威強電",
+          "point": "上漲逾5%",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        }
+      ],
+      "background": "工業電腦搭上邊緣AI、機器人與半導體擴廠需求，產業具備高可靠度與客製化優勢，迎來成長動能。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxQOFFVcG04ZmdnNW40Z0lERDRNRjRkSUZZT1VYWXZXa1BZOGdORnZJSGcwdXJtUzV5SFc1WmF2Um5CajVRRHBQNnFwSzlVb3Q5UTUzZ0ZXbGF0eDUxUUg0eVlpY1JEemprZTd6RURvRTlkc2QzdDluLTBoaExaUnZDSGtzdzQ3WEZn",
+      "tkey": "熱門族群美光財報亮眼盤後卻重挫台系記憶體股被施累",
+      "title": "《熱門族群》美光財報亮眼盤後卻重挫 台系記憶體股被施累 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6395445001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Fri, 18 Dec 2026 02:01:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2344",
+          "name": "華邦電",
+          "point": "美光財報後重挫拖累下跌",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/17",
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "2408",
+          "name": "南亞科",
+          "point": "美光財報後重挫拖累下跌",
+          "limitUp": false
+        },
+        {
+          "symbol": "2337",
+          "name": "旺宏",
+          "point": "記憶體族群翻黑跌近3%",
+          "limitUp": false
+        },
+        {
+          "symbol": "5289",
+          "name": "宜鼎",
+          "point": "模組廠齊步翻黑",
+          "limitUp": false
+        },
+        {
+          "symbol": "3260",
+          "name": "威剛",
+          "point": "模組廠齊步翻黑",
+          "limitUp": false
+        },
+        {
+          "symbol": "3006",
+          "name": "晶豪科",
+          "point": "模組廠齊步翻黑",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "4967",
+          "name": "十銓",
+          "point": "模組廠齊步翻黑",
+          "limitUp": false
+        },
+        {
+          "symbol": "2451",
+          "name": "創見",
+          "point": "逆勢抗跌走揚",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/17",
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "8088",
+          "name": "品安",
+          "point": "逆勢抗跌走揚",
+          "limitUp": false
+        }
+      ],
+      "background": "美光財報雖亮眼但盤後重挫，引發市場對記憶體價格與獲利見頂疑慮，台系記憶體族群賣壓出籠。",
+      "themeTags": [
+        "國際大廠",
+        "需求驅動",
+        "循環位置"
+      ]
+    }
+  ]
+}
