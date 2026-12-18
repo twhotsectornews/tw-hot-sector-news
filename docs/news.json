@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-18T17:42:56.630+08:00",
-  "generatedAt": "2026-12-18T09:42:56.630Z",
+  "asOf": "2026-12-18T18:46:02.103+08:00",
+  "generatedAt": "2026-12-18T10:46:02.103Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -453,6 +453,20 @@
   ],
   "news": [
     {
+      "gid": "CBMiS0FVX3lxTE9sYVE3b3k4Q21wNmtnZVg3bmNMYllPYUpKSlloTE1RTjV4djFnNXNINXg5aDZWYVhvdEZvZk83eWE4SWU5c010UWdIbw",
+      "tkey": "鋒燦晶算師跨年封關倒數8天！還有做夢行情嗎？揭末班車佈局資安、機器人2大熱門族群快狠準打了就跑搶紅包",
+      "title": "《鋒燦晶算師》跨年封關倒數8天！還有做夢行情嗎？揭末班車佈局資安、機器人2大熱門族群「快狠準打了就跑」搶紅包 - FTNN 新聞網",
+      "url": "https://www.ftnn.com.tw/news/606451",
+      "source": "FTNN 新聞網",
+      "pubDate": "Fri, 18 Dec 2026 10:35:00 GMT",
+      "stocks": [],
+      "background": "跨年封關倒數受國安基金護盤帶動，資安與機器人題材吸引資金短線點火，操作宜快進快出。",
+      "themeTags": [
+        "政策關稅",
+        "需求驅動"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxPcHZzeW5UYnBIMXBab0xncldZeENJWDcySkU4Q0YzWXNENm8wemdEWFgxNmMxNk9kYnNObmprcnBjU01mRlNNSDZTUkdqa290ZFhmZzRFSEt0X01fdzVCQTVTX0dOaVZHc0pWdXFfUnNSSGNDcWw4OEJac3ZqdU1IcWxNcy1aX0lE",
       "tkey": "熱門族群五大高價股衝高變臉信驊收跌3%最傷、世芯-KY獨撐紅盤",
       "title": "《熱門族群》五大高價股衝高變臉 信驊收跌3%最傷、世芯-KY獨撐紅盤 - 富聯網",
@@ -538,10 +552,9 @@
           "point": "盤中攻上漲停",
           "limitUp": true,
           "pct": 9.8,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/17",
-            "12/16",
             "12/15",
             "12/14",
             "12/11"
