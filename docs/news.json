@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-19T12:02:09.843+08:00",
-  "generatedAt": "2026-12-19T04:02:09.843Z",
+  "asOf": "2026-12-19T13:02:56.873+08:00",
+  "generatedAt": "2026-12-19T05:02:56.873Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -165,22 +165,6 @@
         "12/15",
         "12/14",
         "12/11"
-      ]
-    },
-    {
-      "symbol": "3661",
-      "name": "世芯-KY",
-      "days": 3,
-      "dates": [
-        "12/18",
-        "12/17",
-        "12/16"
-      ],
-      "mentions": 3,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "12/16"
       ]
     },
     {
@@ -445,6 +429,16 @@
         "12/17"
       ],
       "mentions": 2
+    },
+    {
+      "symbol": "4903",
+      "name": "聯光通",
+      "days": 2,
+      "dates": [
+        "12/18",
+        "12/17"
+      ],
+      "mentions": 2
     }
   ],
   "news": [
@@ -597,6 +591,20 @@
       "themeTags": [
         "需求驅動",
         "國際大廠"
+      ]
+    },
+    {
+      "gid": "CBMiTEFVX3lxTFBXUmFOTDVqWl9jb3VaR3BGNGxtSGtCVmstWk1VSmdXZ3VBcXhIblBCbklXeUtVWUdWRTlTa3I0LVlrNWNrbXpvVWpnV1Y",
+      "tkey": "1218台股熱門族群與個股分析_PCB載板領漲，AI電子供應鏈回溫，記憶體分化",
+      "title": "1218 台股熱門族群與個股分析_PCB載板領漲，AI電子供應鏈回溫，記憶體分化 - 聚財網",
+      "url": "https://news.wearn.com/c2170548.html",
+      "source": "聚財網",
+      "pubDate": "Fri, 18 Dec 2026 05:34:41 GMT",
+      "stocks": [],
+      "background": "PCB載板與AI電子供應鏈受惠伺服器與高效運算需求回溫，整體景氣逐步自谷底復甦。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-19T04:02:09.837Z",
+  "updatedAt": "2026-12-19T05:02:56.870Z",
   "news": [
     {
       "gid": "CBMiS0FVX3lxTE9sYVE3b3k4Q21wNmtnZVg3bmNMYllPYUpKSlloTE1RTjV4djFnNXNINXg5aDZWYVhvdEZvZk83eWE4SWU5c010UWdIbw",
@@ -116,6 +116,20 @@
       "themeTags": [
         "需求驅動",
         "國際大廠"
+      ]
+    },
+    {
+      "gid": "CBMiTEFVX3lxTFBXUmFOTDVqWl9jb3VaR3BGNGxtSGtCVmstWk1VSmdXZ3VBcXhIblBCbklXeUtVWUdWRTlTa3I0LVlrNWNrbXpvVWpnV1Y",
+      "tkey": "1218台股熱門族群與個股分析_PCB載板領漲，AI電子供應鏈回溫，記憶體分化",
+      "title": "1218 台股熱門族群與個股分析_PCB載板領漲，AI電子供應鏈回溫，記憶體分化 - 聚財網",
+      "url": "https://news.wearn.com/c2170548.html",
+      "source": "聚財網",
+      "pubDate": "Fri, 18 Dec 2026 05:34:41 GMT",
+      "stocks": [],
+      "background": "PCB載板與AI電子供應鏈受惠伺服器與高效運算需求回溫，整體景氣逐步自谷底復甦。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
       ]
     },
     {
