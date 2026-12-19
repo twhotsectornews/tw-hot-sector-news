@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-19T17:42:49.334+08:00",
-  "generatedAt": "2026-12-19T09:42:49.334Z",
+  "asOf": "2026-12-19T18:42:23.382+08:00",
+  "generatedAt": "2026-12-19T10:42:23.382Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -197,6 +197,20 @@
         "12/14",
         "12/11"
       ]
+    },
+    {
+      "symbol": "2412",
+      "name": "中華電",
+      "days": 3,
+      "dates": [
+        "12/19",
+        "12/16",
+        "12/15"
+      ],
+      "mentions": 3,
+      "status": "逼近新高",
+      "dist": -1.1,
+      "limitUp": false
     },
     {
       "symbol": "2330",
@@ -433,16 +447,6 @@
       "status": "逼近新高",
       "dist": -9.8,
       "limitUp": false
-    },
-    {
-      "symbol": "2332",
-      "name": "友訊",
-      "days": 2,
-      "dates": [
-        "12/18",
-        "12/17"
-      ],
-      "mentions": 2
     }
   ],
   "news": [
@@ -522,6 +526,44 @@
       "themeTags": [
         "國際大廠",
         "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiakFVX3lxTE9zN2tkeUJaUlN3SlN3MkdhcXc5UnFsWUNGWjFJazZacDN5M0M0UkRtY2gtNUxDUXdNUUtFUHJyaWs0cHFuSGxycFdwanVLbEZrSTFDbzE4MnRZZUppU2tnTnJWcXZVR3lkZ3c",
+      "tkey": "熱門族群外資回頭敲進電信三雄台灣大單日獲買超逾萬張-上市櫃",
+      "title": "《熱門族群》外資回頭敲進電信三雄台灣大單日獲買超逾萬張- 上市櫃 - 旺得富理財網",
+      "url": "https://wantrich.chinatimes.com/news/20261219900101-420101",
+      "source": "旺得富理財網",
+      "pubDate": "Sat, 19 Dec 2026 06:58:28 GMT",
+      "stocks": [
+        {
+          "symbol": "3045",
+          "name": "台灣大",
+          "point": "獲外資買超居冠",
+          "status": "逼近新高",
+          "dist": -5.9,
+          "limitUp": false
+        },
+        {
+          "symbol": "4904",
+          "name": "遠傳",
+          "point": "外資買超逾三千張",
+          "status": "高檔修正",
+          "dist": -11.5,
+          "limitUp": false
+        },
+        {
+          "symbol": "2412",
+          "name": "中華電",
+          "point": "外資買超同步收紅",
+          "status": "逼近新高",
+          "dist": -1.1,
+          "limitUp": false
+        }
+      ],
+      "background": "台股震盪之際，電信股具備營運穩定及防禦性特質，吸引資金布局防禦型標的。",
+      "themeTags": [
+        "需求驅動"
       ]
     },
     {
