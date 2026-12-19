@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T16:31:01.077Z",
+  "updatedAt": "2026-12-19T03:02:31.503Z",
   "news": [
     {
       "gid": "CBMiS0FVX3lxTE9sYVE3b3k4Q21wNmtnZVg3bmNMYllPYUpKSlloTE1RTjV4djFnNXNINXg5aDZWYVhvdEZvZk83eWE4SWU5c010UWdIbw",
@@ -14,6 +14,51 @@
       "themeTags": [
         "政策關稅",
         "需求驅動"
+      ]
+    },
+    {
+      "gid": "CBMiakFVX3lxTE5Pdy1uN2hNUmpuZUdRWVl3MkJ6ZG5pZWx1b21uNWdxcXlVOUNaNDVRUXpVNF9uQlJMVmdzTV9RcDYyUzdibkN0OFJiZmNhOFlxTm8zSTNoQVhDWjU4dGlvUTU4SGNVV29RQlE",
+      "tkey": "熱門族群台鋼集團打造AI光通訊一條龍聯光通領軍衝鋒、四檔齊揚-上市櫃",
+      "title": "《熱門族群》台鋼集團打造AI光通訊一條龍聯光通領軍衝鋒、四檔齊揚- 上市櫃 - 旺得富理財網",
+      "url": "https://wantrich.chinatimes.com/news/20261217900240-420101",
+      "source": "旺得富理財網",
+      "pubDate": "Fri, 18 Dec 2026 07:18:41 GMT",
+      "stocks": [
+        {
+          "symbol": "2332",
+          "name": "友訊",
+          "point": "產品整合與銷售核心"
+        },
+        {
+          "symbol": "6142",
+          "name": "友勁",
+          "point": "亮燈漲停、研發交換機",
+          "luw": 2,
+          "luwd": [
+            "12/16",
+            "12/15"
+          ]
+        },
+        {
+          "symbol": "6241",
+          "name": "鑫永洋",
+          "point": "亮燈漲停、聚焦光模組"
+        },
+        {
+          "symbol": "4903",
+          "name": "聯光通",
+          "point": "領軍衝鋒、大漲約7％"
+        },
+        {
+          "symbol": "5011",
+          "name": "久陽",
+          "point": "跨足半導體雷射晶片"
+        }
+      ],
+      "background": "AI算力需求攀升帶動資料中心架構朝光進銅退發展，台鋼集團攜手工研院打造AI光通訊一條鏈搶攻主權AI商機。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
       ]
     },
     {
