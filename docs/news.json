@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-19T14:02:20.053+08:00",
-  "generatedAt": "2026-12-19T06:02:20.053Z",
+  "asOf": "2026-12-19T16:48:14.902+08:00",
+  "generatedAt": "2026-12-19T08:48:14.902Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -17,6 +17,37 @@
         "12/14"
       ],
       "mentions": 5
+    },
+    {
+      "symbol": "2344",
+      "name": "華邦電",
+      "days": 4,
+      "dates": [
+        "12/19",
+        "12/18",
+        "12/17",
+        "12/15"
+      ],
+      "mentions": 4,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/17",
+        "12/16"
+      ]
+    },
+    {
+      "symbol": "2408",
+      "name": "南亞科",
+      "days": 4,
+      "dates": [
+        "12/19",
+        "12/18",
+        "12/17",
+        "12/15"
+      ],
+      "mentions": 4,
+      "limitUp": false
     },
     {
       "symbol": "2313",
@@ -166,35 +197,6 @@
         "12/14",
         "12/11"
       ]
-    },
-    {
-      "symbol": "2344",
-      "name": "華邦電",
-      "days": 3,
-      "dates": [
-        "12/18",
-        "12/17",
-        "12/15"
-      ],
-      "mentions": 3,
-      "limitUp": false,
-      "luw": 2,
-      "luwd": [
-        "12/17",
-        "12/16"
-      ]
-    },
-    {
-      "symbol": "2408",
-      "name": "南亞科",
-      "days": 3,
-      "dates": [
-        "12/18",
-        "12/17",
-        "12/15"
-      ],
-      "mentions": 3,
-      "limitUp": false
     },
     {
       "symbol": "2330",
@@ -383,6 +385,43 @@
       "dist": -6
     },
     {
+      "symbol": "3006",
+      "name": "晶豪科",
+      "days": 2,
+      "dates": [
+        "12/19",
+        "12/18"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/16"
+      ]
+    },
+    {
+      "symbol": "2337",
+      "name": "旺宏",
+      "days": 2,
+      "dates": [
+        "12/19",
+        "12/18"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "3260",
+      "name": "威剛",
+      "days": 2,
+      "dates": [
+        "12/19",
+        "12/18"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
       "symbol": "2027",
       "name": "大成鋼",
       "days": 2,
@@ -404,44 +443,87 @@
         "12/17"
       ],
       "mentions": 2
-    },
-    {
-      "symbol": "6142",
-      "name": "友勁",
-      "days": 2,
-      "dates": [
-        "12/18",
-        "12/17"
-      ],
-      "mentions": 2,
-      "luw": 2,
-      "luwd": [
-        "12/16",
-        "12/15"
-      ]
-    },
-    {
-      "symbol": "6241",
-      "name": "鑫永洋",
-      "days": 2,
-      "dates": [
-        "12/18",
-        "12/17"
-      ],
-      "mentions": 2
-    },
-    {
-      "symbol": "4903",
-      "name": "聯光通",
-      "days": 2,
-      "dates": [
-        "12/18",
-        "12/17"
-      ],
-      "mentions": 2
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxPczZrNUtqczJsZ182VnJEYWQyTTBQZmJ4RlZNNGxSbVQ2aVZjWVQtVEVrWVJvZC05VUpLZlFJNXBuNTh1QnA4N1lrOXNtZlByMGNQWl9hUWczeVpxWjJ5dkQtNGg3RmVWdG1IYnhkZWxGOEd4RVNzOENrSVVoMDZhQXk2dDZuUVNN",
+      "tkey": "熱門族群美光財報利多出盡記憶體台廠垂淚",
+      "title": "《熱門族群》美光財報利多出盡 記憶體台廠垂淚 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6396421001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Sat, 19 Dec 2026 07:22:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2344",
+          "name": "華邦電",
+          "point": "美光財報利多出盡跌停",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/17",
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "2408",
+          "name": "南亞科",
+          "point": "失守300元大跌",
+          "limitUp": false
+        },
+        {
+          "symbol": "8299",
+          "name": "群聯",
+          "point": "受記憶體雜音拖累",
+          "limitUp": false
+        },
+        {
+          "symbol": "5351",
+          "name": "鈺創",
+          "point": "記憶體族群軟腳挫跌",
+          "limitUp": false
+        },
+        {
+          "symbol": "3006",
+          "name": "晶豪科",
+          "point": "記憶體族群同步拉回",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "2337",
+          "name": "旺宏",
+          "point": "股價臉色難看拉回",
+          "limitUp": false
+        },
+        {
+          "symbol": "8271",
+          "name": "宇瞻",
+          "point": "未明確提及",
+          "limitUp": false
+        },
+        {
+          "symbol": "3260",
+          "name": "威剛",
+          "point": "多頭指標逆勢收紅",
+          "limitUp": false
+        },
+        {
+          "symbol": "6582",
+          "name": "品安",
+          "point": "力守平盤未跌",
+          "limitUp": false
+        }
+      ],
+      "background": "記憶體受美光財報引發獲利了結及研調下修產值影響，國際大廠美光股價逆勢大跌，記憶體產業面臨漲幅收斂與價格循環疑慮。",
+      "themeTags": [
+        "國際大廠",
+        "循環位置"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxPRlJmelFIc1YwbHNtVWZXWnE5UDl2LVd5azB0V0I0VFA4Vm14Q3BubkdkRk0wLVJEc1I1eDRUa2Z5RHQzV3ozb1J0UklmSFJWSTVxSUJRSlhCaUpJUzZMWWVKaFVjbEd0ZmdNS1RTR3F0eENnZ0pqcTdoMlYtX3ZVZWQ0dHFFcUN6",
       "tkey": "熱門族群利基需求撐腰鋼管族群看俏",
