@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-20T04:02:30.344Z",
+  "updatedAt": "2026-12-20T05:01:54.188Z",
   "news": [
     {
       "gid": "CBMiS0FVX3lxTE9sYVE3b3k4Q21wNmtnZVg3bmNMYllPYUpKSlloTE1RTjV4djFnNXNINXg5aDZWYVhvdEZvZk83eWE4SWU5c010UWdIbw",
@@ -10,8 +10,9 @@
       "source": "FTNN 新聞網",
       "pubDate": "Fri, 18 Dec 2026 10:35:00 GMT",
       "stocks": [],
-      "background": "跨年封關倒數，短線聚焦資安與機器人等熱門族群，採快進快出策略搶紅包行情。",
+      "background": "跨年封關倒數受國安基金護盤激勵，盤面資金輪動聚焦短線搶紅包行情，AI與機器人概念股受關注。",
       "themeTags": [
+        "政策關稅",
         "需求驅動"
       ]
     },
@@ -24,40 +25,14 @@
       "pubDate": "Fri, 18 Dec 2026 07:18:41 GMT",
       "stocks": [
         {
-          "symbol": "2332",
-          "name": "友訊",
-          "point": "AI光通訊一條龍"
-        },
-        {
-          "symbol": "6142",
-          "name": "友勁",
-          "point": "雙雙亮燈漲停",
-          "luw": 2,
-          "luwd": [
-            "12/16",
-            "12/15"
-          ]
-        },
-        {
-          "symbol": "6241",
-          "name": "鑫永洋",
-          "point": "高速光模組布局"
-        },
-        {
-          "symbol": "4903",
+          "symbol": "3234",
           "name": "聯光通",
-          "point": "領軍衝鋒大漲"
-        },
-        {
-          "symbol": "5011",
-          "name": "久陽",
-          "point": "跨足半導體晶片"
+          "point": "領軍台鋼集團AI光通訊"
         }
       ],
-      "background": "AI算力需求攀升帶動資料中心朝光進銅退發展，台鋼集團攜手工研院打造AI光通訊生態系。",
+      "background": "台鋼集團切入AI光通訊一條龍供應鏈，受惠高速傳輸需求帶動，相關個股走強。",
       "themeTags": [
-        "需求驅動",
-        "國際大廠"
+        "需求驅動"
       ]
     },
     {
@@ -128,12 +103,12 @@
         {
           "symbol": "5274",
           "name": "信驊",
-          "point": "盤中衝高反轉收跌"
+          "point": "收跌3%五大高價股最弱"
         },
         {
           "symbol": "3443",
           "name": "創意",
-          "point": "五大高價股之一",
+          "point": "高價股同步走強後震盪",
           "luw": 1,
           "luwd": [
             "12/16"
@@ -142,12 +117,12 @@
         {
           "symbol": "2059",
           "name": "川湖",
-          "point": "五大高價股之一"
+          "point": "高價股同步走強後震盪"
         },
         {
           "symbol": "3653",
           "name": "健策",
-          "point": "五大高價股之一",
+          "point": "高價股同步走強後震盪",
           "luw": 1,
           "luwd": [
             "12/17"
@@ -156,14 +131,14 @@
         {
           "symbol": "3661",
           "name": "世芯-KY",
-          "point": "獨撐紅盤抗跌",
+          "point": "獨撐紅盤抗跌表現佳",
           "luw": 1,
           "luwd": [
             "12/16"
           ]
         }
       ],
-      "background": "大盤高檔震盪，高價股面臨獲利了結調節賣壓，但ASIC晶片設計因雲端服務商自研需求持續獲青睞。",
+      "background": "台股高價AI晶片設計族群盤中衝高後遇獲利了結賣壓，雲端大廠持續自研ASIC晶片帶動中長期動能。",
       "themeTags": [
         "需求驅動",
         "國際大廠"
@@ -177,9 +152,10 @@
       "source": "聚財網",
       "pubDate": "Fri, 18 Dec 2026 05:34:41 GMT",
       "stocks": [],
-      "background": "台股隨國際股市震盪，AI電子供應鏈回溫，PCB載板領漲，內資主導歲末作帳行情。",
+      "background": "台股震盪整理，PCB載板與AI電子供應鏈回溫，記憶體族群則出現分化走勢。",
       "themeTags": [
-        "需求驅動"
+        "需求驅動",
+        "循環位置"
       ]
     },
     {
