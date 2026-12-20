@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-20T05:01:54.188Z",
+  "updatedAt": "2026-12-20T06:02:31.994Z",
   "news": [
     {
       "gid": "CBMiS0FVX3lxTE9sYVE3b3k4Q21wNmtnZVg3bmNMYllPYUpKSlloTE1RTjV4djFnNXNINXg5aDZWYVhvdEZvZk83eWE4SWU5c010UWdIbw",
@@ -10,10 +10,10 @@
       "source": "FTNN 新聞網",
       "pubDate": "Fri, 18 Dec 2026 10:35:00 GMT",
       "stocks": [],
-      "background": "跨年封關倒數受國安基金護盤激勵，盤面資金輪動聚焦短線搶紅包行情，AI與機器人概念股受關注。",
+      "background": "跨年封關倒數受國安基金護盤與做夢行情帶動，資安與機器人等題材受政策與科技趨勢驅動，短線資金輪動快速。",
       "themeTags": [
-        "政策關稅",
-        "需求驅動"
+        "需求驅動",
+        "政策關稅"
       ]
     },
     {
@@ -25,12 +25,37 @@
       "pubDate": "Fri, 18 Dec 2026 07:18:41 GMT",
       "stocks": [
         {
-          "symbol": "3234",
+          "symbol": "2332",
+          "name": "友訊",
+          "point": "產品整合與全球銷售"
+        },
+        {
+          "symbol": "6142",
+          "name": "友勁",
+          "point": "高速交換機與機櫃研發",
+          "luw": 2,
+          "luwd": [
+            "12/16",
+            "12/15"
+          ]
+        },
+        {
+          "symbol": "6241",
+          "name": "鑫永洋",
+          "point": "聚焦高速光模組應用"
+        },
+        {
+          "symbol": "4903",
           "name": "聯光通",
-          "point": "領軍台鋼集團AI光通訊"
+          "point": "領軍衝鋒光纖連接器"
+        },
+        {
+          "symbol": "5011",
+          "name": "久陽",
+          "point": "跨足半導體晶片設計"
         }
       ],
-      "background": "台鋼集團切入AI光通訊一條龍供應鏈，受惠高速傳輸需求帶動，相關個股走強。",
+      "background": "AI算力快速攀升帶動資料中心傳輸架構朝光進銅退發展，台鋼集團整合網通與材料打造AI光通訊一條龍生態系。",
       "themeTags": [
         "需求驅動"
       ]
