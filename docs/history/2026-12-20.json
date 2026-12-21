@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-21T03:09:54.907Z",
+  "news": [
+    {
+      "gid": "CBMiX0FVX3lxTE9tWE1WRnNmZ2VZNklTRUVfMmgwdFBvT2dHajk3OUo0Z2Q2cEQ2aXZHRlN4d2pyS3h3TWQ5dS1PNFhzdWs4eDBrdGczTVVUODZ6S1pvVjk4VWI0b3UzWGNz0gFkQVVfeXFMTzFPem1QZnRSZUozTjVGTjMzcVNuZmlUUDk0NEFxbnJqdWVLS3pjbFNjNnF6NUdXX1A2cGM0V0xoNVlrTzNTZ2Q5SFBiT0ZFZHRqNUVsa2RnYzluanVrSVZRM2E3aQ",
+      "tkey": "熱門族群人形機器人量產備戰工具機廠享非紅優勢",
+      "title": "熱門族群》人形機器人量產備戰 工具機廠享非紅優勢 - 自由財經",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5677289",
+      "source": "自由財經",
+      "pubDate": "Sat, 19 Dec 2026 23:05:00 GMT",
+      "stocks": [
+        {
+          "symbol": "4540",
+          "name": "全球傳動",
+          "point": "週線大漲20.88%、外資買超",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 2,
+          "luwd": [
+            "12/18",
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "1597",
+          "name": "直得",
+          "point": "亮燈漲停、半導體合作出貨",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 2,
+          "luwd": [
+            "12/18",
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "2049",
+          "name": "上銀",
+          "point": "週線漲21%、小型線軌出貨",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        }
+      ],
+      "background": "人形機器人商機發酵，美系廠商進入量產備戰階段，台廠挾帶非紅供應鏈優勢卡位傳動元件。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    },
+    {
+      "gid": "CBMiwgJBVV95cUxQWmpHUHFwUGZsdlJidFpQTkg5MTh2MndLNTNXc1o0RGFhcGdZQzVFdGVscC1HV2FpLXVWWFo5UXNiS2VtM0xzNXo1SlloSWV6S1djTXpZUGNEVU1STHNtaml1b0xZbFZ6bkROVEN2dG5RVzNVeWp3WFdYVUE4bVk4RG81RTVKMmhpTDZJcGJjbzFXUVVmeG1TODdyNkZFdUtLU0dJTXd2alJCbUpyNHN2VFpnN2NLbk56b3dIVXpZRllYX3M3MlFxZDNEYWwtUmJhTEU3TUhxeW51VmRIUEZ5YXpJWG5jVGx1WTRUVWFncGUtWkZaVHlFZFA0ZzRzb1pfaVF3SnJnR2tYOEN5dndvZ3VXd2o5d1lhSWJ2Zk9FbEdfeUtaQlNNM2VtNi1BcHJOV1RtaUNxWkRIaldORU5KcWVB",
+      "tkey": "熱門族群無人載具標案釋出概念股全面起飛",
+      "title": "熱門族群》無人載具標案釋出 概念股全面起飛 - Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/%E7%86%B1%E9%96%80%E6%97%8F%E7%BE%A4-%E7%84%A1%E4%BA%BA%E8%BC%89%E5%85%B7%E6%A8%99%E6%A1%88%E9%87%8B%E5%87%BA-%E6%A6%82%E5%BF%B5%E8%82%A1%E5%85%A8%E9%9D%A2%E8%B5%B7%E9%A3%9B-230000066.html",
+      "source": "Yahoo股市",
+      "pubDate": "Sat, 19 Dec 2026 23:00:00 GMT",
+      "stocks": [
+        {
+          "symbol": "8033",
+          "name": "雷虎",
+          "point": "軍工族群之冠、漲幅17.89%",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/15"
+          ]
+        },
+        {
+          "symbol": "2630",
+          "name": "亞航",
+          "point": "漲幅13.4%、搶攻無人機商機",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/15"
+          ]
+        },
+        {
+          "symbol": "2645",
+          "name": "長榮航太",
+          "point": "無人機概念股、漲幅7.87%",
+          "limitUp": false
+        },
+        {
+          "symbol": "5314",
+          "name": "世紀*",
+          "point": "無人機概念股、積極參與投標",
+          "limitUp": false
+        },
+        {
+          "symbol": "2634",
+          "name": "漢翔",
+          "point": "積極爭取無人機標案",
+          "limitUp": false
+        },
+        {
+          "symbol": "2208",
+          "name": "台船",
+          "point": "無人艇採購案、漲幅逾8%",
+          "limitUp": false
+        },
+        {
+          "symbol": "6753",
+          "name": "龍德造船",
+          "point": "投入水面無人載具研發",
+          "limitUp": false
+        }
+      ],
+      "background": "國防部公告無人機與無人艇採購標案釋出，概念股具低基期優勢全面起飛。",
+      "themeTags": [
+        "政策關稅",
+        "需求驅動"
+      ]
+    }
+  ]
+}
