@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-21T14:03:28.120+08:00",
-  "generatedAt": "2026-12-21T06:03:28.120Z",
+  "asOf": "2026-12-21T17:47:58.508+08:00",
+  "generatedAt": "2026-12-21T09:47:58.508Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -227,6 +227,69 @@
       "limitUp": false
     },
     {
+      "symbol": "6285",
+      "name": "啟碁",
+      "days": 2,
+      "dates": [
+        "12/21",
+        "12/16"
+      ],
+      "mentions": 2,
+      "limitUp": true,
+      "pct": 9.9,
+      "luw": 2,
+      "luwd": [
+        "12/17",
+        "12/16"
+      ]
+    },
+    {
+      "symbol": "4906",
+      "name": "正文",
+      "days": 2,
+      "dates": [
+        "12/21",
+        "12/16"
+      ],
+      "mentions": 2,
+      "limitUp": true,
+      "pct": 9.9
+    },
+    {
+      "symbol": "4979",
+      "name": "華星光",
+      "days": 2,
+      "dates": [
+        "12/21",
+        "12/17"
+      ],
+      "mentions": 2,
+      "limitUp": true,
+      "pct": 10,
+      "luw": 3,
+      "luwd": [
+        "12/18",
+        "12/17",
+        "12/14"
+      ]
+    },
+    {
+      "symbol": "6426",
+      "name": "統新",
+      "days": 2,
+      "dates": [
+        "12/21",
+        "12/17"
+      ],
+      "mentions": 2,
+      "limitUp": true,
+      "pct": 10,
+      "luw": 1,
+      "luwd": [
+        "12/17"
+      ]
+    },
+    {
       "symbol": "6770",
       "name": "力積電",
       "days": 2,
@@ -353,7 +416,14 @@
       "mentions": 2,
       "status": "創新高",
       "dist": -0.2,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 9.8,
+      "luw": 3,
+      "luwd": [
+        "12/18",
+        "12/17",
+        "12/14"
+      ]
     },
     {
       "symbol": "8272",
@@ -368,65 +438,141 @@
       "dist": 0,
       "limitUp": true,
       "pct": 9.9,
-      "luw": 5,
+      "luw": 3,
       "luwd": [
         "12/18",
         "12/17",
-        "12/16",
-        "12/15",
         "12/14"
-      ]
-    },
-    {
-      "symbol": "6414",
-      "name": "樺漢",
-      "days": 2,
-      "dates": [
-        "12/21",
-        "12/18"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "3017",
-      "name": "奇鋐",
-      "days": 2,
-      "dates": [
-        "12/21",
-        "12/16"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "6805",
-      "name": "富世達",
-      "days": 2,
-      "dates": [
-        "12/21",
-        "12/16"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "2368",
-      "name": "金像電",
-      "days": 2,
-      "dates": [
-        "12/21",
-        "12/16"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "12/17"
       ]
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxQTXZValZDeklIWjlRVmZlc245OHFWZjZ1Xy1ZVG92b29TVHlvYW9CRnRaSjZMYWg0REo1RnRUZ3dya2h2dmhGNlBjbkFROFRsR1RmSFFMUFBSdkZwQTdIRjBOSXF0cXVOdXdvdENGV3BzVDZGUGJqdlc1MEpMdHhzZlluN1NpTEpU",
+      "tkey": "熱門族群網通概念12檔亮燈！中磊法說報喜、啟碁鎖277元",
+      "title": "《熱門族群》網通概念12檔亮燈！中磊法說報喜、啟碁鎖277元 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6397905001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Mon, 21 Dec 2026 06:47:00 GMT",
+      "stocks": [
+        {
+          "symbol": "5388",
+          "name": "中磊",
+          "point": "法說報喜亮燈漲停",
+          "limitUp": true,
+          "pct": 10
+        },
+        {
+          "symbol": "6285",
+          "name": "啟碁",
+          "point": "鎖277元漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 2,
+          "luwd": [
+            "12/17",
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "3596",
+          "name": "智易",
+          "point": "收漲停價172.5元",
+          "limitUp": true,
+          "pct": 9.9
+        },
+        {
+          "symbol": "3704",
+          "name": "合勤控",
+          "point": "收漲停價50.8元",
+          "limitUp": true,
+          "pct": 9.8
+        },
+        {
+          "symbol": "4906",
+          "name": "正文",
+          "point": "收漲停價36.1元",
+          "limitUp": true,
+          "pct": 9.9
+        },
+        {
+          "symbol": "2485",
+          "name": "兆赫",
+          "point": "收漲停價34元",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "3694",
+          "name": "海華",
+          "point": "收漲停價41.4元",
+          "limitUp": true,
+          "pct": 10
+        },
+        {
+          "symbol": "3558",
+          "name": "神準",
+          "point": "收漲停價119元",
+          "limitUp": true,
+          "pct": 9.7,
+          "luw": 3,
+          "luwd": [
+            "12/18",
+            "12/17",
+            "12/14"
+          ]
+        },
+        {
+          "symbol": "2379",
+          "name": "瑞昱",
+          "point": "網通晶片股漲停",
+          "limitUp": true,
+          "pct": 10
+        },
+        {
+          "symbol": "6526",
+          "name": "達發",
+          "point": "網通晶片股漲停",
+          "status": "逼近新高",
+          "dist": -5,
+          "limitUp": true,
+          "pct": 9.9
+        },
+        {
+          "symbol": "4979",
+          "name": "華星光",
+          "point": "量子資安題材漲停",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 3,
+          "luwd": [
+            "12/18",
+            "12/17",
+            "12/14"
+          ]
+        },
+        {
+          "symbol": "6426",
+          "name": "統新",
+          "point": "量子資安題材漲停",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        }
+      ],
+      "background": "網通族群受惠有線網路升級與5G FWA等終端需求增溫，加上低軌衛星與量子資安題材發酵，帶動相關設備與晶片廠營運成長。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxNRXFwMzZhLWFERVE1aHFrVUxvN2x6cEFVQ3lvbGhjQVVwbnlJbk5HaEpJaFhZeURVMlBhbWdnR2lVT1BfT2sxTFRkRWNuR3FTTWN4R2pBeDVlek5YVDBNMUNiTWFrM0dsVFRPeFl0eGVSM01HOXJ5R1dsTUJ5RWhzRDNGZTZLcEpC",
       "tkey": "熱門族群美光財報後股價跌幅收斂台系記憶體股震盪走高",
@@ -511,13 +657,11 @@
           "name": "慶騰",
           "point": "強勢亮燈漲停",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
+          "pct": 9.8,
+          "luw": 3,
           "luwd": [
             "12/18",
             "12/17",
-            "12/16",
-            "12/15",
             "12/14"
           ]
         },
@@ -700,7 +844,14 @@
           "point": "搶先看準PQC遷移商機",
           "status": "創新高",
           "dist": -0.2,
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 3,
+          "luwd": [
+            "12/18",
+            "12/17",
+            "12/14"
+          ]
         },
         {
           "symbol": "8272",
@@ -710,12 +861,10 @@
           "dist": 0,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 5,
+          "luw": 3,
           "luwd": [
             "12/18",
             "12/17",
-            "12/16",
-            "12/15",
             "12/14"
           ]
         }
