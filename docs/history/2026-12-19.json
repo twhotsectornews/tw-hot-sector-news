@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-21T04:09:13.780Z",
+  "updatedAt": "2026-12-21T05:08:24.530Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxPczZrNUtqczJsZ182VnJEYWQyTTBQZmJ4RlZNNGxSbVQ2aVZjWVQtVEVrWVJvZC05VUpLZlFJNXBuNTh1QnA4N1lrOXNtZlByMGNQWl9hUWczeVpxWjJ5dkQtNGg3RmVWdG1IYnhkZWxGOEd4RVNzOENrSVVoMDZhQXk2dDZuUVNN",
@@ -13,7 +13,7 @@
         {
           "symbol": "2344",
           "name": "華邦電",
-          "point": "慘遭跌停重挫",
+          "point": "打入跌停重災區",
           "luw": 2,
           "luwd": [
             "12/17",
@@ -23,34 +23,29 @@
         {
           "symbol": "2408",
           "name": "南亞科",
-          "point": "失守300元大關"
+          "point": "失守300元大跌"
         },
         {
           "symbol": "8299",
           "name": "群聯",
-          "point": "股價拉回軟腳"
+          "point": "受累美光下跌"
         },
         {
           "symbol": "5351",
           "name": "鈺創",
-          "point": "跌幅逾三成"
+          "point": "股價回檔軟腳"
         },
         {
           "symbol": "3006",
           "name": "晶豪科",
-          "point": "跌幅超過三成",
+          "point": "跌幅逾3%拉回",
           "luw": 1,
           "luwd": [
             "12/16"
           ]
-        },
-        {
-          "symbol": "8271",
-          "name": "宇瞻",
-          "point": "記憶體相關個股"
         }
       ],
-      "background": "美光財報利多出盡且下一季季增幅預估下滑，加上研調機構下修產值預期，記憶體族群面臨獲利了結與循環雜音。",
+      "background": "美光財報利多出盡且財測季增幅縮小，加上研調下修NAND產值，引發記憶體族群賣壓。",
       "themeTags": [
         "國際大廠",
         "循環位置"
@@ -67,26 +62,26 @@
         {
           "symbol": "3045",
           "name": "台灣大",
-          "point": "外資買超居冠",
+          "point": "外資買超萬張居冠",
           "status": "逼近新高",
           "dist": -6.6
         },
         {
           "symbol": "4904",
           "name": "遠傳",
-          "point": "外資獲青睞",
+          "point": "外資青睞獲買超",
           "status": "高檔修正",
-          "dist": -11.5
+          "dist": -11.1
         },
         {
           "symbol": "2412",
           "name": "中華電",
-          "point": "外資買超同步收紅",
+          "point": "同步收紅獲買超",
           "status": "逼近新高",
           "dist": -1.1
         }
       ],
-      "background": "電信股具備營運相對穩定及防禦性特質，在台股震盪加劇時獲外資資金敲進布局。",
+      "background": "台股震盪加劇，電信三雄具備營運穩定及防禦性特質，獲外資資金敲進布局。",
       "themeTags": [
         "需求驅動"
       ]
