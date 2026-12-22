@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-22T17:45:21.995+08:00",
-  "generatedAt": "2026-12-22T09:45:21.995Z",
+  "asOf": "2026-12-22T17:49:36.808+08:00",
+  "generatedAt": "2026-12-22T09:49:36.808Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -63,7 +63,8 @@
       "mentions": 3,
       "status": "創新高",
       "dist": 0,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 5,
       "luwd": [
         "12/21",
@@ -214,7 +215,8 @@
       "mentions": 2,
       "status": "逼近新高",
       "dist": -7.8,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 10,
       "luw": 5,
       "luwd": [
         "12/21",
@@ -549,7 +551,8 @@
           "symbol": "6865",
           "name": "偉康科技",
           "point": "率先攻上漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/21",
@@ -563,7 +566,8 @@
           "symbol": "6898",
           "name": "程曦資訊",
           "point": "隨後跟進漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/21",
@@ -587,7 +591,8 @@
           "point": "隨後跟進漲停",
           "status": "逼近新高",
           "dist": -7.8,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/21",
@@ -603,7 +608,8 @@
           "point": "隨後跟進漲停",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/21",
@@ -630,7 +636,8 @@
           "symbol": "3664",
           "name": "安瑞-KY",
           "point": "隨後跟進漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/21",
