@@ -1,0 +1,389 @@
+{
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-22T16:40:18.768Z",
+  "news": [
+    {
+      "gid": "CBMiTEFVX3lxTE85dWloMUdsZkpLTnVUQVJmLVhudUZIcDY5ckxIcEZlXzI2c3JVUGF5LVk1bFNKVDNSNF9HVFB3cU1jZEZBQzNSdUl2Smc",
+      "tkey": "1222台股熱門族群與個股分析＿網通、IC設計與低軌衛星接棒，AI硬體資金轉向選股",
+      "title": "1222 台股熱門族群與個股分析＿網通、IC設計與低軌衛星接棒，AI硬體資金轉向選股 - 聚財網",
+      "url": "https://news.wearn.com/c2172676.html",
+      "source": "聚財網",
+      "pubDate": "Tue, 22 Dec 2026 05:12:57 GMT",
+      "stocks": [],
+      "background": "網通、IC設計與低軌衛星接棒，AI硬體資金轉向選股，網通與IC設計族群受惠相關應用需求，資金在盤面中輪動。產業隨AI硬體發展呈現多元佈局。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxQOVN1NmFGOUE3SjJQOTl6dkZ4V1BXcV8xS2JOekRyV1djcjJQOU8zeVhNTGUzc24yQkNmNUpkaGd0RUZXRERhc0h4UGplVzJaY0ZYc1lhVjJsOXpEUkVsdVQzcDFjLUdiTVB6ZlVIb3M1cG1JbFlqSmZOWk40dDhLU25GV3BXRHFE",
+      "tkey": "熱門族群台系記憶體股續強DRAM雙雄開低走高模組2檔創新高",
+      "title": "《熱門族群》台系記憶體股續強 DRAM雙雄開低走高 模組2檔創新高 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6398803001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Tue, 22 Dec 2026 03:18:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2344",
+          "name": "華邦電",
+          "point": "站穩百元大關，外資回補",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/17",
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "2408",
+          "name": "南亞科",
+          "point": "開低走高力守300元",
+          "limitUp": false
+        },
+        {
+          "symbol": "6770",
+          "name": "力積電",
+          "point": "挑戰50元關卡遇壓",
+          "limitUp": false
+        },
+        {
+          "symbol": "2451",
+          "name": "創見",
+          "point": "模組廠強勢創新高",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/17",
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "3260",
+          "name": "威剛",
+          "point": "庫藏股激勵創波段高",
+          "limitUp": false
+        },
+        {
+          "symbol": "8299",
+          "name": "群聯",
+          "point": "SSD供不應求增量補漲",
+          "limitUp": false
+        }
+      ],
+      "background": "美光財報後股價震盪，受產能排擠效應帶動，記憶體與DRAM價格看漲至明年上半年，產業正處於景氣復甦與供給吃緊循環。",
+      "themeTags": [
+        "國際大廠",
+        "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxNeHptbnRsTkYwbzhIVFdDWmlhOFNMWlVaUVdyRkhKVnR3anI2S0xBZGlqdVM2bHVNeG91eU84aWpvdG51MmpBekllTVI5cnlDXzhmaG9SX1pybHROQzJKMXNsalRmaUk2VnZuR1FLQ1NFblRMVjJvN0p6UGl0a3IyXzRDTzF3Um5R",
+      "tkey": "熱門族群資安股續強噴發偉康科技引出七顆紅燈",
+      "title": "《熱門族群》資安股續強噴發 偉康科技引出七顆紅燈 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6398727001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Tue, 22 Dec 2026 02:09:00 GMT",
+      "stocks": [
+        {
+          "symbol": "6865",
+          "name": "偉康科技",
+          "point": "率先攻上漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/22",
+            "12/21",
+            "12/18",
+            "12/17",
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "6898",
+          "name": "程曦資訊",
+          "point": "隨後跟進漲停",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/22",
+            "12/21",
+            "12/18",
+            "12/17",
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "6938",
+          "name": "藍新資訊",
+          "point": "隨後跟進漲停",
+          "status": "逼近新高",
+          "dist": -4.4,
+          "limitUp": false
+        },
+        {
+          "symbol": "6697",
+          "name": "東捷資訊",
+          "point": "隨後跟進漲停",
+          "status": "逼近新高",
+          "dist": -7.8,
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/22",
+            "12/21",
+            "12/18",
+            "12/17",
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "8272",
+          "name": "全景軟體",
+          "point": "隨後跟進漲停",
+          "status": "創新高",
+          "dist": 0,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/22",
+            "12/21",
+            "12/18",
+            "12/17",
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "2471",
+          "name": "資通",
+          "point": "隨後跟進漲停",
+          "status": "逼近新高",
+          "dist": -6,
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "3664",
+          "name": "安瑞-KY",
+          "point": "隨後跟進漲停",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/22",
+            "12/21",
+            "12/18",
+            "12/17",
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "7765",
+          "name": "中華資安",
+          "point": "股價創高站上600元",
+          "status": "逼近新高",
+          "dist": -5.1,
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/21",
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "6245",
+          "name": "立端",
+          "point": "同步大漲逼近半根漲停",
+          "status": "逼近新高",
+          "dist": -5.1,
+          "limitUp": false
+        },
+        {
+          "symbol": "6590",
+          "name": "普鴻",
+          "point": "同步大漲逼近半根漲停",
+          "status": "逼近新高",
+          "dist": -6.6,
+          "limitUp": false
+        },
+        {
+          "symbol": "6163",
+          "name": "華電網",
+          "point": "同步大漲逼近半根漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "3529",
+          "name": "力旺",
+          "point": "晶片資安題材創近七月高",
+          "limitUp": false
+        },
+        {
+          "symbol": "8299",
+          "name": "群聯",
+          "point": "進軍後量子資安放量漲",
+          "limitUp": false
+        }
+      ],
+      "background": "全球資安威脅擴大與AI技術普及，帶動企業與政府加速升級防禦機制，國內資安產值持續擴大。",
+      "themeTags": [
+        "需求驅動",
+        "政策關稅"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxNTFlyS2lQaVdoNGMwdjBQeUhxRGFPRXVLc0VfN29yd2xmRU5WeXRFQ2FrWWdsb0FlUTBNRmg3QTZ4Ui1CQmdxZUZMcjZlMGEyb2t5dExOallaTjZGVW95d2ZoaEdCNFBOajVvT2JHZ3F4bUp2ZDRGbkhqOGdqMk1vdlpzMUNPNExk",
+      "tkey": "熱門族群網通股漲停潮再起！中磊、智易、合勤控聯手飆股價",
+      "title": "《熱門族群》網通股漲停潮再起！中磊、智易、合勤控聯手飆股價 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6398688001&PU=0031",
+      "source": "富聯網",
+      "pubDate": "Tue, 22 Dec 2026 01:45:00 GMT",
+      "stocks": [
+        {
+          "symbol": "5388",
+          "name": "中磊",
+          "point": "後量子題材帶動亮燈漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 2,
+          "luwd": [
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "3596",
+          "name": "智易",
+          "point": "寬頻固網需求帶動漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 2,
+          "luwd": [
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "3704",
+          "name": "合勤控",
+          "point": "資安及網通設備商機飆漲",
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 2,
+          "luwd": [
+            "12/22",
+            "12/21"
+          ]
+        }
+      ],
+      "background": "後量子密碼學題材發酵，加上AI應用擴大至終端，推升電信設備及網路基礎設施升級換機需求。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxOcWZ0M0xZLWdWTGtwVWpjZGIyUEhsaWloTFYyYTZVN0ZrZDFnSFZabm9PX2dEak85cXZzT0dkTHYyV0ZLaDRfS2ZsX0tTamE3cDdxek5nY2dLbF9VY0dTaXVQa19kR21XLWxpanY3NVY3UVo5d3FlSVplbTBVWlFtUEp3cEJLbTNN",
+      "tkey": "熱門族群公共工程旺營造廠案量新高",
+      "title": "《熱門族群》公共工程旺 營造廠案量新高 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6398547001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Tue, 22 Dec 2026 00:03:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2516",
+          "name": "新建",
+          "point": "在建合約案量達800億",
+          "limitUp": false
+        },
+        {
+          "symbol": "5521",
+          "name": "工信工程",
+          "point": "在建工程合約總額破千億",
+          "limitUp": false
+        },
+        {
+          "symbol": "9933",
+          "name": "中鼎",
+          "point": "在建工程金額創新高",
+          "status": "逼近新高",
+          "dist": -7.8,
+          "limitUp": false
+        }
+      ],
+      "background": "政府持續推進軌道建設、以氣代煤及社會住宅等公共工程預算，帶動承攬營造廠在建案量創新高。",
+      "themeTags": [
+        "需求驅動",
+        "政策關稅"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxPRDFuZmxWZE1INUlCNGtNYnZyR3UtckwyS1JEOTRHTlp1UEhzaUFwRkhBdHRTbTBnTGRMYmVFd0ZDUnZJMC1jMTlSbGxuaVNsdDQ2Mmx2Ym9UOHJUcDc2b19ZX3RSenZISTlnaHRjcnduR1FZdVI2bmI4Z2lYN0J3TXUtWXF1Tzlu",
+      "tkey": "熱門族群啖光通訊商機台表科、達發受寵",
+      "title": "《熱門族群》啖光通訊商機 台表科、達發受寵 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6398523001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Mon, 21 Dec 2026 23:56:00 GMT",
+      "stocks": [
+        {
+          "symbol": "6278",
+          "name": "台表科",
+          "point": "光通訊業務成長獲利看增",
+          "limitUp": false
+        },
+        {
+          "symbol": "6526",
+          "name": "達發",
+          "point": "單通道100G有望提前放量",
+          "status": "創新高",
+          "dist": 0,
+          "limitUp": true,
+          "pct": 10,
+          "luw": 2,
+          "luwd": [
+            "12/22",
+            "12/21"
+          ]
+        }
+      ],
+      "background": "受惠於資料中心與光通訊商機挹注，供應鏈淡季不淡，高階產品出貨比重快速提升。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxQQ29CclZuUVdnMWZ2ZUJFTHp3NkpEdC1CTE9WUUxWdUQ5eXhRQk9xQ2RYcHYxWEhZd0s4RVU2U3ZOeHktdmluQjhJQ3BlbW1tWlREOEpWSU5UeUxmLWVxRWZHSERSQnRUcEJGNExKcC1xM2xfeVgzdmNjM0M1ejNzOUZSelBNb0pR",
+      "tkey": "熱門族群POWERUP！晶圓雙雄揭長期營運目標",
+      "title": "《熱門族群》POWER UP！晶圓雙雄揭長期營運目標 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6398413001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Mon, 21 Dec 2026 23:37:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "公布長期美元營收年複合成",
+          "limitUp": false
+        },
+        {
+          "symbol": "2303",
+          "name": "聯電",
+          "point": "預期未來三年營收將優於市",
+          "limitUp": false
+        }
+      ],
+      "background": "證交所推動企業價值提升計畫，晶圓雙雄配合揭露長期營運財務預測，展現強烈作多企圖心。",
+      "themeTags": [
+        "政策關稅",
+        "循環位置"
+      ]
+    }
+  ]
+}
