@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-22T06:05:40.522Z",
+  "updatedAt": "2026-12-22T09:45:21.993Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQTXZValZDeklIWjlRVmZlc245OHFWZjZ1Xy1ZVG92b29TVHlvYW9CRnRaSjZMYWg0REo1RnRUZ3dya2h2dmhGNlBjbkFROFRsR1RmSFFMUFBSdkZwQTdIRjBOSXF0cXVOdXdvdENGV3BzVDZGUGJqdlc1MEpMdHhzZlluN1NpTEpU",
@@ -96,9 +96,10 @@
           "point": "收漲停價119元",
           "limitUp": true,
           "pct": 9.7,
-          "luw": 4,
+          "luw": 5,
           "luwd": [
             "12/21",
+            "12/18",
             "12/17",
             "12/16",
             "12/15"
@@ -135,14 +136,7 @@
           "name": "華星光",
           "point": "量子資安題材漲停",
           "limitUp": true,
-          "pct": 10,
-          "luw": 4,
-          "luwd": [
-            "12/21",
-            "12/17",
-            "12/16",
-            "12/15"
-          ]
+          "pct": 10
         },
         {
           "symbol": "6426",
@@ -247,14 +241,7 @@
           "name": "慶騰",
           "point": "強勢亮燈漲停",
           "limitUp": true,
-          "pct": 9.8,
-          "luw": 4,
-          "luwd": [
-            "12/21",
-            "12/17",
-            "12/16",
-            "12/15"
-          ]
+          "pct": 9.8
         },
         {
           "symbol": "4540",
@@ -438,14 +425,7 @@
           "status": "創新高",
           "dist": -0.2,
           "limitUp": true,
-          "pct": 9.8,
-          "luw": 4,
-          "luwd": [
-            "12/21",
-            "12/17",
-            "12/16",
-            "12/15"
-          ]
+          "pct": 9.8
         },
         {
           "symbol": "8272",
@@ -455,9 +435,10 @@
           "dist": 0,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 4,
+          "luw": 5,
           "luwd": [
             "12/21",
+            "12/18",
             "12/17",
             "12/16",
             "12/15"
