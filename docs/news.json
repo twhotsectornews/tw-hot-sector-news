@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-22T11:06:39.877+08:00",
-  "generatedAt": "2026-12-22T03:06:39.877Z",
+  "asOf": "2026-12-22T12:09:44.592+08:00",
+  "generatedAt": "2026-12-22T04:09:44.592Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -9,14 +9,15 @@
     {
       "symbol": "2344",
       "name": "華邦電",
-      "days": 4,
+      "days": 5,
       "dates": [
+        "12/22",
         "12/21",
         "12/19",
         "12/18",
         "12/17"
       ],
-      "mentions": 4,
+      "mentions": 5,
       "limitUp": false,
       "luw": 2,
       "luwd": [
@@ -27,14 +28,27 @@
     {
       "symbol": "2408",
       "name": "南亞科",
-      "days": 4,
+      "days": 5,
       "dates": [
+        "12/22",
         "12/21",
         "12/19",
         "12/18",
         "12/17"
       ],
-      "mentions": 4,
+      "mentions": 5,
+      "limitUp": false
+    },
+    {
+      "symbol": "3260",
+      "name": "威剛",
+      "days": 3,
+      "dates": [
+        "12/22",
+        "12/21",
+        "12/18"
+      ],
+      "mentions": 3,
       "limitUp": false
     },
     {
@@ -89,6 +103,17 @@
         "12/22",
         "12/17",
         "12/16"
+      ],
+      "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "8299",
+      "name": "群聯",
+      "days": 2,
+      "dates": [
+        "12/22",
+        "12/19"
       ],
       "mentions": 3,
       "limitUp": false
@@ -158,6 +183,33 @@
         "12/16"
       ],
       "mentions": 3
+    },
+    {
+      "symbol": "6770",
+      "name": "力積電",
+      "days": 2,
+      "dates": [
+        "12/22",
+        "12/21"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "2451",
+      "name": "創見",
+      "days": 2,
+      "dates": [
+        "12/22",
+        "12/18"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/17",
+        "12/16"
+      ]
     },
     {
       "symbol": "6697",
@@ -234,17 +286,6 @@
         "12/16",
         "12/15"
       ]
-    },
-    {
-      "symbol": "8299",
-      "name": "群聯",
-      "days": 2,
-      "dates": [
-        "12/22",
-        "12/19"
-      ],
-      "mentions": 2,
-      "limitUp": false
     },
     {
       "symbol": "5388",
@@ -392,17 +433,6 @@
       "limitUp": false
     },
     {
-      "symbol": "3260",
-      "name": "威剛",
-      "days": 2,
-      "dates": [
-        "12/21",
-        "12/18"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
       "symbol": "2359",
       "name": "所羅門",
       "days": 2,
@@ -451,44 +481,70 @@
         "12/21",
         "12/18"
       ]
-    },
-    {
-      "symbol": "2049",
-      "name": "上銀",
-      "days": 2,
-      "dates": [
-        "12/21",
-        "12/20"
-      ],
-      "mentions": 2,
-      "status": "逼近新高",
-      "dist": -9.7,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 2,
-      "luwd": [
-        "12/21",
-        "12/17"
-      ]
-    },
-    {
-      "symbol": "1597",
-      "name": "直得",
-      "days": 2,
-      "dates": [
-        "12/21",
-        "12/20"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 2,
-      "luwd": [
-        "12/18",
-        "12/17"
-      ]
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxQOVN1NmFGOUE3SjJQOTl6dkZ4V1BXcV8xS2JOekRyV1djcjJQOU8zeVhNTGUzc24yQkNmNUpkaGd0RUZXRERhc0h4UGplVzJaY0ZYc1lhVjJsOXpEUkVsdVQzcDFjLUdiTVB6ZlVIb3M1cG1JbFlqSmZOWk40dDhLU25GV3BXRHFE",
+      "tkey": "熱門族群台系記憶體股續強DRAM雙雄開低走高模組2檔創新高",
+      "title": "《熱門族群》台系記憶體股續強 DRAM雙雄開低走高 模組2檔創新高 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6398803001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Tue, 22 Dec 2026 03:18:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2344",
+          "name": "華邦電",
+          "point": "站穩百元大關，外資回補",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/17",
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "2408",
+          "name": "南亞科",
+          "point": "開低走高力守300元",
+          "limitUp": false
+        },
+        {
+          "symbol": "6770",
+          "name": "力積電",
+          "point": "挑戰50元關卡遇壓",
+          "limitUp": false
+        },
+        {
+          "symbol": "2451",
+          "name": "創見",
+          "point": "模組廠強勢創新高",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/17",
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "3260",
+          "name": "威剛",
+          "point": "庫藏股激勵創波段高",
+          "limitUp": false
+        },
+        {
+          "symbol": "8299",
+          "name": "群聯",
+          "point": "SSD供不應求增量補漲",
+          "limitUp": false
+        }
+      ],
+      "background": "美光財報後股價震盪，受產能排擠效應帶動，記憶體與DRAM價格看漲至明年上半年，產業正處於景氣復甦與供給吃緊循環。",
+      "themeTags": [
+        "國際大廠",
+        "循環位置"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxNeHptbnRsTkYwbzhIVFdDWmlhOFNMWlVaUVdyRkhKVnR3anI2S0xBZGlqdVM2bHVNeG91eU84aWpvdG51MmpBekllTVI5cnlDXzhmaG9SX1pybHROQzJKMXNsalRmaUk2VnZuR1FLQ1NFblRMVjJvN0p6UGl0a3IyXzRDTzF3Um5R",
       "tkey": "熱門族群資安股續強噴發偉康科技引出七顆紅燈",
