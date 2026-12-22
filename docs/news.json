@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-22T12:09:44.592+08:00",
-  "generatedAt": "2026-12-22T04:09:44.592Z",
+  "asOf": "2026-12-22T13:11:21.913+08:00",
+  "generatedAt": "2026-12-22T05:11:21.913Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -296,8 +296,7 @@
         "12/21"
       ],
       "mentions": 2,
-      "limitUp": true,
-      "pct": 9.9,
+      "limitUp": false,
       "luw": 1,
       "luwd": [
         "12/21"
@@ -327,7 +326,8 @@
         "12/21"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.8,
       "luw": 1,
       "luwd": [
         "12/21"
@@ -344,7 +344,8 @@
       "mentions": 2,
       "status": "創新高",
       "dist": 0,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 10,
       "luw": 1,
       "luwd": [
         "12/21"
@@ -630,7 +631,8 @@
           "symbol": "3664",
           "name": "安瑞-KY",
           "point": "隨後跟進漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/21",
@@ -730,8 +732,7 @@
           "symbol": "5388",
           "name": "中磊",
           "point": "後量子題材帶動亮燈漲停",
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 1,
           "luwd": [
             "12/21"
@@ -751,7 +752,8 @@
           "symbol": "3704",
           "name": "合勤控",
           "point": "資安及網通設備商機飆漲",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.8,
           "luw": 1,
           "luwd": [
             "12/21"
@@ -819,7 +821,8 @@
           "point": "單通道100G有望提前放量",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 1,
           "luwd": [
             "12/21"
