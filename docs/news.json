@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-22T13:11:21.913+08:00",
-  "generatedAt": "2026-12-22T05:11:21.913Z",
+  "asOf": "2026-12-22T14:05:40.526+08:00",
+  "generatedAt": "2026-12-22T06:05:40.526Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -63,11 +63,11 @@
       "mentions": 3,
       "status": "創新高",
       "dist": 0,
-      "limitUp": false,
-      "luw": 5,
+      "limitUp": true,
+      "pct": 9.9,
+      "luw": 4,
       "luwd": [
         "12/21",
-        "12/18",
         "12/17",
         "12/16",
         "12/15"
@@ -85,11 +85,11 @@
       "mentions": 3,
       "status": "逼近新高",
       "dist": -6.6,
-      "limitUp": false,
-      "luw": 5,
+      "limitUp": true,
+      "pct": 9.8,
+      "luw": 4,
       "luwd": [
         "12/21",
-        "12/18",
         "12/17",
         "12/16",
         "12/15"
@@ -222,11 +222,11 @@
       "mentions": 2,
       "status": "逼近新高",
       "dist": -7.8,
-      "limitUp": false,
-      "luw": 5,
+      "limitUp": true,
+      "pct": 9.9,
+      "luw": 4,
       "luwd": [
         "12/21",
-        "12/18",
         "12/17",
         "12/16",
         "12/15"
@@ -277,11 +277,11 @@
         "12/16"
       ],
       "mentions": 2,
-      "limitUp": false,
-      "luw": 5,
+      "limitUp": true,
+      "pct": 9.9,
+      "luw": 4,
       "luwd": [
         "12/21",
-        "12/18",
         "12/17",
         "12/16",
         "12/15"
@@ -296,7 +296,8 @@
         "12/21"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 1,
       "luwd": [
         "12/21"
@@ -311,7 +312,8 @@
         "12/21"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 1,
       "luwd": [
         "12/21"
@@ -396,10 +398,9 @@
       "mentions": 2,
       "limitUp": true,
       "pct": 10,
-      "luw": 5,
+      "luw": 4,
       "luwd": [
         "12/21",
-        "12/18",
         "12/17",
         "12/16",
         "12/15"
@@ -486,6 +487,19 @@
   ],
   "news": [
     {
+      "gid": "CBMiTEFVX3lxTE85dWloMUdsZkpLTnVUQVJmLVhudUZIcDY5ckxIcEZlXzI2c3JVUGF5LVk1bFNKVDNSNF9HVFB3cU1jZEZBQzNSdUl2Smc",
+      "tkey": "1222台股熱門族群與個股分析＿網通、IC設計與低軌衛星接棒，AI硬體資金轉向選股",
+      "title": "1222 台股熱門族群與個股分析＿網通、IC設計與低軌衛星接棒，AI硬體資金轉向選股 - 聚財網",
+      "url": "https://news.wearn.com/c2172676.html",
+      "source": "聚財網",
+      "pubDate": "Tue, 22 Dec 2026 05:12:57 GMT",
+      "stocks": [],
+      "background": "網通、IC設計與低軌衛星接棒，AI硬體資金轉向選股，網通與IC設計族群受惠相關應用需求，資金在盤面中輪動。產業隨AI硬體發展呈現多元佈局。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxQOVN1NmFGOUE3SjJQOTl6dkZ4V1BXcV8xS2JOekRyV1djcjJQOU8zeVhNTGUzc24yQkNmNUpkaGd0RUZXRERhc0h4UGplVzJaY0ZYc1lhVjJsOXpEUkVsdVQzcDFjLUdiTVB6ZlVIb3M1cG1JbFlqSmZOWk40dDhLU25GV3BXRHFE",
       "tkey": "熱門族群台系記憶體股續強DRAM雙雄開低走高模組2檔創新高",
       "title": "《熱門族群》台系記憶體股續強 DRAM雙雄開低走高 模組2檔創新高 - 富聯網",
@@ -558,11 +572,11 @@
           "symbol": "6865",
           "name": "偉康科技",
           "point": "率先攻上漲停",
-          "limitUp": false,
-          "luw": 5,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 4,
           "luwd": [
             "12/21",
-            "12/18",
             "12/17",
             "12/16",
             "12/15"
@@ -588,11 +602,11 @@
           "point": "隨後跟進漲停",
           "status": "逼近新高",
           "dist": -7.8,
-          "limitUp": false,
-          "luw": 5,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 4,
           "luwd": [
             "12/21",
-            "12/18",
             "12/17",
             "12/16",
             "12/15"
@@ -604,11 +618,11 @@
           "point": "隨後跟進漲停",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false,
-          "luw": 5,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 4,
           "luwd": [
             "12/21",
-            "12/18",
             "12/17",
             "12/16",
             "12/15"
@@ -633,10 +647,9 @@
           "point": "隨後跟進漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/21",
-            "12/18",
             "12/17",
             "12/16",
             "12/15"
@@ -661,11 +674,11 @@
           "point": "同步大漲逼近半根漲停",
           "status": "逼近新高",
           "dist": -5.1,
-          "limitUp": false,
-          "luw": 5,
+          "limitUp": true,
+          "pct": 10,
+          "luw": 4,
           "luwd": [
             "12/21",
-            "12/18",
             "12/17",
             "12/16",
             "12/15"
@@ -677,11 +690,11 @@
           "point": "同步大漲逼近半根漲停",
           "status": "逼近新高",
           "dist": -6.6,
-          "limitUp": false,
-          "luw": 5,
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 4,
           "luwd": [
             "12/21",
-            "12/18",
             "12/17",
             "12/16",
             "12/15"
@@ -697,11 +710,11 @@
           "symbol": "3529",
           "name": "力旺",
           "point": "晶片資安題材創近七月高",
-          "limitUp": false,
-          "luw": 5,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 4,
           "luwd": [
             "12/21",
-            "12/18",
             "12/17",
             "12/16",
             "12/15"
@@ -732,7 +745,8 @@
           "symbol": "5388",
           "name": "中磊",
           "point": "後量子題材帶動亮燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 1,
           "luwd": [
             "12/21"
@@ -742,7 +756,8 @@
           "symbol": "3596",
           "name": "智易",
           "point": "寬頻固網需求帶動漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 1,
           "luwd": [
             "12/21"
@@ -956,10 +971,9 @@
           "point": "收漲停價119元",
           "limitUp": true,
           "pct": 9.7,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/21",
-            "12/18",
             "12/17",
             "12/16",
             "12/15"
@@ -997,10 +1011,9 @@
           "point": "量子資安題材漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/21",
-            "12/18",
             "12/17",
             "12/16",
             "12/15"
@@ -1110,10 +1123,9 @@
           "point": "強勢亮燈漲停",
           "limitUp": true,
           "pct": 9.8,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/21",
-            "12/18",
             "12/17",
             "12/16",
             "12/15"
@@ -1302,10 +1314,9 @@
           "dist": -0.2,
           "limitUp": true,
           "pct": 9.8,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/21",
-            "12/18",
             "12/17",
             "12/16",
             "12/15"
@@ -1319,10 +1330,9 @@
           "dist": 0,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/21",
-            "12/18",
             "12/17",
             "12/16",
             "12/15"
