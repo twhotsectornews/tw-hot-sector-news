@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-23T16:31:03.193Z",
+  "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxQd3Y4a25vVlllVF83bE9uVERVQVRXNXRXbjJGZXBPTzNqYjRudGFSZzNONFFvYzRwVGlTMjZ2M0ZTOW5aQ01UWFBjMnhvV0pJXzlnUHBvV1hFek5PYURuSERsR2tNMmgxdFlIYktYZ0x6WFF2RDZZN3FxNS1FYjB2d25jd3FFTXM3",
+      "tkey": "熱門族群千金股成提款機！14檔亮綠燈跌停唯一紅光只剩藥華藥",
+      "title": "《熱門族群》千金股成提款機！14檔亮綠燈跌停 唯一紅光只剩藥華藥 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6400073001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Wed, 23 Dec 2026 05:57:00 GMT",
+      "stocks": [
+        {
+          "symbol": "5274",
+          "name": "信驊",
+          "point": "股王跌停軟腳",
+          "limitUp": false
+        },
+        {
+          "symbol": "3443",
+          "name": "創意",
+          "point": "早盤亮燈跌停",
+          "limitUp": false
+        },
+        {
+          "symbol": "3661",
+          "name": "世芯-KY",
+          "point": "早盤亮燈跌停",
+          "limitUp": false
+        },
+        {
+          "symbol": "3529",
+          "name": "力旺",
+          "point": "早盤亮燈跌停",
+          "limitUp": false
+        },
+        {
+          "symbol": "6515",
+          "name": "穎崴",
+          "point": "早盤亮燈跌停",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "3653",
+          "name": "健策",
+          "point": "早盤亮燈跌停",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "6446",
+          "name": "藥華藥",
+          "point": "盤面唯一紅光",
+          "limitUp": false
+        }
+      ],
+      "background": "美國晶片管制負面效應擴大，重創全球半導體與晶片股，導致台股千金股集體走跌。",
+      "themeTags": [
+        "政策關稅"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxPSGpRNFRWMzNmSERXMHhnRVVqUkEtTjdHSEhSYzhNRWp3dm1TeFNkUWNLVDUtR0RTVk1UMzlVU1U0cXdvUWdMT1lfOW83VExJQkQ0ekFsczdlSHQ2eTNORGtPXzVpNFVtMjFXZjJYeGtpR3pKUkNEc0dRaHQySElfSmNKMU1TS29K",
+      "tkey": "熱門族群PQC雙龍頭續飛天資安還有肉？專家這樣說",
+      "title": "《熱門族群》PQC雙龍頭續飛天 資安還有肉？專家這樣說 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6399941001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Wed, 23 Dec 2026 03:42:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "早盤下殺3%回測10日線",
+          "limitUp": false
+        },
+        {
+          "symbol": "7765",
+          "name": "中華資安",
+          "point": "亮燈攻頂創歷史高",
+          "status": "逼近新高",
+          "dist": -4.3,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 3,
+          "luwd": [
+            "12/23",
+            "12/21",
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "8272",
+          "name": "全景軟體",
+          "point": "同步漲停飛天",
+          "status": "逼近新高",
+          "dist": -1.1,
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/23",
+            "12/22",
+            "12/21",
+            "12/18",
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "6140",
+          "name": "訊達",
+          "point": "跟進閃紅燈漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/23",
+            "12/22",
+            "12/21",
+            "12/18",
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "5212",
+          "name": "凌網",
+          "point": "跟進閃紅燈漲停",
+          "status": "創新高",
+          "dist": 0,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/23",
+            "12/22",
+            "12/21",
+            "12/18",
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "7547",
+          "name": "碩網",
+          "point": "跟進閃紅燈漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/23",
+            "12/22",
+            "12/21",
+            "12/18",
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "6925",
+          "name": "意藍",
+          "point": "跟進閃紅燈漲停",
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 5,
+          "luwd": [
+            "12/23",
+            "12/22",
+            "12/21",
+            "12/18",
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "6751",
+          "name": "智聯服務",
+          "point": "跟進閃紅燈漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/23",
+            "12/22",
+            "12/21",
+            "12/18",
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "6898",
+          "name": "程曦資訊",
+          "point": "跟進閃紅燈漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/23",
+            "12/22",
+            "12/21",
+            "12/18",
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "7819",
+          "name": "精誠金融",
+          "point": "跟進閃紅燈漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/23",
+            "12/22",
+            "12/21",
+            "12/18",
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "6865",
+          "name": "偉康科技",
+          "point": "跟進閃紅燈漲停",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/23",
+            "12/22",
+            "12/21",
+            "12/18",
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "7823",
+          "name": "奧義賽博-KY",
+          "point": "跟進閃紅燈漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 3,
+          "luwd": [
+            "12/23",
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "3664",
+          "name": "安瑞-KY",
+          "point": "跟進閃紅燈漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 5,
+          "luwd": [
+            "12/23",
+            "12/22",
+            "12/21",
+            "12/18",
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "2412",
+          "name": "中華電信",
+          "point": "子公司中華資安受惠AI",
+          "status": "逼近新高",
+          "dist": -1.7,
+          "limitUp": false
+        },
+        {
+          "symbol": "2327",
+          "name": "國巨",
+          "point": "驚爆遭駭雲端資料庫",
+          "limitUp": false
+        }
+      ],
+      "background": "AI應用加速普及帶動資安需求持續升溫，加上國內資安事件頻傳與後量子密碼學發展，推動資安概念股成為台股避風港。",
+      "themeTags": [
+        "需求驅動",
+        "政策關稅"
+      ]
+    }
+  ]
+}
