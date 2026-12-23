@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-23T14:03:46.358+08:00",
-  "generatedAt": "2026-12-23T06:03:46.358Z",
+  "asOf": "2026-12-23T17:22:43.458+08:00",
+  "generatedAt": "2026-12-23T09:22:43.458Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -40,6 +40,22 @@
       "limitUp": false
     },
     {
+      "symbol": "3653",
+      "name": "健策",
+      "days": 3,
+      "dates": [
+        "12/23",
+        "12/21",
+        "12/18"
+      ],
+      "mentions": 4,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/17"
+      ]
+    },
+    {
       "symbol": "2330",
       "name": "台積電",
       "days": 3,
@@ -64,12 +80,11 @@
       "status": "逼近新高",
       "dist": -1.1,
       "limitUp": true,
-      "pct": 9.9,
-      "luw": 5,
+      "pct": 10,
+      "luw": 4,
       "luwd": [
         "12/22",
         "12/21",
-        "12/18",
         "12/17",
         "12/16"
       ]
@@ -87,6 +102,47 @@
       "limitUp": false
     },
     {
+      "symbol": "5274",
+      "name": "信驊",
+      "days": 2,
+      "dates": [
+        "12/23",
+        "12/18"
+      ],
+      "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "3443",
+      "name": "創意",
+      "days": 2,
+      "dates": [
+        "12/23",
+        "12/18"
+      ],
+      "mentions": 3,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/16"
+      ]
+    },
+    {
+      "symbol": "3661",
+      "name": "世芯-KY",
+      "days": 2,
+      "dates": [
+        "12/23",
+        "12/18"
+      ],
+      "mentions": 3,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/16"
+      ]
+    },
+    {
       "symbol": "8299",
       "name": "群聯",
       "days": 2,
@@ -98,19 +154,15 @@
       "limitUp": false
     },
     {
-      "symbol": "3653",
-      "name": "健策",
+      "symbol": "3529",
+      "name": "力旺",
       "days": 2,
       "dates": [
-        "12/21",
-        "12/18"
+        "12/23",
+        "12/22"
       ],
-      "mentions": 3,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "12/17"
-      ]
+      "mentions": 2,
+      "limitUp": false
     },
     {
       "symbol": "7765",
@@ -141,12 +193,11 @@
       ],
       "mentions": 2,
       "limitUp": true,
-      "pct": 10,
-      "luw": 5,
+      "pct": 9.9,
+      "luw": 4,
       "luwd": [
         "12/22",
         "12/21",
-        "12/18",
         "12/17",
         "12/16"
       ]
@@ -161,12 +212,11 @@
       ],
       "mentions": 2,
       "limitUp": true,
-      "pct": 9.9,
-      "luw": 5,
+      "pct": 10,
+      "luw": 4,
       "luwd": [
         "12/22",
         "12/21",
-        "12/18",
         "12/17",
         "12/16"
       ]
@@ -198,12 +248,11 @@
       ],
       "mentions": 2,
       "limitUp": true,
-      "pct": 10,
-      "luw": 5,
+      "pct": 9.9,
+      "luw": 4,
       "luwd": [
         "12/22",
         "12/21",
-        "12/18",
         "12/17",
         "12/16"
       ]
@@ -420,60 +469,81 @@
         "12/21",
         "12/17"
       ]
-    },
-    {
-      "symbol": "1597",
-      "name": "直得",
-      "days": 2,
-      "dates": [
-        "12/21",
-        "12/20"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 2,
-      "luwd": [
-        "12/18",
-        "12/17"
-      ]
-    },
-    {
-      "symbol": "6414",
-      "name": "樺漢",
-      "days": 2,
-      "dates": [
-        "12/21",
-        "12/18"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "3006",
-      "name": "晶豪科",
-      "days": 2,
-      "dates": [
-        "12/19",
-        "12/18"
-      ],
-      "mentions": 2,
-      "luw": 1,
-      "luwd": [
-        "12/16"
-      ]
-    },
-    {
-      "symbol": "2332",
-      "name": "友訊",
-      "days": 2,
-      "dates": [
-        "12/18",
-        "12/17"
-      ],
-      "mentions": 2
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxQd3Y4a25vVlllVF83bE9uVERVQVRXNXRXbjJGZXBPTzNqYjRudGFSZzNONFFvYzRwVGlTMjZ2M0ZTOW5aQ01UWFBjMnhvV0pJXzlnUHBvV1hFek5PYURuSERsR2tNMmgxdFlIYktYZ0x6WFF2RDZZN3FxNS1FYjB2d25jd3FFTXM3",
+      "tkey": "熱門族群千金股成提款機！14檔亮綠燈跌停唯一紅光只剩藥華藥",
+      "title": "《熱門族群》千金股成提款機！14檔亮綠燈跌停 唯一紅光只剩藥華藥 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6400073001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Wed, 23 Dec 2026 05:57:00 GMT",
+      "stocks": [
+        {
+          "symbol": "5274",
+          "name": "信驊",
+          "point": "股王跌停軟腳",
+          "limitUp": false
+        },
+        {
+          "symbol": "3443",
+          "name": "創意",
+          "point": "早盤亮燈跌停",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "3661",
+          "name": "世芯-KY",
+          "point": "早盤亮燈跌停",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/16"
+          ]
+        },
+        {
+          "symbol": "3529",
+          "name": "力旺",
+          "point": "早盤亮燈跌停",
+          "limitUp": false
+        },
+        {
+          "symbol": "6515",
+          "name": "穎崴",
+          "point": "早盤亮燈跌停",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "3653",
+          "name": "健策",
+          "point": "早盤亮燈跌停",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "6446",
+          "name": "藥華藥",
+          "point": "盤面唯一紅光",
+          "limitUp": false
+        }
+      ],
+      "background": "美國晶片管制負面效應擴大，重創全球半導體與晶片股，導致台股千金股集體走跌。",
+      "themeTags": [
+        "政策關稅"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxPSGpRNFRWMzNmSERXMHhnRVVqUkEtTjdHSEhSYzhNRWp3dm1TeFNkUWNLVDUtR0RTVk1UMzlVU1U0cXdvUWdMT1lfOW83VExJQkQ0ekFsczdlSHQ2eTNORGtPXzVpNFVtMjFXZjJYeGtpR3pKUkNEc0dRaHQySElfSmNKMU1TS29K",
       "tkey": "熱門族群PQC雙龍頭續飛天資安還有肉？專家這樣說",
@@ -509,12 +579,11 @@
           "status": "逼近新高",
           "dist": -1.1,
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
+          "pct": 10,
+          "luw": 4,
           "luwd": [
             "12/22",
             "12/21",
-            "12/18",
             "12/17",
             "12/16"
           ]
@@ -523,7 +592,15 @@
           "symbol": "6140",
           "name": "訊達",
           "point": "跟進閃紅燈漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 4,
+          "luwd": [
+            "12/22",
+            "12/21",
+            "12/17",
+            "12/16"
+          ]
         },
         {
           "symbol": "5212",
@@ -532,12 +609,11 @@
           "status": "創新高",
           "dist": 0,
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
+          "pct": 9.9,
+          "luw": 4,
           "luwd": [
             "12/22",
             "12/21",
-            "12/18",
             "12/17",
             "12/16"
           ]
@@ -548,11 +624,10 @@
           "point": "跟進閃紅燈漲停",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/22",
             "12/21",
-            "12/18",
             "12/17",
             "12/16"
           ]
@@ -561,25 +636,40 @@
           "symbol": "6925",
           "name": "意藍",
           "point": "跟進閃紅燈漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 4,
+          "luwd": [
+            "12/22",
+            "12/21",
+            "12/17",
+            "12/16"
+          ]
         },
         {
           "symbol": "6751",
           "name": "智聯服務",
           "point": "跟進閃紅燈漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 4,
+          "luwd": [
+            "12/22",
+            "12/21",
+            "12/17",
+            "12/16"
+          ]
         },
         {
           "symbol": "6898",
           "name": "程曦資訊",
           "point": "跟進閃紅燈漲停",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
+          "pct": 9.9,
+          "luw": 4,
           "luwd": [
             "12/22",
             "12/21",
-            "12/18",
             "12/17",
             "12/16"
           ]
@@ -590,11 +680,10 @@
           "point": "跟進閃紅燈漲停",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/22",
             "12/21",
-            "12/18",
             "12/17",
             "12/16"
           ]
@@ -604,12 +693,11 @@
           "name": "偉康科技",
           "point": "跟進閃紅燈漲停",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
+          "pct": 10,
+          "luw": 4,
           "luwd": [
             "12/22",
             "12/21",
-            "12/18",
             "12/17",
             "12/16"
           ]
@@ -631,12 +719,11 @@
           "name": "安瑞-KY",
           "point": "跟進閃紅燈漲停",
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
+          "pct": 9.9,
+          "luw": 4,
           "luwd": [
             "12/22",
             "12/21",
-            "12/18",
             "12/17",
             "12/16"
           ]
@@ -750,11 +837,10 @@
           "point": "率先攻上漲停",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/22",
             "12/21",
-            "12/18",
             "12/17",
             "12/16"
           ]
@@ -765,11 +851,10 @@
           "point": "隨後跟進漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/22",
             "12/21",
-            "12/18",
             "12/17",
             "12/16"
           ]
@@ -789,15 +874,7 @@
           "status": "逼近新高",
           "dist": -7.8,
           "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/22",
-            "12/21",
-            "12/18",
-            "12/17",
-            "12/16"
-          ]
+          "pct": 10
         },
         {
           "symbol": "8272",
@@ -807,11 +884,10 @@
           "dist": 0,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/22",
             "12/21",
-            "12/18",
             "12/17",
             "12/16"
           ]
@@ -834,11 +910,10 @@
           "point": "隨後跟進漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/22",
             "12/21",
-            "12/18",
             "12/17",
             "12/16"
           ]
