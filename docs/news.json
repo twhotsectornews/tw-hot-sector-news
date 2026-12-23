@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-23T13:10:48.939+08:00",
-  "generatedAt": "2026-12-23T05:10:48.939Z",
+  "asOf": "2026-12-23T14:03:46.358+08:00",
+  "generatedAt": "2026-12-23T06:03:46.358Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -64,7 +64,7 @@
       "status": "逼近新高",
       "dist": -1.1,
       "limitUp": true,
-      "pct": 10,
+      "pct": 9.9,
       "luw": 5,
       "luwd": [
         "12/22",
@@ -123,7 +123,8 @@
       "mentions": 2,
       "status": "逼近新高",
       "dist": -4.3,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 2,
       "luwd": [
         "12/21",
@@ -139,7 +140,8 @@
         "12/22"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 10,
       "luw": 5,
       "luwd": [
         "12/22",
@@ -158,7 +160,8 @@
         "12/22"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 5,
       "luwd": [
         "12/22",
@@ -177,7 +180,8 @@
         "12/21"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 9.9,
       "luw": 2,
       "luwd": [
         "12/22",
@@ -193,7 +197,8 @@
         "12/22"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 10,
       "luw": 5,
       "luwd": [
         "12/22",
@@ -489,7 +494,8 @@
           "point": "亮燈攻頂創歷史高",
           "status": "逼近新高",
           "dist": -4.3,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 2,
           "luwd": [
             "12/21",
@@ -503,7 +509,7 @@
           "status": "逼近新高",
           "dist": -1.1,
           "limitUp": true,
-          "pct": 10,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/22",
@@ -525,7 +531,8 @@
           "point": "跟進閃紅燈漲停",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/22",
@@ -539,7 +546,8 @@
           "symbol": "7547",
           "name": "碩網",
           "point": "跟進閃紅燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/22",
@@ -553,21 +561,20 @@
           "symbol": "6925",
           "name": "意藍",
           "point": "跟進閃紅燈漲停",
-          "limitUp": true,
-          "pct": 9.8
+          "limitUp": false
         },
         {
           "symbol": "6751",
           "name": "智聯服務",
           "point": "跟進閃紅燈漲停",
-          "limitUp": true,
-          "pct": 9.9
+          "limitUp": false
         },
         {
           "symbol": "6898",
           "name": "程曦資訊",
           "point": "跟進閃紅燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/22",
@@ -581,7 +588,8 @@
           "symbol": "7819",
           "name": "精誠金融",
           "point": "跟進閃紅燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/22",
@@ -595,7 +603,8 @@
           "symbol": "6865",
           "name": "偉康科技",
           "point": "跟進閃紅燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 5,
           "luwd": [
             "12/22",
@@ -609,7 +618,8 @@
           "symbol": "7823",
           "name": "奧義賽博-KY",
           "point": "跟進閃紅燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 2,
           "luwd": [
             "12/22",
@@ -620,7 +630,8 @@
           "symbol": "3664",
           "name": "安瑞-KY",
           "point": "跟進閃紅燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/22",
