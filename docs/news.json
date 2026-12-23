@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-23T12:11:02.756+08:00",
-  "generatedAt": "2026-12-23T04:11:02.756Z",
+  "asOf": "2026-12-23T13:10:48.939+08:00",
+  "generatedAt": "2026-12-23T05:10:48.939Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -63,7 +63,8 @@
       "mentions": 3,
       "status": "逼近新高",
       "dist": -1.1,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 10,
       "luw": 5,
       "luwd": [
         "12/22",
@@ -138,8 +139,7 @@
         "12/22"
       ],
       "mentions": 2,
-      "limitUp": true,
-      "pct": 9.9,
+      "limitUp": false,
       "luw": 5,
       "luwd": [
         "12/22",
@@ -193,8 +193,7 @@
         "12/22"
       ],
       "mentions": 2,
-      "limitUp": true,
-      "pct": 9.9,
+      "limitUp": false,
       "luw": 5,
       "luwd": [
         "12/22",
@@ -335,9 +334,7 @@
         "12/21",
         "12/17"
       ],
-      "mentions": 2,
-      "limitUp": true,
-      "pct": 10
+      "mentions": 2
     },
     {
       "symbol": "6426",
@@ -348,8 +345,6 @@
         "12/17"
       ],
       "mentions": 2,
-      "limitUp": true,
-      "pct": 10,
       "luw": 2,
       "luwd": [
         "12/21",
@@ -507,7 +502,8 @@
           "point": "同步漲停飛天",
           "status": "逼近新高",
           "dist": -1.1,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 5,
           "luwd": [
             "12/22",
@@ -564,14 +560,14 @@
           "symbol": "6751",
           "name": "智聯服務",
           "point": "跟進閃紅燈漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "6898",
           "name": "程曦資訊",
           "point": "跟進閃紅燈漲停",
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 5,
           "luwd": [
             "12/22",
@@ -624,8 +620,7 @@
           "symbol": "3664",
           "name": "安瑞-KY",
           "point": "跟進閃紅燈漲停",
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 5,
           "luwd": [
             "12/22",

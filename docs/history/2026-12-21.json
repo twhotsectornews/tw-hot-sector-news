@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-23T04:11:02.753Z",
+  "updatedAt": "2026-12-23T05:10:48.936Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQTXZValZDeklIWjlRVmZlc245OHFWZjZ1Xy1ZVG92b29TVHlvYW9CRnRaSjZMYWg0REo1RnRUZ3dya2h2dmhGNlBjbkFROFRsR1RmSFFMUFBSdkZwQTdIRjBOSXF0cXVOdXdvdENGV3BzVDZGUGJqdlc1MEpMdHhzZlluN1NpTEpU",
@@ -13,9 +13,7 @@
         {
           "symbol": "5388",
           "name": "中磊",
-          "point": "法說報喜亮燈漲停",
-          "limitUp": true,
-          "pct": 10,
+          "point": "法說報喜營收看創新高",
           "luw": 2,
           "luwd": [
             "12/22",
@@ -25,9 +23,7 @@
         {
           "symbol": "6285",
           "name": "啟碁",
-          "point": "鎖277元漲停",
-          "limitUp": true,
-          "pct": 9.9,
+          "point": "低軌衛星與AI交換器題材",
           "luw": 3,
           "luwd": [
             "12/21",
@@ -38,9 +34,7 @@
         {
           "symbol": "3596",
           "name": "智易",
-          "point": "收漲停價172.5元",
-          "limitUp": true,
-          "pct": 9.9,
+          "point": "Wi-Fi 7與光纖亮燈",
           "luw": 2,
           "luwd": [
             "12/22",
@@ -50,9 +44,7 @@
         {
           "symbol": "3704",
           "name": "合勤控",
-          "point": "收漲停價50.8元",
-          "limitUp": true,
-          "pct": 9.8,
+          "point": "網通概念股攻上漲停",
           "luw": 2,
           "luwd": [
             "12/22",
@@ -62,9 +54,7 @@
         {
           "symbol": "4906",
           "name": "正文",
-          "point": "收漲停價36.1元",
-          "limitUp": true,
-          "pct": 9.9,
+          "point": "網通族群亮燈漲停",
           "luw": 1,
           "luwd": [
             "12/21"
@@ -73,9 +63,7 @@
         {
           "symbol": "2485",
           "name": "兆赫",
-          "point": "收漲停價34元",
-          "limitUp": true,
-          "pct": 9.9,
+          "point": "同步收在漲停價",
           "luw": 2,
           "luwd": [
             "12/21",
@@ -85,9 +73,7 @@
         {
           "symbol": "3694",
           "name": "海華",
-          "point": "收漲停價41.4元",
-          "limitUp": true,
-          "pct": 10,
+          "point": "強勢攻上漲停",
           "luw": 1,
           "luwd": [
             "12/21"
@@ -96,9 +82,7 @@
         {
           "symbol": "3558",
           "name": "神準",
-          "point": "收漲停價119元",
-          "limitUp": true,
-          "pct": 9.7,
+          "point": "網通股掀起漲停潮",
           "luw": 5,
           "luwd": [
             "12/22",
@@ -111,11 +95,9 @@
         {
           "symbol": "2379",
           "name": "瑞昱",
-          "point": "網通晶片股漲停",
-          "limitUp": true,
-          "pct": 10,
+          "point": "網通晶片股漲停作收",
           "status": "逼近新高",
-          "dist": -9.3,
+          "dist": -9.4,
           "luw": 2,
           "luwd": [
             "12/22",
@@ -125,11 +107,9 @@
         {
           "symbol": "6526",
           "name": "達發",
-          "point": "網通晶片股漲停",
+          "point": "晶片廠亮燈漲停",
           "status": "逼近新高",
-          "dist": -5,
-          "limitUp": true,
-          "pct": 9.9,
+          "dist": -1.5,
           "luw": 2,
           "luwd": [
             "12/22",
@@ -139,16 +119,12 @@
         {
           "symbol": "4979",
           "name": "華星光",
-          "point": "量子資安題材漲停",
-          "limitUp": true,
-          "pct": 10
+          "point": "量子資安題材漲停"
         },
         {
           "symbol": "6426",
           "name": "統新",
-          "point": "量子資安題材漲停",
-          "limitUp": true,
-          "pct": 10,
+          "point": "QKD商機攻上漲停",
           "luw": 2,
           "luwd": [
             "12/21",
@@ -156,7 +132,7 @@
           ]
         }
       ],
-      "background": "網通族群受惠有線網路升級與5G FWA等終端需求增溫，加上低軌衛星與量子資安題材發酵，帶動相關設備與晶片廠營運成長。",
+      "background": "網通族群受惠有線網路升級及5G FWA家用寬頻需求，加上低軌衛星與AI資料中心交換器帶動，迎來設備升級商機。",
       "themeTags": [
         "需求驅動",
         "循環位置"
