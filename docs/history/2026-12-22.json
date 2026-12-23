@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-23T09:22:43.455Z",
+  "updatedAt": "2026-12-23T09:42:30.602Z",
   "news": [
     {
       "gid": "CBMiTEFVX3lxTE85dWloMUdsZkpLTnVUQVJmLVhudUZIcDY5ckxIcEZlXzI2c3JVUGF5LVk1bFNKVDNSNF9HVFB3cU1jZEZBQzNSdUl2Smc",
@@ -90,10 +90,11 @@
           "point": "率先攻上漲停",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 4,
+          "luw": 5,
           "luwd": [
             "12/22",
             "12/21",
+            "12/18",
             "12/17",
             "12/16"
           ]
@@ -104,10 +105,11 @@
           "point": "隨後跟進漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 4,
+          "luw": 5,
           "luwd": [
             "12/22",
             "12/21",
+            "12/18",
             "12/17",
             "12/16"
           ]
@@ -137,10 +139,11 @@
           "dist": 0,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 4,
+          "luw": 5,
           "luwd": [
             "12/22",
             "12/21",
+            "12/18",
             "12/17",
             "12/16"
           ]
@@ -163,10 +166,11 @@
           "point": "隨後跟進漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 4,
+          "luw": 5,
           "luwd": [
             "12/22",
             "12/21",
+            "12/18",
             "12/17",
             "12/16"
           ]
