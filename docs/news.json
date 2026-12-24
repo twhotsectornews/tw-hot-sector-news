@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-24T12:11:38.418+08:00",
-  "generatedAt": "2026-12-24T04:11:38.418Z",
+  "asOf": "2026-12-24T13:09:32.112+08:00",
+  "generatedAt": "2026-12-24T05:09:32.112Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -157,8 +157,7 @@
         "12/21"
       ],
       "mentions": 2,
-      "limitUp": true,
-      "pct": 9.9
+      "limitUp": false
     },
     {
       "symbol": "2365",
@@ -467,6 +466,46 @@
   ],
   "news": [
     {
+      "gid": "CBMiiAFBVV95cUxQd1ZKNVFFM0JmMjFOSEZYdVI2RVEyZVIzOU1SQnpMZzBHZ1FRRG5IUHFBWjQ3eVRlX0x0Mm12LVJ4Ym5lWWZfMk0zMFBnN0pybGd0VHd3dHVxa2hjRE5SWVUyalNoTXkzWkhpYTlPNDZzTlZoczZYNDZRaklOa0VEMVBhbkptOUtH",
+      "tkey": "熱門族群網通沾光PQC火紅！中磊連噴飆人氣智邦也回血了",
+      "title": "《熱門族群》網通沾光PQC火紅！中磊連噴飆人氣 智邦也回血了 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd1ZKNVFFM0JmMjFOSEZYdVI2RVEyZVIzOU1SQnpMZzBHZ1FRRG5IUHFBWjQ3eVRlX0x0Mm12LVJ4Ym5lWWZfMk0zMFBnN0pybGd0VHd3dHVxa2hjRE5SWVUyalNoTXkzWkhpYTlPNDZzTlZoczZYNDZRaklOa0VEMVBhbkptOUtH?oc=5",
+      "source": "富聯網",
+      "pubDate": "Thu, 24 Dec 2026 04:08:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2382",
+          "name": "廣達",
+          "point": "AI伺服器供應鏈",
+          "limitUp": false
+        },
+        {
+          "symbol": "2345",
+          "name": "智邦",
+          "point": "網通指標回血",
+          "limitUp": false
+        }
+      ],
+      "background": "網通族群受惠於AI資料中心與高速傳輸需求帶動，相關個股人氣回溫，產業隨AI基礎建設持續擴張。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    },
+    {
+      "gid": "CBMiTEFVX3lxTE9ZYnAyQzlHa2UxSWNVSjkzZDlScENMV0RjQjVTQkR4R3lVVm8tNlBjYnh2Tms4Y0M3SHVDWWpWVGpVeFkzLVZBOGtadkk",
+      "tkey": "1224台股熱門族群與個股分析＿AI伺服器供應鏈反彈，IC設計、CPO與生技今日偏弱",
+      "title": "1224 台股熱門族群與個股分析＿AI伺服器供應鏈反彈，IC設計、CPO與生技今日偏弱 - 聚財網",
+      "url": "https://news.wearn.com/c2174300.html",
+      "source": "聚財網",
+      "pubDate": "Thu, 24 Dec 2026 04:06:53 GMT",
+      "stocks": [],
+      "background": "AI伺服器與TPU供應鏈因需求持續強勁而反彈，帶動相關硬體廠業績與股價表現，產業處於AI高速成長週期。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxONVg2Y2t3Ukw1WnRLR0JQTzRvQjgzTmptMVJ1QXJtODdoUWIxTWtyUkY3cHNHblU2NXNOazFDVU1RZlVpdkhzVmEyZEpPRjJYV2NJaVhPbjFlU2RXdTBPSElQZUhlQUlEVXRacXJhanJOZ2R3OFJEZkRiZjRJNXFkcjY4ajNieURi",
       "tkey": "熱門族群CES暖身！機器人回魂8顆紅燈迎聖誕夜",
       "title": "《熱門族群》CES暖身！機器人回魂 8顆紅燈迎聖誕夜 - 富聯網",
@@ -484,8 +523,7 @@
           "symbol": "3259",
           "name": "鑫創",
           "point": "強攻漲停板",
-          "limitUp": true,
-          "pct": 10,
+          "limitUp": false,
           "luw": 5,
           "luwd": [
             "12/23",
@@ -516,8 +554,7 @@
           "symbol": "4534",
           "name": "慶騰",
           "point": "強攻漲停板",
-          "limitUp": true,
-          "pct": 9.9
+          "limitUp": false
         },
         {
           "symbol": "6922",
@@ -596,7 +633,8 @@
           "symbol": "3564",
           "name": "其陽",
           "point": "群起攻之",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 10
         },
         {
           "symbol": "3594",
