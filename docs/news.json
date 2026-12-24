@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-24T11:04:46.289+08:00",
-  "generatedAt": "2026-12-24T03:04:46.289Z",
+  "asOf": "2026-12-24T12:11:38.418+08:00",
+  "generatedAt": "2026-12-24T04:11:38.418Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -49,6 +49,23 @@
       "limitUp": false,
       "luw": 1,
       "luwd": [
+        "12/17"
+      ]
+    },
+    {
+      "symbol": "4540",
+      "name": "全球傳動",
+      "days": 3,
+      "dates": [
+        "12/24",
+        "12/21",
+        "12/20"
+      ],
+      "mentions": 3,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/18",
         "12/17"
       ]
     },
@@ -129,6 +146,60 @@
         "12/19"
       ],
       "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "4534",
+      "name": "慶騰",
+      "days": 2,
+      "dates": [
+        "12/24",
+        "12/21"
+      ],
+      "mentions": 2,
+      "limitUp": true,
+      "pct": 9.9
+    },
+    {
+      "symbol": "2365",
+      "name": "昆盈",
+      "days": 2,
+      "dates": [
+        "12/24",
+        "12/21"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/18",
+        "12/17"
+      ]
+    },
+    {
+      "symbol": "2359",
+      "name": "所羅門",
+      "days": 2,
+      "dates": [
+        "12/24",
+        "12/21"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/18"
+      ]
+    },
+    {
+      "symbol": "2308",
+      "name": "台達電",
+      "days": 2,
+      "dates": [
+        "12/24",
+        "12/21"
+      ],
+      "mentions": 2,
       "limitUp": false
     },
     {
@@ -375,22 +446,6 @@
       ]
     },
     {
-      "symbol": "4540",
-      "name": "全球傳動",
-      "days": 2,
-      "dates": [
-        "12/21",
-        "12/20"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 2,
-      "luwd": [
-        "12/18",
-        "12/17"
-      ]
-    },
-    {
       "symbol": "2395",
       "name": "研華",
       "days": 2,
@@ -408,69 +463,172 @@
         "12/21",
         "12/18"
       ]
-    },
-    {
-      "symbol": "2049",
-      "name": "上銀",
-      "days": 2,
-      "dates": [
-        "12/21",
-        "12/20"
-      ],
-      "mentions": 2,
-      "status": "逼近新高",
-      "dist": -9.7,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 2,
-      "luwd": [
-        "12/21",
-        "12/17"
-      ]
-    },
-    {
-      "symbol": "1597",
-      "name": "直得",
-      "days": 2,
-      "dates": [
-        "12/21",
-        "12/20"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 2,
-      "luwd": [
-        "12/18",
-        "12/17"
-      ]
-    },
-    {
-      "symbol": "6414",
-      "name": "樺漢",
-      "days": 2,
-      "dates": [
-        "12/21",
-        "12/18"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "3006",
-      "name": "晶豪科",
-      "days": 2,
-      "dates": [
-        "12/19",
-        "12/18"
-      ],
-      "mentions": 2,
-      "luw": 1,
-      "luwd": [
-        "12/16"
-      ]
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxONVg2Y2t3Ukw1WnRLR0JQTzRvQjgzTmptMVJ1QXJtODdoUWIxTWtyUkY3cHNHblU2NXNOazFDVU1RZlVpdkhzVmEyZEpPRjJYV2NJaVhPbjFlU2RXdTBPSElQZUhlQUlEVXRacXJhanJOZ2R3OFJEZkRiZjRJNXFkcjY4ajNieURi",
+      "tkey": "熱門族群CES暖身！機器人回魂8顆紅燈迎聖誕夜",
+      "title": "《熱門族群》CES暖身！機器人回魂 8顆紅燈迎聖誕夜 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6401003001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Thu, 24 Dec 2026 03:10:00 GMT",
+      "stocks": [
+        {
+          "symbol": "3379",
+          "name": "彬台",
+          "point": "強攻漲停板",
+          "limitUp": false
+        },
+        {
+          "symbol": "3259",
+          "name": "鑫創",
+          "point": "強攻漲停板",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 5,
+          "luwd": [
+            "12/23",
+            "12/22",
+            "12/21",
+            "12/18",
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "4510",
+          "name": "高鋒",
+          "point": "強攻漲停板",
+          "limitUp": true,
+          "pct": 9.9
+        },
+        {
+          "symbol": "1536",
+          "name": "和大",
+          "point": "強攻漲停板",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "4534",
+          "name": "慶騰",
+          "point": "強攻漲停板",
+          "limitUp": true,
+          "pct": 9.9
+        },
+        {
+          "symbol": "6922",
+          "name": "宸曜",
+          "point": "強攻漲停板",
+          "status": "逼近新高",
+          "dist": -2.3,
+          "limitUp": false
+        },
+        {
+          "symbol": "6907",
+          "name": "雅特力-KY",
+          "point": "強攻漲停板",
+          "limitUp": false
+        },
+        {
+          "symbol": "5484",
+          "name": "慧友",
+          "point": "強攻漲停板",
+          "limitUp": true,
+          "pct": 9.9
+        },
+        {
+          "symbol": "2365",
+          "name": "昆盈",
+          "point": "集團群起攻之",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/18",
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "2359",
+          "name": "所羅門",
+          "point": "群起攻之",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/18"
+          ]
+        },
+        {
+          "symbol": "2301",
+          "name": "光寶科",
+          "point": "群起攻之",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "4540",
+          "name": "全球傳動",
+          "point": "群起攻之",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/18",
+            "12/17"
+          ]
+        },
+        {
+          "symbol": "2374",
+          "name": "佳能",
+          "point": "群起攻之",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/22"
+          ]
+        },
+        {
+          "symbol": "3564",
+          "name": "其陽",
+          "point": "群起攻之",
+          "limitUp": false
+        },
+        {
+          "symbol": "3594",
+          "name": "磐儀",
+          "point": "群起攻之",
+          "limitUp": false
+        },
+        {
+          "symbol": "2308",
+          "name": "台達電",
+          "point": "群起攻之",
+          "limitUp": false
+        },
+        {
+          "symbol": "8234",
+          "name": "新漢",
+          "point": "群起攻之",
+          "limitUp": false
+        },
+        {
+          "symbol": "3035",
+          "name": "智原",
+          "point": "轉投資雅特力受惠",
+          "limitUp": false
+        }
+      ],
+      "background": "CES展前夕與美國延長貿易休兵帶動美股反彈，人形機器人商用預期增溫，AI視覺辨識應用吸引資金回流。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxQTWlTRlZpV1VpaG5IbThMQ0VyTnMyYWl0c2dTcGdvN1doVmJmdzRvV1daZ0JyeHdma2hZWEVfdy0wWnowQWJxWnNxeWlKZmMwaVFPTng5RHVIOXpRVHN2b3Fad3VrYmNWOUtqVlpJaTdVODEzdVZ5RFlveWxoRHlzRnN4ZXhHektL",
       "tkey": "熱門族群AI伺服器明年出貨年增估低於3成",
