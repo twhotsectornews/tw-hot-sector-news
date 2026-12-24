@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-24T10:43:42.969Z",
+  "updatedAt": "2026-12-24T16:23:26.192Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQd3Y4a25vVlllVF83bE9uVERVQVRXNXRXbjJGZXBPTzNqYjRudGFSZzNONFFvYzRwVGlTMjZ2M0ZTOW5aQ01UWFBjMnhvV0pJXzlnUHBvV1hFek5PYURuSERsR2tNMmgxdFlIYktYZ0x6WFF2RDZZN3FxNS1FYjB2d25jd3FFTXM3",
@@ -38,11 +38,7 @@
           "symbol": "6515",
           "name": "穎崴",
           "point": "早盤亮燈跌停",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "12/17"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "3653",
@@ -51,7 +47,7 @@
           "limitUp": false,
           "luw": 1,
           "luwd": [
-            "12/17"
+            "12/24"
           ]
         },
         {
@@ -88,11 +84,10 @@
           "dist": -4.3,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 3,
+          "luw": 2,
           "luwd": [
             "12/23",
-            "12/21",
-            "12/17"
+            "12/21"
           ]
         },
         {
@@ -119,12 +114,13 @@
           "dist": 0,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 4,
+          "luw": 5,
           "luwd": [
+            "12/24",
             "12/23",
+            "12/22",
             "12/21",
-            "12/18",
-            "12/17"
+            "12/18"
           ]
         },
         {
@@ -168,12 +164,13 @@
           "point": "跟進閃紅燈漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 4,
+          "luw": 5,
           "luwd": [
+            "12/24",
             "12/23",
+            "12/22",
             "12/21",
-            "12/18",
-            "12/17"
+            "12/18"
           ]
         },
         {
@@ -182,8 +179,9 @@
           "point": "跟進閃紅燈漲停",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 3,
+          "luw": 4,
           "luwd": [
+            "12/24",
             "12/23",
             "12/22",
             "12/21"
@@ -195,12 +193,13 @@
           "point": "跟進閃紅燈漲停",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 4,
+          "luw": 5,
           "luwd": [
+            "12/24",
             "12/23",
+            "12/22",
             "12/21",
-            "12/18",
-            "12/17"
+            "12/18"
           ]
         },
         {
