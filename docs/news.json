@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-25T13:04:36.801+08:00",
-  "generatedAt": "2026-12-25T05:04:36.801Z",
+  "asOf": "2026-12-25T14:03:12.929+08:00",
+  "generatedAt": "2026-12-25T06:03:12.929Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -95,12 +95,12 @@
       "limitUp": false
     },
     {
-      "symbol": "8299",
-      "name": "群聯",
+      "symbol": "3037",
+      "name": "欣興",
       "days": 2,
       "dates": [
-        "12/22",
-        "12/19"
+        "12/25",
+        "12/21"
       ],
       "mentions": 3,
       "limitUp": false
@@ -113,18 +113,18 @@
         "12/25",
         "12/21"
       ],
-      "mentions": 2,
+      "mentions": 3,
       "limitUp": false
     },
     {
-      "symbol": "3037",
-      "name": "欣興",
+      "symbol": "8299",
+      "name": "群聯",
       "days": 2,
       "dates": [
-        "12/25",
-        "12/21"
+        "12/22",
+        "12/19"
       ],
-      "mentions": 2,
+      "mentions": 3,
       "limitUp": false
     },
     {
@@ -460,6 +460,40 @@
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxNaUFpYTd0azJrV3NnYkZWUmMxdlRKVUpLa0k2VDdmbnFQd3ZrNDgwVC01UFJlTDBoWV9JLVFwOTNxT0tOUmVISGFsOXFxb0lnR3VQbWNjOC1qbXRZUTUwcVVfbXJSd1YxNE9PVnFnLTNfanI4OW9RZ21HTFVOMW9ldDFFOUFkV0JR",
+      "tkey": "熱門族群揖斐電擴產難解渴ABF三雄搶單",
+      "title": "《熱門族群》揖斐電擴產難解渴 ABF三雄搶單 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6402049001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "stocks": [
+        {
+          "symbol": "3037",
+          "name": "欣興",
+          "point": "迎ABF轉單契機",
+          "limitUp": false
+        },
+        {
+          "symbol": "8046",
+          "name": "南電",
+          "point": "迎ABF轉單契機",
+          "limitUp": false
+        },
+        {
+          "symbol": "3189",
+          "name": "景碩",
+          "point": "迎ABF轉單契機",
+          "limitUp": false
+        }
+      ],
+      "background": "AI伺服器高階載板需求強勁，國際指標大廠揖斐電產能滿載，帶動ABF載板供不應求，台廠積極擴產迎轉單。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠",
+        "循環位置"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxPaW9WbFpOOFQxWW9IZVYxY2RFeFdEbzhrNnRsajBnWEhILTNtZi1pQjZLRkVfTzNXTDN5R19XdU5QLTdDOFZPR0lsMFpSYS1hSzJ0WGtHN0xlOWNoRERqdnZCdXktQkYwTFRVZ0RsNkhTeHhWODU5QWJHMGdOTjJNZjRqaWtNaDFo",
       "tkey": "熱門族群AI封裝升級台廠搶玻璃載板",
