@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-25T14:03:12.929+08:00",
-  "generatedAt": "2026-12-25T06:03:12.929Z",
+  "asOf": "2026-12-25T17:43:14.886+08:00",
+  "generatedAt": "2026-12-25T09:43:14.886Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -460,6 +460,32 @@
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxQeWxUbXJod0VUWmpXb1lBNUQ5MnZDaXpBcVVNV1dCYUs1X0xxTEQycmw3WWdod3dHVnFEVE1nUkp1US00NmZOaU13TGhjTUE1dF9RWENsdk9NTFJjVTdOd2FwQWFGdzQzZjZVN1RmX3F1bHEwMXlDWFRkbEtiWjh6RUkyczN5YWdN",
+      "tkey": "熱門族群居家五金家具貿易業2027市場更具挑戰",
+      "title": "《熱門族群》居家五金家具貿易業 2027市場更具挑戰 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6402136001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Fri, 25 Dec 2026 07:56:00 GMT",
+      "stocks": [],
+      "background": "居家五金家具貿易業者面臨國際供應鏈與終端需求變動，預期未來市場競爭與營運將更具挑戰。",
+      "themeTags": [
+        "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxQQU9OYTR5eTA0S1RJYnVfbUVubVFBSlljNEJ4TTE4dksxWVZaRlc1MEozOHYwSGt1Uk9ZMmp4aUotNThRbEJPdWRyZU5aVU9mdzJsWENIbzQ1UUxOWGhaRm5YbDBIZjVseHJ2U25yZVAtbnNHRFB1QVY4SHlnNjJhOXNtWHVSSzJZ",
+      "tkey": "熱門族群MERS疫情再現防疫股點火",
+      "title": "《熱門族群》MERS疫情再現 防疫股點火 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6402093001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Fri, 25 Dec 2026 06:30:00 GMT",
+      "stocks": [],
+      "background": "MERS疫情再現引發市場對傳染病的擔憂，防疫相關概念股因而受到資金點火關注。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxNaUFpYTd0azJrV3NnYkZWUmMxdlRKVUpLa0k2VDdmbnFQd3ZrNDgwVC01UFJlTDBoWV9JLVFwOTNxT0tOUmVISGFsOXFxb0lnR3VQbWNjOC1qbXRZUTUwcVVfbXJSd1YxNE9PVnFnLTNfanI4OW9RZ21HTFVOMW9ldDFFOUFkV0JR",
       "tkey": "熱門族群揖斐電擴產難解渴ABF三雄搶單",
