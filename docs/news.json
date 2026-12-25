@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-25T17:43:14.886+08:00",
-  "generatedAt": "2026-12-25T09:43:14.886Z",
+  "asOf": "2026-12-25T17:46:33.309+08:00",
+  "generatedAt": "2026-12-25T09:46:33.309Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -467,9 +467,39 @@
       "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6402136001&PU=1002",
       "source": "富聯網",
       "pubDate": "Fri, 25 Dec 2026 07:56:00 GMT",
-      "stocks": [],
-      "background": "居家五金家具貿易業者面臨國際供應鏈與終端需求變動，預期未來市場競爭與營運將更具挑戰。",
+      "stocks": [
+        {
+          "symbol": "6807",
+          "name": "峰源-KY",
+          "point": "調漲報價拉動獲利回升",
+          "limitUp": false
+        },
+        {
+          "symbol": "2908",
+          "name": "特力",
+          "point": "併購效益營收逆勢成長",
+          "status": "逼近新高",
+          "dist": -3.8,
+          "limitUp": false
+        },
+        {
+          "symbol": "8482",
+          "name": "商億-KY",
+          "point": "轉移生產降低關稅衝擊",
+          "limitUp": false
+        },
+        {
+          "symbol": "7867",
+          "name": "特力屋",
+          "point": "提供實體營收貢獻",
+          "status": "逼近新高",
+          "dist": -1.2,
+          "limitUp": false
+        }
+      ],
+      "background": "居家五金家具貿易業受油價與運費飆漲、美國房市下行及關稅衝擊，2027年面臨更高挑戰。業者透過轉移生產基地與調整報價因應。",
       "themeTags": [
+        "政策關稅",
         "循環位置"
       ]
     },
@@ -481,7 +511,7 @@
       "source": "富聯網",
       "pubDate": "Fri, 25 Dec 2026 06:30:00 GMT",
       "stocks": [],
-      "background": "MERS疫情再現引發市場對傳染病的擔憂，防疫相關概念股因而受到資金點火關注。",
+      "background": "MERS疫情再度出現，引發市場對防疫相關物資與概念股的需求聯想，資金短線點火。防疫概念股受疫情利多題材帶動，行情具備消息面與題材驅動特性。",
       "themeTags": [
         "需求驅動"
       ]
