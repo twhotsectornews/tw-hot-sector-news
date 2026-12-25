@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-25T09:46:33.306Z",
+  "updatedAt": "2026-12-25T10:45:14.879Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQd1ZKNVFFM0JmMjFOSEZYdVI2RVEyZVIzOU1SQnpMZzBHZ1FRRG5IUHFBWjQ3eVRlX0x0Mm12LVJ4Ym5lWWZfMk0zMFBnN0pybGd0VHd3dHVxa2hjRE5SWVUyalNoTXkzWkhpYTlPNDZzTlZoczZYNDZRaklOa0VEMVBhbkptOUtH",
@@ -56,11 +56,10 @@
           "point": "強攻漲停板",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/24",
             "12/23",
-            "12/22",
             "12/21",
             "12/18"
           ]
@@ -71,11 +70,10 @@
           "point": "強攻漲停板",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/24",
             "12/23",
-            "12/22",
             "12/21",
             "12/18"
           ]
@@ -86,11 +84,10 @@
           "point": "強攻漲停板",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/24",
             "12/23",
-            "12/22",
             "12/21",
             "12/18"
           ]
@@ -112,11 +109,10 @@
           "point": "強攻漲停板",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/24",
             "12/23",
-            "12/22",
             "12/21",
             "12/18"
           ]
@@ -129,11 +125,10 @@
           "dist": -2.3,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/24",
             "12/23",
-            "12/22",
             "12/21",
             "12/18"
           ]
@@ -144,11 +139,10 @@
           "point": "強攻漲停板",
           "limitUp": true,
           "pct": 9.7,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/24",
             "12/23",
-            "12/22",
             "12/21",
             "12/18"
           ]
@@ -220,11 +214,10 @@
           "point": "群起攻之",
           "limitUp": true,
           "pct": 10,
-          "luw": 5,
+          "luw": 4,
           "luwd": [
             "12/24",
             "12/23",
-            "12/22",
             "12/21",
             "12/18"
           ]
