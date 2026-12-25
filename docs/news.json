@@ -1,11 +1,40 @@
 {
-  "asOf": "2026-12-25T12:01:56.812+08:00",
-  "generatedAt": "2026-12-25T04:01:56.812Z",
+  "asOf": "2026-12-25T13:04:36.801+08:00",
+  "generatedAt": "2026-12-25T05:04:36.801Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
   "aiSource": "gemini",
   "hot7": [
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "days": 3,
+      "dates": [
+        "12/25",
+        "12/23",
+        "12/22"
+      ],
+      "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "3653",
+      "name": "健策",
+      "days": 3,
+      "dates": [
+        "12/25",
+        "12/23",
+        "12/21"
+      ],
+      "mentions": 3,
+      "limitUp": true,
+      "pct": 9.9,
+      "luw": 1,
+      "luwd": [
+        "12/24"
+      ]
+    },
     {
       "symbol": "4540",
       "name": "全球傳動",
@@ -77,6 +106,39 @@
       "limitUp": false
     },
     {
+      "symbol": "3189",
+      "name": "景碩",
+      "days": 2,
+      "dates": [
+        "12/25",
+        "12/21"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "3037",
+      "name": "欣興",
+      "days": 2,
+      "dates": [
+        "12/25",
+        "12/21"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "6515",
+      "name": "穎崴",
+      "days": 2,
+      "dates": [
+        "12/25",
+        "12/23"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
       "symbol": "4534",
       "name": "慶騰",
       "days": 2,
@@ -144,32 +206,6 @@
     {
       "symbol": "3529",
       "name": "力旺",
-      "days": 2,
-      "dates": [
-        "12/23",
-        "12/22"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "3653",
-      "name": "健策",
-      "days": 2,
-      "dates": [
-        "12/23",
-        "12/21"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "12/24"
-      ]
-    },
-    {
-      "symbol": "2330",
-      "name": "台積電",
       "days": 2,
       "dates": [
         "12/23",
@@ -424,6 +460,140 @@
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxPaW9WbFpOOFQxWW9IZVYxY2RFeFdEbzhrNnRsajBnWEhILTNtZi1pQjZLRkVfTzNXTDN5R19XdU5QLTdDOFZPR0lsMFpSYS1hSzJ0WGtHN0xlOWNoRERqdnZCdXktQkYwTFRVZ0RsNkhTeHhWODU5QWJHMGdOTjJNZjRqaWtNaDFo",
+      "tkey": "熱門族群AI封裝升級台廠搶玻璃載板",
+      "title": "《熱門族群》AI封裝升級 台廠搶玻璃載板 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6402029001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Fri, 25 Dec 2026 03:56:00 GMT",
+      "stocks": [
+        {
+          "symbol": "3044",
+          "name": "健鼎",
+          "point": "",
+          "limitUp": false
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "point": "",
+          "limitUp": false
+        },
+        {
+          "symbol": "3711",
+          "name": "日月光投控",
+          "point": "與客戶評估封裝可行性",
+          "limitUp": false
+        },
+        {
+          "symbol": "3481",
+          "name": "群創",
+          "point": "持續送樣國際客戶驗證",
+          "limitUp": false
+        },
+        {
+          "symbol": "4961",
+          "name": "天鈺",
+          "point": "",
+          "limitUp": false
+        },
+        {
+          "symbol": "8046",
+          "name": "南電",
+          "point": "",
+          "limitUp": false
+        },
+        {
+          "symbol": "2409",
+          "name": "友達",
+          "point": "攜手康寧擴大半導體封裝",
+          "limitUp": false
+        },
+        {
+          "symbol": "3583",
+          "name": "辛耘",
+          "point": "",
+          "limitUp": false
+        },
+        {
+          "symbol": "3189",
+          "name": "景碩",
+          "point": "研發轉向陶瓷通孔與ABF",
+          "limitUp": false
+        },
+        {
+          "symbol": "3037",
+          "name": "欣興",
+          "point": "參與美系玻璃基板供應鏈",
+          "limitUp": false
+        },
+        {
+          "symbol": "6531",
+          "name": "愛普*",
+          "point": "",
+          "limitUp": false
+        },
+        {
+          "symbol": "3545",
+          "name": "敦泰",
+          "point": "",
+          "limitUp": false
+        },
+        {
+          "symbol": "3680",
+          "name": "家登",
+          "point": "",
+          "limitUp": false
+        },
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "推進面板級先進封裝CoPoS",
+          "limitUp": false
+        },
+        {
+          "symbol": "6515",
+          "name": "穎崴",
+          "point": "",
+          "limitUp": false
+        },
+        {
+          "symbol": "6182",
+          "name": "合晶",
+          "point": "",
+          "limitUp": false
+        },
+        {
+          "symbol": "6505",
+          "name": "台塑化",
+          "point": "",
+          "limitUp": false
+        },
+        {
+          "symbol": "3653",
+          "name": "健策",
+          "point": "",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/24"
+          ]
+        },
+        {
+          "symbol": "6239",
+          "name": "力成",
+          "point": "",
+          "limitUp": false
+        }
+      ],
+      "background": "AI晶片封裝規模擴大，傳統有機載板面臨翹曲挑戰，輝達等國際大廠推動次世代AI晶片導入玻璃載板，台廠積極布局TGV與先進封裝。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxQd1ZKNVFFM0JmMjFOSEZYdVI2RVEyZVIzOU1SQnpMZzBHZ1FRRG5IUHFBWjQ3eVRlX0x0Mm12LVJ4Ym5lWWZfMk0zMFBnN0pybGd0VHd3dHVxa2hjRE5SWVUyalNoTXkzWkhpYTlPNDZzTlZoczZYNDZRaklOa0VEMVBhbkptOUtH",
       "tkey": "熱門族群網通沾光PQC火紅！中磊連噴飆人氣智邦也回血了",
@@ -691,227 +861,6 @@
       "pubDate": "Wed, 23 Dec 2026 23:41:00 GMT",
       "stocks": [],
       "background": "AI伺服器受美國出口管制升級及關鍵零組件缺貨影響，TrendForce下修出貨年增幅，供應鏈面臨遞延風險。",
-      "themeTags": [
-        "需求驅動",
-        "政策關稅"
-      ]
-    },
-    {
-      "gid": "CBMiiAFBVV95cUxQd3Y4a25vVlllVF83bE9uVERVQVRXNXRXbjJGZXBPTzNqYjRudGFSZzNONFFvYzRwVGlTMjZ2M0ZTOW5aQ01UWFBjMnhvV0pJXzlnUHBvV1hFek5PYURuSERsR2tNMmgxdFlIYktYZ0x6WFF2RDZZN3FxNS1FYjB2d25jd3FFTXM3",
-      "tkey": "熱門族群千金股成提款機！14檔亮綠燈跌停唯一紅光只剩藥華藥",
-      "title": "《熱門族群》千金股成提款機！14檔亮綠燈跌停 唯一紅光只剩藥華藥 - 富聯網",
-      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6400073001&PU=1002",
-      "source": "富聯網",
-      "pubDate": "Wed, 23 Dec 2026 05:57:00 GMT",
-      "stocks": [
-        {
-          "symbol": "5274",
-          "name": "信驊",
-          "point": "股王跌停軟腳",
-          "limitUp": false
-        },
-        {
-          "symbol": "3443",
-          "name": "創意",
-          "point": "早盤亮燈跌停",
-          "limitUp": false
-        },
-        {
-          "symbol": "3661",
-          "name": "世芯-KY",
-          "point": "早盤亮燈跌停",
-          "limitUp": false
-        },
-        {
-          "symbol": "3529",
-          "name": "力旺",
-          "point": "早盤亮燈跌停",
-          "limitUp": false
-        },
-        {
-          "symbol": "6515",
-          "name": "穎崴",
-          "point": "早盤亮燈跌停",
-          "limitUp": false
-        },
-        {
-          "symbol": "3653",
-          "name": "健策",
-          "point": "早盤亮燈跌停",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "12/24"
-          ]
-        },
-        {
-          "symbol": "6446",
-          "name": "藥華藥",
-          "point": "盤面唯一紅光",
-          "limitUp": false
-        }
-      ],
-      "background": "美國晶片管制負面效應擴大，重創全球半導體與晶片股，導致台股千金股集體走跌。",
-      "themeTags": [
-        "政策關稅"
-      ]
-    },
-    {
-      "gid": "CBMiiAFBVV95cUxPSGpRNFRWMzNmSERXMHhnRVVqUkEtTjdHSEhSYzhNRWp3dm1TeFNkUWNLVDUtR0RTVk1UMzlVU1U0cXdvUWdMT1lfOW83VExJQkQ0ekFsczdlSHQ2eTNORGtPXzVpNFVtMjFXZjJYeGtpR3pKUkNEc0dRaHQySElfSmNKMU1TS29K",
-      "tkey": "熱門族群PQC雙龍頭續飛天資安還有肉？專家這樣說",
-      "title": "《熱門族群》PQC雙龍頭續飛天 資安還有肉？專家這樣說 - 富聯網",
-      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6399941001&PU=0010",
-      "source": "富聯網",
-      "pubDate": "Wed, 23 Dec 2026 03:42:00 GMT",
-      "stocks": [
-        {
-          "symbol": "2330",
-          "name": "台積電",
-          "point": "早盤下殺3%回測10日線",
-          "limitUp": false
-        },
-        {
-          "symbol": "7765",
-          "name": "中華資安",
-          "point": "亮燈攻頂創歷史高",
-          "status": "逼近新高",
-          "dist": -4.3,
-          "limitUp": true,
-          "pct": 9.9,
-          "luw": 2,
-          "luwd": [
-            "12/23",
-            "12/21"
-          ]
-        },
-        {
-          "symbol": "8272",
-          "name": "全景軟體",
-          "point": "同步漲停飛天",
-          "status": "逼近新高",
-          "dist": -1.1,
-          "limitUp": true,
-          "pct": 10
-        },
-        {
-          "symbol": "6140",
-          "name": "訊達",
-          "point": "跟進閃紅燈漲停",
-          "limitUp": true,
-          "pct": 9.9
-        },
-        {
-          "symbol": "5212",
-          "name": "凌網",
-          "point": "跟進閃紅燈漲停",
-          "status": "創新高",
-          "dist": 0,
-          "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/24",
-            "12/23",
-            "12/22",
-            "12/21",
-            "12/18"
-          ]
-        },
-        {
-          "symbol": "7547",
-          "name": "碩網",
-          "point": "跟進閃紅燈漲停",
-          "limitUp": true,
-          "pct": 9.9
-        },
-        {
-          "symbol": "6925",
-          "name": "意藍",
-          "point": "跟進閃紅燈漲停",
-          "limitUp": true,
-          "pct": 9.8
-        },
-        {
-          "symbol": "6751",
-          "name": "智聯服務",
-          "point": "跟進閃紅燈漲停",
-          "limitUp": true,
-          "pct": 9.9
-        },
-        {
-          "symbol": "6898",
-          "name": "程曦資訊",
-          "point": "跟進閃紅燈漲停",
-          "limitUp": true,
-          "pct": 9.9
-        },
-        {
-          "symbol": "7819",
-          "name": "精誠金融",
-          "point": "跟進閃紅燈漲停",
-          "limitUp": true,
-          "pct": 9.9
-        },
-        {
-          "symbol": "6865",
-          "name": "偉康科技",
-          "point": "跟進閃紅燈漲停",
-          "limitUp": true,
-          "pct": 10,
-          "luw": 5,
-          "luwd": [
-            "12/24",
-            "12/23",
-            "12/22",
-            "12/21",
-            "12/18"
-          ]
-        },
-        {
-          "symbol": "7823",
-          "name": "奧義賽博-KY",
-          "point": "跟進閃紅燈漲停",
-          "limitUp": true,
-          "pct": 9.9,
-          "luw": 4,
-          "luwd": [
-            "12/24",
-            "12/23",
-            "12/22",
-            "12/21"
-          ]
-        },
-        {
-          "symbol": "3664",
-          "name": "安瑞-KY",
-          "point": "跟進閃紅燈漲停",
-          "limitUp": true,
-          "pct": 9.9,
-          "luw": 5,
-          "luwd": [
-            "12/24",
-            "12/23",
-            "12/22",
-            "12/21",
-            "12/18"
-          ]
-        },
-        {
-          "symbol": "2412",
-          "name": "中華電信",
-          "point": "子公司中華資安受惠AI",
-          "status": "逼近新高",
-          "dist": -1.7,
-          "limitUp": false
-        },
-        {
-          "symbol": "2327",
-          "name": "國巨",
-          "point": "驚爆遭駭雲端資料庫",
-          "limitUp": false
-        }
-      ],
-      "background": "AI應用加速普及帶動資安需求持續升溫，加上國內資安事件頻傳與後量子密碼學發展，推動資安概念股成為台股避風港。",
       "themeTags": [
         "需求驅動",
         "政策關稅"
