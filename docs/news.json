@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-26T14:02:06.104+08:00",
-  "generatedAt": "2026-12-26T06:02:06.104Z",
+  "asOf": "2026-12-26T17:14:07.199+08:00",
+  "generatedAt": "2026-12-26T09:14:07.199Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -82,6 +82,17 @@
         "12/21"
       ],
       "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "2301",
+      "name": "光寶科",
+      "days": 2,
+      "dates": [
+        "12/26",
+        "12/24"
+      ],
+      "mentions": 2,
       "limitUp": false
     },
     {
@@ -428,6 +439,96 @@
   ],
   "news": [
     {
+      "gid": "CBMiiAFBVV95cUxQOUtnTnJvaW9vNFY4YkR3akpZUTlKUTZOd2xWRlF5Y2x3dU05MHY0WGlDQ25OSnBPdU9Kb2RDeElvLXZhR2Z2Y2dxVlRlaEJ2QjdxS2dCdHBRaFpqZHNqWTQyYl8tNUkxRHFXdWd6UUsxRG5Vay1LY253c0xDMF9IVU50M2Z2Skhq",
+      "tkey": "熱門族群5檔祭庫藏股成功護體",
+      "title": "《熱門族群》5檔祭庫藏股 成功護體 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6402470001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Sat, 26 Dec 2026 08:48:00 GMT",
+      "stocks": [
+        {
+          "symbol": "5285",
+          "name": "日成-KY",
+          "point": "實施庫藏股護盤",
+          "limitUp": false
+        },
+        {
+          "symbol": "1101",
+          "name": "台泥",
+          "point": "買回庫藏股張數居冠",
+          "limitUp": false
+        },
+        {
+          "symbol": "2301",
+          "name": "光寶科",
+          "point": "庫藏股助攻漲幅最大",
+          "limitUp": false
+        },
+        {
+          "symbol": "2323",
+          "name": "可成",
+          "point": "庫藏股助攻順利填息",
+          "limitUp": false
+        },
+        {
+          "symbol": "4527",
+          "name": "金興精密",
+          "point": "實施庫藏股護盤",
+          "limitUp": false
+        }
+      ],
+      "background": "台股日前震盪回檔，多家上市公司祭出庫藏股自救，配合國際貿易戰休兵與 AI 晶片利多，成功帶動股價反彈。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxPQ2xuXzgydFpPY0swQ2Zja3lCMDdTbVlVYkVWcTUwa3VCSUFBWG5fQ240X0VUQVZoUXM0bkNKQnhHVWhJcEhBYllta0JUZlE4N2lJS1V6RF9qM2duRk5rNUtuQXUzeDByRzZMWjRqRWtXcDFaUVE5cWZwSk1xYTIwa1AwTnQ4RXYy",
+      "tkey": "熱門族群台電釋單決標機電四雄豐收",
+      "title": "《熱門族群》台電釋單決標 機電四雄豐收 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6402430001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Sat, 26 Dec 2026 06:32:00 GMT",
+      "stocks": [
+        {
+          "symbol": "1503",
+          "name": "士電",
+          "point": "受惠台電強韌電網",
+          "limitUp": false
+        },
+        {
+          "symbol": "1504",
+          "name": "東元",
+          "point": "受惠台電強韌電網",
+          "limitUp": false
+        },
+        {
+          "symbol": "1513",
+          "name": "中興電",
+          "point": "第四季得標居冠",
+          "limitUp": false
+        },
+        {
+          "symbol": "1514",
+          "name": "亞力",
+          "point": "受惠台電強韌電網",
+          "limitUp": false
+        },
+        {
+          "symbol": "1519",
+          "name": "華城",
+          "point": "受惠台電強韌電網",
+          "limitUp": false
+        }
+      ],
+      "background": "台電加速強韌電網計畫並釋單決標，加上美國電力基礎建設與 AI 資料中心擴建，推升重電與機電大廠接單暢旺。",
+      "themeTags": [
+        "需求驅動",
+        "政策關稅"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxQeWxUbXJod0VUWmpXb1lBNUQ5MnZDaXpBcVVNV1dCYUs1X0xxTEQycmw3WWdod3dHVnFEVE1nUkp1US00NmZOaU13TGhjTUE1dF9RWENsdk9NTFJjVTdOd2FwQWFGdzQzZjZVN1RmX3F1bHEwMXlDWFRkbEtiWjh6RUkyczN5YWdN",
       "tkey": "熱門族群居家五金家具貿易業2027市場更具挑戰",
       "title": "《熱門族群》居家五金家具貿易業 2027市場更具挑戰 - 富聯網",
@@ -649,265 +750,6 @@
       "themeTags": [
         "需求驅動",
         "國際大廠"
-      ]
-    },
-    {
-      "gid": "CBMiiAFBVV95cUxQd1ZKNVFFM0JmMjFOSEZYdVI2RVEyZVIzOU1SQnpMZzBHZ1FRRG5IUHFBWjQ3eVRlX0x0Mm12LVJ4Ym5lWWZfMk0zMFBnN0pybGd0VHd3dHVxa2hjRE5SWVUyalNoTXkzWkhpYTlPNDZzTlZoczZYNDZRaklOa0VEMVBhbkptOUtH",
-      "tkey": "熱門族群網通沾光PQC火紅！中磊連噴飆人氣智邦也回血了",
-      "title": "《熱門族群》網通沾光PQC火紅！中磊連噴飆人氣 智邦也回血了 - 富聯網",
-      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6401065001&PU=1002",
-      "source": "富聯網",
-      "pubDate": "Thu, 24 Dec 2026 04:08:00 GMT",
-      "stocks": [
-        {
-          "symbol": "2382",
-          "name": "廣達",
-          "point": "AI伺服器供應鏈",
-          "limitUp": false
-        },
-        {
-          "symbol": "2345",
-          "name": "智邦",
-          "point": "網通指標回血",
-          "limitUp": false
-        }
-      ],
-      "background": "網通族群受惠於AI資料中心與高速傳輸需求帶動，相關個股人氣回溫，產業隨AI基礎建設持續擴張。",
-      "themeTags": [
-        "需求驅動"
-      ]
-    },
-    {
-      "gid": "CBMiTEFVX3lxTE9ZYnAyQzlHa2UxSWNVSjkzZDlScENMV0RjQjVTQkR4R3lVVm8tNlBjYnh2Tms4Y0M3SHVDWWpWVGpVeFkzLVZBOGtadkk",
-      "tkey": "1224台股熱門族群與個股分析＿AI伺服器供應鏈反彈，IC設計、CPO與生技今日偏弱",
-      "title": "1224 台股熱門族群與個股分析＿AI伺服器供應鏈反彈，IC設計、CPO與生技今日偏弱 - 聚財網",
-      "url": "https://news.wearn.com/c2174300.html",
-      "source": "聚財網",
-      "pubDate": "Thu, 24 Dec 2026 04:06:53 GMT",
-      "stocks": [],
-      "background": "AI伺服器與TPU供應鏈因需求持續強勁而反彈，帶動相關硬體廠業績與股價表現，產業處於AI高速成長週期。",
-      "themeTags": [
-        "需求驅動",
-        "循環位置"
-      ]
-    },
-    {
-      "gid": "CBMiiAFBVV95cUxONVg2Y2t3Ukw1WnRLR0JQTzRvQjgzTmptMVJ1QXJtODdoUWIxTWtyUkY3cHNHblU2NXNOazFDVU1RZlVpdkhzVmEyZEpPRjJYV2NJaVhPbjFlU2RXdTBPSElQZUhlQUlEVXRacXJhanJOZ2R3OFJEZkRiZjRJNXFkcjY4ajNieURi",
-      "tkey": "熱門族群CES暖身！機器人回魂8顆紅燈迎聖誕夜",
-      "title": "《熱門族群》CES暖身！機器人回魂 8顆紅燈迎聖誕夜 - 富聯網",
-      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6401003001&PU=1002",
-      "source": "富聯網",
-      "pubDate": "Thu, 24 Dec 2026 03:10:00 GMT",
-      "stocks": [
-        {
-          "symbol": "3379",
-          "name": "彬台",
-          "point": "強攻漲停板",
-          "limitUp": true,
-          "pct": 10,
-          "luw": 4,
-          "luwd": [
-            "12/24",
-            "12/23",
-            "12/22",
-            "12/21"
-          ]
-        },
-        {
-          "symbol": "3259",
-          "name": "鑫創",
-          "point": "強攻漲停板",
-          "limitUp": true,
-          "pct": 10,
-          "luw": 4,
-          "luwd": [
-            "12/24",
-            "12/23",
-            "12/22",
-            "12/21"
-          ]
-        },
-        {
-          "symbol": "4510",
-          "name": "高鋒",
-          "point": "強攻漲停板",
-          "limitUp": true,
-          "pct": 9.9,
-          "luw": 4,
-          "luwd": [
-            "12/24",
-            "12/23",
-            "12/22",
-            "12/21"
-          ]
-        },
-        {
-          "symbol": "1536",
-          "name": "和大",
-          "point": "強攻漲停板",
-          "limitUp": true,
-          "pct": 9.9,
-          "luw": 1,
-          "luwd": [
-            "12/24"
-          ]
-        },
-        {
-          "symbol": "4534",
-          "name": "慶騰",
-          "point": "強攻漲停板",
-          "limitUp": true,
-          "pct": 9.9,
-          "luw": 4,
-          "luwd": [
-            "12/24",
-            "12/23",
-            "12/22",
-            "12/21"
-          ]
-        },
-        {
-          "symbol": "6922",
-          "name": "宸曜",
-          "point": "強攻漲停板",
-          "status": "逼近新高",
-          "dist": -2.3,
-          "limitUp": true,
-          "pct": 9.9,
-          "luw": 4,
-          "luwd": [
-            "12/24",
-            "12/23",
-            "12/22",
-            "12/21"
-          ]
-        },
-        {
-          "symbol": "6907",
-          "name": "雅特力-KY",
-          "point": "強攻漲停板",
-          "limitUp": true,
-          "pct": 9.7,
-          "luw": 4,
-          "luwd": [
-            "12/24",
-            "12/23",
-            "12/22",
-            "12/21"
-          ]
-        },
-        {
-          "symbol": "5484",
-          "name": "慧友",
-          "point": "強攻漲停板",
-          "limitUp": true,
-          "pct": 9.9,
-          "luw": 1,
-          "luwd": [
-            "12/24"
-          ]
-        },
-        {
-          "symbol": "2365",
-          "name": "昆盈",
-          "point": "集團群起攻之",
-          "limitUp": true,
-          "pct": 9.8,
-          "luw": 1,
-          "luwd": [
-            "12/24"
-          ]
-        },
-        {
-          "symbol": "2359",
-          "name": "所羅門",
-          "point": "群起攻之",
-          "limitUp": true,
-          "pct": 9.9,
-          "luw": 1,
-          "luwd": [
-            "12/24"
-          ]
-        },
-        {
-          "symbol": "2301",
-          "name": "光寶科",
-          "point": "群起攻之",
-          "limitUp": false
-        },
-        {
-          "symbol": "4540",
-          "name": "全球傳動",
-          "point": "群起攻之",
-          "limitUp": false
-        },
-        {
-          "symbol": "2374",
-          "name": "佳能",
-          "point": "群起攻之",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "12/22"
-          ]
-        },
-        {
-          "symbol": "3564",
-          "name": "其陽",
-          "point": "群起攻之",
-          "limitUp": true,
-          "pct": 10,
-          "luw": 4,
-          "luwd": [
-            "12/24",
-            "12/23",
-            "12/22",
-            "12/21"
-          ]
-        },
-        {
-          "symbol": "3594",
-          "name": "磐儀",
-          "point": "群起攻之",
-          "limitUp": false
-        },
-        {
-          "symbol": "2308",
-          "name": "台達電",
-          "point": "群起攻之",
-          "limitUp": false
-        },
-        {
-          "symbol": "8234",
-          "name": "新漢",
-          "point": "群起攻之",
-          "limitUp": false
-        },
-        {
-          "symbol": "3035",
-          "name": "智原",
-          "point": "轉投資雅特力受惠",
-          "limitUp": false
-        }
-      ],
-      "background": "CES展前夕與美國延長貿易休兵帶動美股反彈，人形機器人商用預期增溫，AI視覺辨識應用吸引資金回流。",
-      "themeTags": [
-        "需求驅動",
-        "國際大廠"
-      ]
-    },
-    {
-      "gid": "CBMiiAFBVV95cUxQTWlTRlZpV1VpaG5IbThMQ0VyTnMyYWl0c2dTcGdvN1doVmJmdzRvV1daZ0JyeHdma2hZWEVfdy0wWnowQWJxWnNxeWlKZmMwaVFPTng5RHVIOXpRVHN2b3Fad3VrYmNWOUtqVlpJaTdVODEzdVZ5RFlveWxoRHlzRnN4ZXhHektL",
-      "tkey": "熱門族群AI伺服器明年出貨年增估低於3成",
-      "title": "《熱門族群》AI伺服器明年出貨年增估低於3成 - 富聯網",
-      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6400420001&PU=1002",
-      "source": "富聯網",
-      "pubDate": "Wed, 23 Dec 2026 23:41:00 GMT",
-      "stocks": [],
-      "background": "AI伺服器受美國出口管制升級及關鍵零組件缺貨影響，TrendForce下修出貨年增幅，供應鏈面臨遞延風險。",
-      "themeTags": [
-        "需求驅動",
-        "政策關稅"
       ]
     }
   ]
