@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-26",
+  "updatedAt": "2026-12-26T16:38:48.597Z",
+  "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxQOUtnTnJvaW9vNFY4YkR3akpZUTlKUTZOd2xWRlF5Y2x3dU05MHY0WGlDQ25OSnBPdU9Kb2RDeElvLXZhR2Z2Y2dxVlRlaEJ2QjdxS2dCdHBRaFpqZHNqWTQyYl8tNUkxRHFXdWd6UUsxRG5Vay1LY253c0xDMF9IVU50M2Z2Skhq",
+      "tkey": "熱門族群5檔祭庫藏股成功護體",
+      "title": "《熱門族群》5檔祭庫藏股 成功護體 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6402470001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Sat, 26 Dec 2026 08:48:00 GMT",
+      "stocks": [
+        {
+          "symbol": "5285",
+          "name": "日成-KY",
+          "point": "實施庫藏股護盤",
+          "limitUp": false
+        },
+        {
+          "symbol": "1101",
+          "name": "台泥",
+          "point": "買回庫藏股張數居冠",
+          "limitUp": false
+        },
+        {
+          "symbol": "2301",
+          "name": "光寶科",
+          "point": "庫藏股助攻漲幅最大",
+          "limitUp": false
+        },
+        {
+          "symbol": "2323",
+          "name": "可成",
+          "point": "庫藏股助攻順利填息",
+          "limitUp": false
+        },
+        {
+          "symbol": "4527",
+          "name": "金興精密",
+          "point": "實施庫藏股護盤",
+          "limitUp": false
+        }
+      ],
+      "background": "台股日前震盪回檔，多家上市公司祭出庫藏股自救，配合國際貿易戰休兵與 AI 晶片利多，成功帶動股價反彈。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxPQ2xuXzgydFpPY0swQ2Zja3lCMDdTbVlVYkVWcTUwa3VCSUFBWG5fQ240X0VUQVZoUXM0bkNKQnhHVWhJcEhBYllta0JUZlE4N2lJS1V6RF9qM2duRk5rNUtuQXUzeDByRzZMWjRqRWtXcDFaUVE5cWZwSk1xYTIwa1AwTnQ4RXYy",
+      "tkey": "熱門族群台電釋單決標機電四雄豐收",
+      "title": "《熱門族群》台電釋單決標 機電四雄豐收 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6402430001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Sat, 26 Dec 2026 06:32:00 GMT",
+      "stocks": [
+        {
+          "symbol": "1503",
+          "name": "士電",
+          "point": "受惠台電強韌電網",
+          "limitUp": false
+        },
+        {
+          "symbol": "1504",
+          "name": "東元",
+          "point": "受惠台電強韌電網",
+          "limitUp": false
+        },
+        {
+          "symbol": "1513",
+          "name": "中興電",
+          "point": "第四季得標居冠",
+          "limitUp": false
+        },
+        {
+          "symbol": "1514",
+          "name": "亞力",
+          "point": "受惠台電強韌電網",
+          "limitUp": false
+        },
+        {
+          "symbol": "1519",
+          "name": "華城",
+          "point": "受惠台電強韌電網",
+          "limitUp": false
+        }
+      ],
+      "background": "台電加速強韌電網計畫並釋單決標，加上美國電力基礎建設與 AI 資料中心擴建，推升重電與機電大廠接單暢旺。",
+      "themeTags": [
+        "需求驅動",
+        "政策關稅"
+      ]
+    }
+  ]
+}
