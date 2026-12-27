@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-27T03:02:04.000Z",
+  "updatedAt": "2026-12-27T04:03:54.616Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQeWxUbXJod0VUWmpXb1lBNUQ5MnZDaXpBcVVNV1dCYUs1X0xxTEQycmw3WWdod3dHVnFEVE1nUkp1US00NmZOaU13TGhjTUE1dF9RWENsdk9NTFJjVTdOd2FwQWFGdzQzZjZVN1RmX3F1bHEwMXlDWFRkbEtiWjh6RUkyczN5YWdN",
@@ -13,33 +13,22 @@
         {
           "symbol": "6807",
           "name": "峰源-KY",
-          "point": "調漲報價拉動獲利回升",
-          "limitUp": false
+          "point": "調漲報價拉動獲利回升"
         },
         {
           "symbol": "2908",
           "name": "特力",
-          "point": "併購效益營收逆勢成長",
+          "point": "併購效益使營收逆勢成長",
           "status": "逼近新高",
-          "dist": -3.8,
-          "limitUp": false
+          "dist": -3.8
         },
         {
           "symbol": "8482",
           "name": "商億-KY",
-          "point": "轉移生產降低關稅衝擊",
-          "limitUp": false
-        },
-        {
-          "symbol": "7867",
-          "name": "特力屋",
-          "point": "提供實體營收貢獻",
-          "status": "逼近新高",
-          "dist": -1.2,
-          "limitUp": false
+          "point": "積極布局非美市場新客戶"
         }
       ],
-      "background": "居家五金家具貿易業受油價與運費飆漲、美國房市下行及關稅衝擊，2027年面臨更高挑戰。業者透過轉移生產基地與調整報價因應。",
+      "background": "居家五金家具貿易業受油價與高運費衝擊，加上美國房市下行與資金排擠效應，新年度營運面臨挑戰。",
       "themeTags": [
         "政策關稅",
         "循環位置"
@@ -52,10 +41,497 @@
       "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6402093001&PU=0010",
       "source": "富聯網",
       "pubDate": "Fri, 25 Dec 2026 06:30:00 GMT",
-      "stocks": [],
-      "background": "MERS疫情再度出現，引發市場對防疫相關物資與概念股的需求聯想，資金短線點火。防疫概念股受疫情利多題材帶動，行情具備消息面與題材驅動特性。",
+      "stocks": [
+        {
+          "symbol": "1325",
+          "name": "恆大",
+          "point": "口罩股亮燈漲停",
+          "luw": 1,
+          "luwd": [
+            "12/24"
+          ]
+        },
+        {
+          "symbol": "9103",
+          "name": "美德醫療-DR",
+          "point": "防疫概念股攻漲停",
+          "luw": 1,
+          "luwd": [
+            "12/24"
+          ]
+        },
+        {
+          "symbol": "9919",
+          "name": "康那香",
+          "point": "不織布與口罩漲停",
+          "luw": 1,
+          "luwd": [
+            "12/24"
+          ]
+        },
+        {
+          "symbol": "1789",
+          "name": "神隆",
+          "point": ""
+        },
+        {
+          "symbol": "4121",
+          "name": "優盛",
+          "point": "體溫量測買盤點火"
+        },
+        {
+          "symbol": "4142",
+          "name": "國光生",
+          "point": ""
+        },
+        {
+          "symbol": "4736",
+          "name": "泰博",
+          "point": ""
+        },
+        {
+          "symbol": "4743",
+          "name": "合一",
+          "point": ""
+        },
+        {
+          "symbol": "6504",
+          "name": "南六",
+          "point": "不織布廠獲買盤點火"
+        },
+        {
+          "symbol": "1731",
+          "name": "毛寶",
+          "point": "清潔用品廠獲點火",
+          "status": "逼近新高",
+          "dist": -9.1
+        },
+        {
+          "symbol": "4114",
+          "name": "健喬",
+          "point": ""
+        },
+        {
+          "symbol": "4107",
+          "name": "邦特",
+          "point": ""
+        },
+        {
+          "symbol": "4123",
+          "name": "晟德",
+          "point": ""
+        },
+        {
+          "symbol": "4133",
+          "name": "亞諾法",
+          "point": "檢測試劑廠獲點火"
+        },
+        {
+          "symbol": "1707",
+          "name": "葡萄王",
+          "point": ""
+        },
+        {
+          "symbol": "1720",
+          "name": "生達",
+          "point": ""
+        },
+        {
+          "symbol": "4105",
+          "name": "東洋",
+          "point": "",
+          "status": "創新高",
+          "dist": -0.4
+        },
+        {
+          "symbol": "1732",
+          "name": "毛寶",
+          "point": ""
+        },
+        {
+          "symbol": "1734",
+          "name": "杏輝",
+          "point": ""
+        },
+        {
+          "symbol": "4746",
+          "name": "台耀",
+          "point": ""
+        },
+        {
+          "symbol": "6589",
+          "name": "台康生技",
+          "point": ""
+        },
+        {
+          "symbol": "8436",
+          "name": "大江",
+          "point": ""
+        },
+        {
+          "symbol": "4162",
+          "name": "智擎",
+          "point": ""
+        },
+        {
+          "symbol": "4147",
+          "name": "中裕",
+          "point": ""
+        },
+        {
+          "symbol": "4721",
+          "name": "美時",
+          "point": ""
+        },
+        {
+          "symbol": "4747",
+          "name": "浩鼎",
+          "point": ""
+        },
+        {
+          "symbol": "4108",
+          "name": "常榮",
+          "point": ""
+        },
+        {
+          "symbol": "4111",
+          "name": "濟生",
+          "point": ""
+        },
+        {
+          "symbol": "4128",
+          "name": "中天",
+          "point": ""
+        },
+        {
+          "symbol": "4137",
+          "name": "麗豐-KY",
+          "point": ""
+        },
+        {
+          "symbol": "4148",
+          "name": "全宇生技-KY",
+          "point": ""
+        },
+        {
+          "symbol": "4155",
+          "name": "訊映",
+          "point": ""
+        },
+        {
+          "symbol": "4157",
+          "name": "太景*-KY",
+          "point": ""
+        },
+        {
+          "symbol": "4163",
+          "name": "雃博",
+          "point": ""
+        },
+        {
+          "symbol": "4164",
+          "name": "承醫",
+          "point": ""
+        },
+        {
+          "symbol": "4168",
+          "name": "醣聯",
+          "point": ""
+        },
+        {
+          "symbol": "4171",
+          "name": "瑞基",
+          "point": ""
+        },
+        {
+          "symbol": "4174",
+          "name": "浩鼎",
+          "point": "",
+          "luw": 4,
+          "luwd": [
+            "12/24",
+            "12/23",
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "4175",
+          "name": "杏國",
+          "point": ""
+        },
+        {
+          "symbol": "4180",
+          "name": "安克",
+          "point": ""
+        },
+        {
+          "symbol": "4190",
+          "name": "佐登-KY",
+          "point": ""
+        },
+        {
+          "symbol": "4192",
+          "name": "杏輝",
+          "point": ""
+        },
+        {
+          "symbol": "4722",
+          "name": "國精化",
+          "point": ""
+        },
+        {
+          "symbol": "4726",
+          "name": "永昕",
+          "point": ""
+        },
+        {
+          "symbol": "4728",
+          "name": "雙美",
+          "point": ""
+        },
+        {
+          "symbol": "4731",
+          "name": "美時",
+          "point": ""
+        },
+        {
+          "symbol": "4733",
+          "name": "上緯投控",
+          "point": ""
+        },
+        {
+          "symbol": "4735",
+          "name": "豪展",
+          "point": ""
+        },
+        {
+          "symbol": "4737",
+          "name": "華廣",
+          "point": ""
+        },
+        {
+          "symbol": "4739",
+          "name": "康諾",
+          "point": ""
+        },
+        {
+          "symbol": "4741",
+          "name": "鴻海",
+          "point": ""
+        },
+        {
+          "symbol": "4742",
+          "name": "新穎生醫",
+          "point": ""
+        },
+        {
+          "symbol": "4745",
+          "name": "合富-KY",
+          "point": "",
+          "luw": 4,
+          "luwd": [
+            "12/24",
+            "12/23",
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "4754",
+          "name": "國光生",
+          "point": ""
+        },
+        {
+          "symbol": "4755",
+          "name": "三顧",
+          "point": ""
+        },
+        {
+          "symbol": "6535",
+          "name": "順藥",
+          "point": ""
+        },
+        {
+          "symbol": "6541",
+          "name": "泰福-KY",
+          "point": "",
+          "luw": 2,
+          "luwd": [
+            "12/24",
+            "12/23"
+          ]
+        },
+        {
+          "symbol": "6548",
+          "name": "長聖",
+          "point": ""
+        },
+        {
+          "symbol": "6550",
+          "name": "北極星藥業-KY",
+          "point": "",
+          "luw": 2,
+          "luwd": [
+            "12/23",
+            "12/22"
+          ]
+        },
+        {
+          "symbol": "6552",
+          "name": "易威",
+          "point": ""
+        },
+        {
+          "symbol": "6569",
+          "name": "醫揚",
+          "point": ""
+        },
+        {
+          "symbol": "6576",
+          "name": "鋒魁科技",
+          "point": ""
+        },
+        {
+          "symbol": "6578",
+          "name": "達爾膚",
+          "point": ""
+        },
+        {
+          "symbol": "6582",
+          "name": "申豐",
+          "point": ""
+        },
+        {
+          "symbol": "6584",
+          "name": "南良",
+          "point": ""
+        },
+        {
+          "symbol": "6586",
+          "name": "富野",
+          "point": ""
+        },
+        {
+          "symbol": "6591",
+          "name": "動力-KY",
+          "point": ""
+        },
+        {
+          "symbol": "6593",
+          "name": "台灣銘板",
+          "point": ""
+        },
+        {
+          "symbol": "6598",
+          "name": "ABC-KY",
+          "point": ""
+        },
+        {
+          "symbol": "6603",
+          "name": "富強鑫",
+          "point": ""
+        },
+        {
+          "symbol": "6605",
+          "name": "帝寶",
+          "point": ""
+        },
+        {
+          "symbol": "6606",
+          "name": "建新國際",
+          "point": ""
+        },
+        {
+          "symbol": "6609",
+          "name": "瀧澤科",
+          "point": ""
+        },
+        {
+          "symbol": "6612",
+          "name": "奈米醫材",
+          "point": ""
+        },
+        {
+          "symbol": "6613",
+          "name": "特昇-KY",
+          "point": ""
+        },
+        {
+          "symbol": "6615",
+          "name": "元晶",
+          "point": ""
+        },
+        {
+          "symbol": "6616",
+          "name": "特昇-KY",
+          "point": ""
+        },
+        {
+          "symbol": "6617",
+          "name": "共信-KY",
+          "point": ""
+        },
+        {
+          "symbol": "6618",
+          "name": "會獅",
+          "point": ""
+        },
+        {
+          "symbol": "6623",
+          "name": "中探針",
+          "point": ""
+        },
+        {
+          "symbol": "6624",
+          "name": "萬達光電",
+          "point": ""
+        },
+        {
+          "symbol": "6625",
+          "name": "i-Charging",
+          "point": ""
+        },
+        {
+          "symbol": "6629",
+          "name": "世德",
+          "point": ""
+        },
+        {
+          "symbol": "6638",
+          "name": "中裕",
+          "point": ""
+        },
+        {
+          "symbol": "6640",
+          "name": "均華",
+          "point": ""
+        },
+        {
+          "symbol": "6641",
+          "name": "基士德-KY",
+          "point": ""
+        },
+        {
+          "symbol": "6642",
+          "name": "富致",
+          "point": ""
+        },
+        {
+          "symbol": "6643",
+          "name": "M31",
+          "point": ""
+        },
+        {
+          "symbol": "4732",
+          "name": "寶齡富錦",
+          "point": "檢測試劑廠獲點火"
+        }
+      ],
+      "background": "中國大陸再現 MERS 疫情引發市場關注，帶動口罩與防疫物資備貨需求升溫，防疫概念股短線走強。",
       "themeTags": [
-        "需求驅動"
+        "需求驅動",
+        "循環位置"
       ]
     },
     {
@@ -69,27 +545,23 @@
         {
           "symbol": "3037",
           "name": "欣興",
-          "point": "迎ABF轉單契機",
-          "limitUp": false
+          "point": "迎來轉單並積極擴產"
         },
         {
           "symbol": "8046",
           "name": "南電",
-          "point": "迎ABF轉單契機",
-          "limitUp": false
+          "point": "ABF載板三雄之一"
         },
         {
           "symbol": "3189",
           "name": "景碩",
-          "point": "迎ABF轉單契機",
-          "limitUp": false
+          "point": "三年內產能拚翻倍"
         }
       ],
-      "background": "AI伺服器高階載板需求強勁，國際指標大廠揖斐電產能滿載，帶動ABF載板供不應求，台廠積極擴產迎轉單。",
+      "background": "AI伺服器需求強勁使高階ABF載板供不應求，國際大廠揖斐電擴產難解渴，帶動台廠ABF三雄迎來轉單與擴產商機。",
       "themeTags": [
         "需求驅動",
-        "國際大廠",
-        "循環位置"
+        "國際大廠"
       ]
     },
     {

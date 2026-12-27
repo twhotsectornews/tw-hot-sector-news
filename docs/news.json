@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-27T11:02:04.002+08:00",
-  "generatedAt": "2026-12-27T03:02:04.002Z",
+  "asOf": "2026-12-27T12:03:54.619+08:00",
+  "generatedAt": "2026-12-27T04:03:54.619Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -110,8 +110,7 @@
         "12/25",
         "12/21"
       ],
-      "mentions": 3,
-      "limitUp": false
+      "mentions": 3
     },
     {
       "symbol": "3189",
@@ -121,8 +120,7 @@
         "12/25",
         "12/21"
       ],
-      "mentions": 3,
-      "limitUp": false
+      "mentions": 3
     },
     {
       "symbol": "2345",
@@ -134,6 +132,25 @@
       ],
       "mentions": 2,
       "limitUp": false
+    },
+    {
+      "symbol": "4174",
+      "name": "浩鼎",
+      "days": 2,
+      "dates": [
+        "12/27",
+        "12/25"
+      ],
+      "mentions": 2,
+      "limitUp": true,
+      "pct": 10,
+      "luw": 4,
+      "luwd": [
+        "12/24",
+        "12/23",
+        "12/22",
+        "12/21"
+      ]
     },
     {
       "symbol": "6446",
@@ -167,6 +184,16 @@
       ],
       "mentions": 2,
       "limitUp": false
+    },
+    {
+      "symbol": "4755",
+      "name": "三顧",
+      "days": 2,
+      "dates": [
+        "12/25",
+        "12/21"
+      ],
+      "mentions": 2
     },
     {
       "symbol": "6515",
@@ -400,38 +427,6 @@
       ],
       "mentions": 2,
       "limitUp": false
-    },
-    {
-      "symbol": "6590",
-      "name": "普鴻",
-      "days": 2,
-      "dates": [
-        "12/22",
-        "12/21"
-      ],
-      "mentions": 2,
-      "status": "逼近新高",
-      "dist": -6.6,
-      "limitUp": false
-    },
-    {
-      "symbol": "6526",
-      "name": "達發",
-      "days": 2,
-      "dates": [
-        "12/22",
-        "12/21"
-      ],
-      "mentions": 2,
-      "status": "創新高",
-      "dist": 0,
-      "limitUp": true,
-      "pct": 10,
-      "luw": 2,
-      "luwd": [
-        "12/22",
-        "12/21"
-      ]
     }
   ],
   "news": [
