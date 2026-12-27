@@ -1,11 +1,63 @@
 {
-  "asOf": "2026-12-27T00:38:48.604+08:00",
-  "generatedAt": "2026-12-26T16:38:48.604Z",
+  "asOf": "2026-12-27T11:02:04.002+08:00",
+  "generatedAt": "2026-12-27T03:02:04.002Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
   "aiSource": "gemini",
   "hot7": [
+    {
+      "symbol": "5388",
+      "name": "中磊",
+      "days": 3,
+      "dates": [
+        "12/27",
+        "12/22",
+        "12/21"
+      ],
+      "mentions": 3,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/22",
+        "12/21"
+      ]
+    },
+    {
+      "symbol": "3596",
+      "name": "智易",
+      "days": 3,
+      "dates": [
+        "12/27",
+        "12/22",
+        "12/21"
+      ],
+      "mentions": 3,
+      "limitUp": false,
+      "luw": 3,
+      "luwd": [
+        "12/23",
+        "12/22",
+        "12/21"
+      ]
+    },
+    {
+      "symbol": "3704",
+      "name": "合勤控",
+      "days": 3,
+      "dates": [
+        "12/27",
+        "12/22",
+        "12/21"
+      ],
+      "mentions": 3,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/22",
+        "12/21"
+      ]
+    },
     {
       "symbol": "2330",
       "name": "台積電",
@@ -70,6 +122,39 @@
         "12/21"
       ],
       "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "2345",
+      "name": "智邦",
+      "days": 2,
+      "dates": [
+        "12/27",
+        "12/24"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "6446",
+      "name": "藥華藥",
+      "days": 2,
+      "dates": [
+        "12/27",
+        "12/23"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "6472",
+      "name": "保瑞",
+      "days": 2,
+      "dates": [
+        "12/27",
+        "12/21"
+      ],
+      "mentions": 2,
       "limitUp": false
     },
     {
@@ -330,58 +415,6 @@
       "limitUp": false
     },
     {
-      "symbol": "5388",
-      "name": "中磊",
-      "days": 2,
-      "dates": [
-        "12/22",
-        "12/21"
-      ],
-      "mentions": 2,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 2,
-      "luwd": [
-        "12/22",
-        "12/21"
-      ]
-    },
-    {
-      "symbol": "3596",
-      "name": "智易",
-      "days": 2,
-      "dates": [
-        "12/22",
-        "12/21"
-      ],
-      "mentions": 2,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 3,
-      "luwd": [
-        "12/23",
-        "12/22",
-        "12/21"
-      ]
-    },
-    {
-      "symbol": "3704",
-      "name": "合勤控",
-      "days": 2,
-      "dates": [
-        "12/22",
-        "12/21"
-      ],
-      "mentions": 2,
-      "limitUp": true,
-      "pct": 9.8,
-      "luw": 2,
-      "luwd": [
-        "12/22",
-        "12/21"
-      ]
-    },
-    {
       "symbol": "6526",
       "name": "達發",
       "days": 2,
@@ -402,6 +435,156 @@
     }
   ],
   "news": [
+    {
+      "gid": "CBMiX0FVX3lxTE5uVldsU2JFUi1NRVdMcWZ5bmd4ODdWQ21YQ0REMzVWc0hUbWNueTZfMlNmRmRfaVd5NDFpOXdrMVhWTTdMNFNfRVl3XzlSN0ZkZDV5LW9jUVNTa1Y0OEZn0gFkQVVfeXFMTlRTcUhsaEJFeXg0bDlqMW9RUnZ5UjMtbFl5cmR5SDRVWDNRTnI4SE9PY2hBSHRNZ01TNXp2T2kzTzhmc2RMN2E2akhVNW1xVFFpeFB6SzFMbHVaeHlwM2xlR05ROQ",
+      "tkey": "熱門族群量子密碼題材發酵網通族群吸睛",
+      "title": "熱門族群》量子密碼題材發酵 網通族群吸睛 - 自由財經",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5683096",
+      "source": "自由財經",
+      "pubDate": "Sat, 26 Dec 2026 23:05:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2345",
+          "name": "智邦",
+          "point": "誤植實體清單跌幅逾10%",
+          "limitUp": false
+        },
+        {
+          "symbol": "5388",
+          "name": "中磊",
+          "point": "週漲幅高達42.02%",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "3596",
+          "name": "智易",
+          "point": "週漲幅達32.48%",
+          "limitUp": false,
+          "luw": 3,
+          "luwd": [
+            "12/23",
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "3704",
+          "name": "合勤控",
+          "point": "週漲幅達18.27%",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "6263",
+          "name": "普萊德",
+          "point": "週漲幅達15.51%",
+          "status": "高檔修正",
+          "dist": -11.1,
+          "limitUp": false
+        }
+      ],
+      "background": "後量子密碼（PQC）題材發酵，推升網通族群迎來換機潮。產業需求溫和成長，相關個股搶攻網通與資安商機。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiX0FVX3lxTE9SdmI0MTRYMHdmR3NGLWlJS19SU3p5cVIwMlZ2R2FTNmxxVFZNSkZBNUFidklZSWFzckxBNU9ZaDdhS1BucnZfUjlnNlY3bWUwdkRKazkwNzRya1BYdTNr0gFkQVVfeXFMTXNEM3JQbEdscDVPeGNvdlpuWEZXZlp5c0xJNzYyYkZlRDllVEZHZ3R5WjhQVXo0S2JTWTdKcFJQWndWZlExY2xkVWpXSWtqSXpZd0RPUTVkM3dIMk1yRFptcUN6aA",
+      "tkey": "熱門族群生技股利多一波波指標股看浩鼎、藥華藥",
+      "title": "熱門族群》生技股利多一波波 指標股看浩鼎、藥華藥 - 自由財經",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5682936",
+      "source": "自由財經",
+      "pubDate": "Sat, 26 Dec 2026 23:00:00 GMT",
+      "stocks": [
+        {
+          "symbol": "4174",
+          "name": "浩鼎",
+          "point": "單週大漲近四成",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 4,
+          "luwd": [
+            "12/24",
+            "12/23",
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "6945",
+          "name": "圓祥生技",
+          "point": "向浩鼎授權使用平台",
+          "limitUp": false
+        },
+        {
+          "symbol": "1784",
+          "name": "訊聯",
+          "point": "外泌體業務營收成長",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 4,
+          "luwd": [
+            "12/24",
+            "12/23",
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "4160",
+          "name": "訊聯基因",
+          "point": "股價大漲22%",
+          "limitUp": false,
+          "luw": 4,
+          "luwd": [
+            "12/24",
+            "12/23",
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "6733",
+          "name": "博晟生醫",
+          "point": "授權美國新創公司",
+          "limitUp": false,
+          "luw": 4,
+          "luwd": [
+            "12/24",
+            "12/23",
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "6446",
+          "name": "藥華藥",
+          "point": "股價強彈17%突破盤整",
+          "limitUp": false
+        },
+        {
+          "symbol": "6472",
+          "name": "保瑞",
+          "point": "股價上漲14%",
+          "limitUp": false
+        }
+      ],
+      "background": "生技股受惠資金轉進與個別公司授權利多，指標股帶動族群逆勢強勢。部分防疫題材亦吸引短期資金。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxQOUtnTnJvaW9vNFY4YkR3akpZUTlKUTZOd2xWRlF5Y2x3dU05MHY0WGlDQ25OSnBPdU9Kb2RDeElvLXZhR2Z2Y2dxVlRlaEJ2QjdxS2dCdHBRaFpqZHNqWTQyYl8tNUkxRHFXdWd6UUsxRG5Vay1LY253c0xDMF9IVU50M2Z2Skhq",
       "tkey": "熱門族群5檔祭庫藏股成功護體",
@@ -490,230 +673,6 @@
       "themeTags": [
         "需求驅動",
         "政策關稅"
-      ]
-    },
-    {
-      "gid": "CBMiiAFBVV95cUxQeWxUbXJod0VUWmpXb1lBNUQ5MnZDaXpBcVVNV1dCYUs1X0xxTEQycmw3WWdod3dHVnFEVE1nUkp1US00NmZOaU13TGhjTUE1dF9RWENsdk9NTFJjVTdOd2FwQWFGdzQzZjZVN1RmX3F1bHEwMXlDWFRkbEtiWjh6RUkyczN5YWdN",
-      "tkey": "熱門族群居家五金家具貿易業2027市場更具挑戰",
-      "title": "《熱門族群》居家五金家具貿易業 2027市場更具挑戰 - 富聯網",
-      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6402136001&PU=1002",
-      "source": "富聯網",
-      "pubDate": "Fri, 25 Dec 2026 07:56:00 GMT",
-      "stocks": [
-        {
-          "symbol": "6807",
-          "name": "峰源-KY",
-          "point": "調漲報價拉動獲利回升",
-          "limitUp": false
-        },
-        {
-          "symbol": "2908",
-          "name": "特力",
-          "point": "併購效益營收逆勢成長",
-          "status": "逼近新高",
-          "dist": -3.8,
-          "limitUp": false
-        },
-        {
-          "symbol": "8482",
-          "name": "商億-KY",
-          "point": "轉移生產降低關稅衝擊",
-          "limitUp": false
-        },
-        {
-          "symbol": "7867",
-          "name": "特力屋",
-          "point": "提供實體營收貢獻",
-          "status": "逼近新高",
-          "dist": -1.2,
-          "limitUp": false
-        }
-      ],
-      "background": "居家五金家具貿易業受油價與運費飆漲、美國房市下行及關稅衝擊，2027年面臨更高挑戰。業者透過轉移生產基地與調整報價因應。",
-      "themeTags": [
-        "政策關稅",
-        "循環位置"
-      ]
-    },
-    {
-      "gid": "CBMiiAFBVV95cUxQQU9OYTR5eTA0S1RJYnVfbUVubVFBSlljNEJ4TTE4dksxWVZaRlc1MEozOHYwSGt1Uk9ZMmp4aUotNThRbEJPdWRyZU5aVU9mdzJsWENIbzQ1UUxOWGhaRm5YbDBIZjVseHJ2U25yZVAtbnNHRFB1QVY4SHlnNjJhOXNtWHVSSzJZ",
-      "tkey": "熱門族群MERS疫情再現防疫股點火",
-      "title": "《熱門族群》MERS疫情再現 防疫股點火 - 富聯網",
-      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6402093001&PU=0010",
-      "source": "富聯網",
-      "pubDate": "Fri, 25 Dec 2026 06:30:00 GMT",
-      "stocks": [],
-      "background": "MERS疫情再度出現，引發市場對防疫相關物資與概念股的需求聯想，資金短線點火。防疫概念股受疫情利多題材帶動，行情具備消息面與題材驅動特性。",
-      "themeTags": [
-        "需求驅動"
-      ]
-    },
-    {
-      "gid": "CBMiiAFBVV95cUxNaUFpYTd0azJrV3NnYkZWUmMxdlRKVUpLa0k2VDdmbnFQd3ZrNDgwVC01UFJlTDBoWV9JLVFwOTNxT0tOUmVISGFsOXFxb0lnR3VQbWNjOC1qbXRZUTUwcVVfbXJSd1YxNE9PVnFnLTNfanI4OW9RZ21HTFVOMW9ldDFFOUFkV0JR",
-      "tkey": "熱門族群揖斐電擴產難解渴ABF三雄搶單",
-      "title": "《熱門族群》揖斐電擴產難解渴 ABF三雄搶單 - 富聯網",
-      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6402049001&PU=1002",
-      "source": "富聯網",
-      "pubDate": "Fri, 25 Dec 2026 05:00:00 GMT",
-      "stocks": [
-        {
-          "symbol": "3037",
-          "name": "欣興",
-          "point": "迎ABF轉單契機",
-          "limitUp": false
-        },
-        {
-          "symbol": "8046",
-          "name": "南電",
-          "point": "迎ABF轉單契機",
-          "limitUp": false
-        },
-        {
-          "symbol": "3189",
-          "name": "景碩",
-          "point": "迎ABF轉單契機",
-          "limitUp": false
-        }
-      ],
-      "background": "AI伺服器高階載板需求強勁，國際指標大廠揖斐電產能滿載，帶動ABF載板供不應求，台廠積極擴產迎轉單。",
-      "themeTags": [
-        "需求驅動",
-        "國際大廠",
-        "循環位置"
-      ]
-    },
-    {
-      "gid": "CBMiiAFBVV95cUxPaW9WbFpOOFQxWW9IZVYxY2RFeFdEbzhrNnRsajBnWEhILTNtZi1pQjZLRkVfTzNXTDN5R19XdU5QLTdDOFZPR0lsMFpSYS1hSzJ0WGtHN0xlOWNoRERqdnZCdXktQkYwTFRVZ0RsNkhTeHhWODU5QWJHMGdOTjJNZjRqaWtNaDFo",
-      "tkey": "熱門族群AI封裝升級台廠搶玻璃載板",
-      "title": "《熱門族群》AI封裝升級 台廠搶玻璃載板 - 富聯網",
-      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6402029001&PU=1002",
-      "source": "富聯網",
-      "pubDate": "Fri, 25 Dec 2026 03:56:00 GMT",
-      "stocks": [
-        {
-          "symbol": "3044",
-          "name": "健鼎",
-          "point": "",
-          "limitUp": false
-        },
-        {
-          "symbol": "2383",
-          "name": "台光電",
-          "point": "",
-          "limitUp": false
-        },
-        {
-          "symbol": "3711",
-          "name": "日月光投控",
-          "point": "與客戶評估封裝可行性",
-          "limitUp": false
-        },
-        {
-          "symbol": "3481",
-          "name": "群創",
-          "point": "持續送樣國際客戶驗證",
-          "limitUp": false
-        },
-        {
-          "symbol": "4961",
-          "name": "天鈺",
-          "point": "",
-          "limitUp": false
-        },
-        {
-          "symbol": "8046",
-          "name": "南電",
-          "point": "",
-          "limitUp": false
-        },
-        {
-          "symbol": "2409",
-          "name": "友達",
-          "point": "攜手康寧擴大半導體封裝",
-          "limitUp": false
-        },
-        {
-          "symbol": "3583",
-          "name": "辛耘",
-          "point": "",
-          "limitUp": false
-        },
-        {
-          "symbol": "3189",
-          "name": "景碩",
-          "point": "研發轉向陶瓷通孔與ABF",
-          "limitUp": false
-        },
-        {
-          "symbol": "3037",
-          "name": "欣興",
-          "point": "參與美系玻璃基板供應鏈",
-          "limitUp": false
-        },
-        {
-          "symbol": "6531",
-          "name": "愛普*",
-          "point": "",
-          "limitUp": false
-        },
-        {
-          "symbol": "3545",
-          "name": "敦泰",
-          "point": "",
-          "limitUp": false
-        },
-        {
-          "symbol": "3680",
-          "name": "家登",
-          "point": "",
-          "limitUp": false
-        },
-        {
-          "symbol": "2330",
-          "name": "台積電",
-          "point": "推進面板級先進封裝CoPoS",
-          "limitUp": false
-        },
-        {
-          "symbol": "6515",
-          "name": "穎崴",
-          "point": "",
-          "limitUp": false
-        },
-        {
-          "symbol": "6182",
-          "name": "合晶",
-          "point": "",
-          "limitUp": false
-        },
-        {
-          "symbol": "6505",
-          "name": "台塑化",
-          "point": "",
-          "limitUp": false
-        },
-        {
-          "symbol": "3653",
-          "name": "健策",
-          "point": "",
-          "limitUp": true,
-          "pct": 9.9,
-          "luw": 1,
-          "luwd": [
-            "12/24"
-          ]
-        },
-        {
-          "symbol": "6239",
-          "name": "力成",
-          "point": "",
-          "limitUp": false
-        }
-      ],
-      "background": "AI晶片封裝規模擴大，傳統有機載板面臨翹曲挑戰，輝達等國際大廠推動次世代AI晶片導入玻璃載板，台廠積極布局TGV與先進封裝。",
-      "themeTags": [
-        "需求驅動",
-        "國際大廠"
       ]
     }
   ]
