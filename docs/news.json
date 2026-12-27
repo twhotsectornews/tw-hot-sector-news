@@ -1,63 +1,11 @@
 {
-  "asOf": "2026-12-27T18:42:50.826+08:00",
-  "generatedAt": "2026-12-27T10:42:50.826Z",
+  "asOf": "2026-12-28T00:01:56.340+08:00",
+  "generatedAt": "2026-12-27T16:01:56.340Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
   "aiSource": "gemini",
   "hot7": [
-    {
-      "symbol": "5388",
-      "name": "中磊",
-      "days": 3,
-      "dates": [
-        "12/27",
-        "12/22",
-        "12/21"
-      ],
-      "mentions": 3,
-      "limitUp": false,
-      "luw": 2,
-      "luwd": [
-        "12/22",
-        "12/21"
-      ]
-    },
-    {
-      "symbol": "3596",
-      "name": "智易",
-      "days": 3,
-      "dates": [
-        "12/27",
-        "12/22",
-        "12/21"
-      ],
-      "mentions": 3,
-      "limitUp": false,
-      "luw": 3,
-      "luwd": [
-        "12/23",
-        "12/22",
-        "12/21"
-      ]
-    },
-    {
-      "symbol": "3704",
-      "name": "合勤控",
-      "days": 3,
-      "dates": [
-        "12/27",
-        "12/22",
-        "12/21"
-      ],
-      "mentions": 3,
-      "limitUp": false,
-      "luw": 2,
-      "luwd": [
-        "12/22",
-        "12/21"
-      ]
-    },
     {
       "symbol": "2330",
       "name": "台積電",
@@ -71,58 +19,6 @@
       "limitUp": false
     },
     {
-      "symbol": "3653",
-      "name": "健策",
-      "days": 3,
-      "dates": [
-        "12/25",
-        "12/23",
-        "12/21"
-      ],
-      "mentions": 3,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 1,
-      "luwd": [
-        "12/24"
-      ]
-    },
-    {
-      "symbol": "8272",
-      "name": "全景軟體",
-      "days": 3,
-      "dates": [
-        "12/23",
-        "12/22",
-        "12/21"
-      ],
-      "mentions": 3,
-      "status": "逼近新高",
-      "dist": -1.1,
-      "limitUp": true,
-      "pct": 10
-    },
-    {
-      "symbol": "3037",
-      "name": "欣興",
-      "days": 2,
-      "dates": [
-        "12/25",
-        "12/21"
-      ],
-      "mentions": 3
-    },
-    {
-      "symbol": "3189",
-      "name": "景碩",
-      "days": 2,
-      "dates": [
-        "12/25",
-        "12/21"
-      ],
-      "mentions": 3
-    },
-    {
       "symbol": "2345",
       "name": "智邦",
       "days": 2,
@@ -134,23 +30,61 @@
       "limitUp": false
     },
     {
+      "symbol": "5388",
+      "name": "中磊",
+      "days": 2,
+      "dates": [
+        "12/27",
+        "12/22"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/22",
+        "12/21"
+      ]
+    },
+    {
+      "symbol": "3596",
+      "name": "智易",
+      "days": 2,
+      "dates": [
+        "12/27",
+        "12/22"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 3,
+      "luwd": [
+        "12/23",
+        "12/22",
+        "12/21"
+      ]
+    },
+    {
+      "symbol": "3704",
+      "name": "合勤控",
+      "days": 2,
+      "dates": [
+        "12/27",
+        "12/22"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 2,
+      "luwd": [
+        "12/22",
+        "12/21"
+      ]
+    },
+    {
       "symbol": "6446",
       "name": "藥華藥",
       "days": 2,
       "dates": [
         "12/27",
         "12/23"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "6472",
-      "name": "保瑞",
-      "days": 2,
-      "dates": [
-        "12/27",
-        "12/21"
       ],
       "mentions": 2,
       "limitUp": false
@@ -178,47 +112,12 @@
       "limitUp": false
     },
     {
-      "symbol": "4534",
-      "name": "慶騰",
+      "symbol": "3653",
+      "name": "健策",
       "days": 2,
       "dates": [
-        "12/24",
-        "12/21"
-      ],
-      "mentions": 2,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 4,
-      "luwd": [
-        "12/24",
-        "12/23",
-        "12/22",
-        "12/21"
-      ]
-    },
-    {
-      "symbol": "2365",
-      "name": "昆盈",
-      "days": 2,
-      "dates": [
-        "12/24",
-        "12/21"
-      ],
-      "mentions": 2,
-      "limitUp": true,
-      "pct": 9.8,
-      "luw": 1,
-      "luwd": [
-        "12/24"
-      ]
-    },
-    {
-      "symbol": "2359",
-      "name": "所羅門",
-      "days": 2,
-      "dates": [
-        "12/24",
-        "12/21"
+        "12/25",
+        "12/23"
       ],
       "mentions": 2,
       "limitUp": true,
@@ -227,28 +126,6 @@
       "luwd": [
         "12/24"
       ]
-    },
-    {
-      "symbol": "4540",
-      "name": "全球傳動",
-      "days": 2,
-      "dates": [
-        "12/24",
-        "12/21"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "2308",
-      "name": "台達電",
-      "days": 2,
-      "dates": [
-        "12/24",
-        "12/21"
-      ],
-      "mentions": 2,
-      "limitUp": false
     },
     {
       "symbol": "3529",
@@ -279,6 +156,20 @@
         "12/23",
         "12/21"
       ]
+    },
+    {
+      "symbol": "8272",
+      "name": "全景軟體",
+      "days": 2,
+      "dates": [
+        "12/23",
+        "12/22"
+      ],
+      "mentions": 2,
+      "status": "逼近新高",
+      "dist": -1.1,
+      "limitUp": true,
+      "pct": 10
     },
     {
       "symbol": "6898",
@@ -313,25 +204,6 @@
       ]
     },
     {
-      "symbol": "7823",
-      "name": "奧義賽博-KY",
-      "days": 2,
-      "dates": [
-        "12/23",
-        "12/21"
-      ],
-      "mentions": 2,
-      "limitUp": true,
-      "pct": 9.9,
-      "luw": 4,
-      "luwd": [
-        "12/24",
-        "12/23",
-        "12/22",
-        "12/21"
-      ]
-    },
-    {
       "symbol": "3664",
       "name": "安瑞-KY",
       "days": 2,
@@ -349,86 +221,6 @@
         "12/22",
         "12/21",
         "12/18"
-      ]
-    },
-    {
-      "symbol": "2344",
-      "name": "華邦電",
-      "days": 2,
-      "dates": [
-        "12/22",
-        "12/21"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "12/17"
-      ]
-    },
-    {
-      "symbol": "2408",
-      "name": "南亞科",
-      "days": 2,
-      "dates": [
-        "12/22",
-        "12/21"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "6770",
-      "name": "力積電",
-      "days": 2,
-      "dates": [
-        "12/22",
-        "12/21"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "3260",
-      "name": "威剛",
-      "days": 2,
-      "dates": [
-        "12/22",
-        "12/21"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "6590",
-      "name": "普鴻",
-      "days": 2,
-      "dates": [
-        "12/22",
-        "12/21"
-      ],
-      "mentions": 2,
-      "status": "逼近新高",
-      "dist": -6.6,
-      "limitUp": false
-    },
-    {
-      "symbol": "6526",
-      "name": "達發",
-      "days": 2,
-      "dates": [
-        "12/22",
-        "12/21"
-      ],
-      "mentions": 2,
-      "status": "創新高",
-      "dist": 0,
-      "limitUp": true,
-      "pct": 10,
-      "luw": 2,
-      "luwd": [
-        "12/22",
-        "12/21"
       ]
     }
   ],

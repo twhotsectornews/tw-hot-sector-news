@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-27",
+  "updatedAt": "2026-12-27T16:01:56.334Z",
+  "news": [
+    {
+      "gid": "CBMiX0FVX3lxTE5uVldsU2JFUi1NRVdMcWZ5bmd4ODdWQ21YQ0REMzVWc0hUbWNueTZfMlNmRmRfaVd5NDFpOXdrMVhWTTdMNFNfRVl3XzlSN0ZkZDV5LW9jUVNTa1Y0OEZn0gFkQVVfeXFMTlRTcUhsaEJFeXg0bDlqMW9RUnZ5UjMtbFl5cmR5SDRVWDNRTnI4SE9PY2hBSHRNZ01TNXp2T2kzTzhmc2RMN2E2akhVNW1xVFFpeFB6SzFMbHVaeHlwM2xlR05ROQ",
+      "tkey": "熱門族群量子密碼題材發酵網通族群吸睛",
+      "title": "熱門族群》量子密碼題材發酵 網通族群吸睛 - 自由財經",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5683096",
+      "source": "自由財經",
+      "pubDate": "Sat, 26 Dec 2026 23:05:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2345",
+          "name": "智邦",
+          "point": "誤植實體清單跌幅逾10%",
+          "limitUp": false
+        },
+        {
+          "symbol": "5388",
+          "name": "中磊",
+          "point": "週漲幅高達42.02%",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "3596",
+          "name": "智易",
+          "point": "週漲幅達32.48%",
+          "limitUp": false,
+          "luw": 3,
+          "luwd": [
+            "12/23",
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "3704",
+          "name": "合勤控",
+          "point": "週漲幅達18.27%",
+          "limitUp": false,
+          "luw": 2,
+          "luwd": [
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "6263",
+          "name": "普萊德",
+          "point": "週漲幅達15.51%",
+          "status": "高檔修正",
+          "dist": -11.1,
+          "limitUp": false
+        }
+      ],
+      "background": "後量子密碼（PQC）題材發酵，推升網通族群迎來換機潮。產業需求溫和成長，相關個股搶攻網通與資安商機。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiX0FVX3lxTE9SdmI0MTRYMHdmR3NGLWlJS19SU3p5cVIwMlZ2R2FTNmxxVFZNSkZBNUFidklZSWFzckxBNU9ZaDdhS1BucnZfUjlnNlY3bWUwdkRKazkwNzRya1BYdTNr0gFkQVVfeXFMTXNEM3JQbEdscDVPeGNvdlpuWEZXZlp5c0xJNzYyYkZlRDllVEZHZ3R5WjhQVXo0S2JTWTdKcFJQWndWZlExY2xkVWpXSWtqSXpZd0RPUTVkM3dIMk1yRFptcUN6aA",
+      "tkey": "熱門族群生技股利多一波波指標股看浩鼎、藥華藥",
+      "title": "熱門族群》生技股利多一波波 指標股看浩鼎、藥華藥 - 自由財經",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5682936",
+      "source": "自由財經",
+      "pubDate": "Sat, 26 Dec 2026 23:00:00 GMT",
+      "stocks": [
+        {
+          "symbol": "4174",
+          "name": "浩鼎",
+          "point": "單週大漲近四成",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 4,
+          "luwd": [
+            "12/24",
+            "12/23",
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "6945",
+          "name": "圓祥生技",
+          "point": "向浩鼎授權使用平台",
+          "limitUp": false
+        },
+        {
+          "symbol": "1784",
+          "name": "訊聯",
+          "point": "外泌體業務營收成長",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 4,
+          "luwd": [
+            "12/24",
+            "12/23",
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "4160",
+          "name": "訊聯基因",
+          "point": "股價大漲22%",
+          "limitUp": false,
+          "luw": 4,
+          "luwd": [
+            "12/24",
+            "12/23",
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "6733",
+          "name": "博晟生醫",
+          "point": "授權美國新創公司",
+          "limitUp": false,
+          "luw": 4,
+          "luwd": [
+            "12/24",
+            "12/23",
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "6446",
+          "name": "藥華藥",
+          "point": "股價強彈17%突破盤整",
+          "limitUp": false
+        },
+        {
+          "symbol": "6472",
+          "name": "保瑞",
+          "point": "股價上漲14%",
+          "limitUp": false
+        }
+      ],
+      "background": "生技股受惠資金轉進與個別公司授權利多，指標股帶動族群逆勢強勢。部分防疫題材亦吸引短期資金。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    }
+  ]
+}
