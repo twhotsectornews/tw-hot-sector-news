@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-27T05:02:39.282Z",
+  "updatedAt": "2026-12-27T06:01:55.534Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQeWxUbXJod0VUWmpXb1lBNUQ5MnZDaXpBcVVNV1dCYUs1X0xxTEQycmw3WWdod3dHVnFEVE1nUkp1US00NmZOaU13TGhjTUE1dF9RWENsdk9NTFJjVTdOd2FwQWFGdzQzZjZVN1RmX3F1bHEwMXlDWFRkbEtiWjh6RUkyczN5YWdN",
@@ -13,29 +13,29 @@
         {
           "symbol": "6807",
           "name": "峰源-KY",
-          "point": "調漲產品報價拉動獲利"
+          "point": "第三季調漲報價拉動獲利"
         },
         {
           "symbol": "2908",
           "name": "特力",
-          "point": "併購Hampton營收逆勢成長",
+          "point": "併購效益使營收逆勢成長",
           "status": "逼近新高",
           "dist": -3.8
         },
         {
           "symbol": "8482",
           "name": "商億-KY",
-          "point": "訂單轉移柬埔寨降低成本"
+          "point": "訂單轉移柬埔寨降成本"
         },
         {
           "symbol": "7867",
           "name": "特力屋",
-          "point": "營收貢獻使母公司向上",
+          "point": "營收貢獻帶動集團向上",
           "status": "逼近新高",
           "dist": -1.2
         }
       ],
-      "background": "居家五金家具貿易業受油價與運費高漲、美國房市下行及資金排擠影響，營運面臨挑戰。",
+      "background": "居家五金家具貿易業受油價與運費飆漲衝擊，加上美國房市下行及資金排擠效應，2027年市場面臨較大挑戰。",
       "themeTags": [
         "政策關稅",
         "循環位置"
@@ -78,94 +78,33 @@
         },
         {
           "symbol": "1789",
-          "name": "神隆",
-          "point": "防疫概念股點火"
+          "name": "寶齡富錦",
+          "point": "檢測試劑廠受買盤點火"
         },
         {
-          "symbol": "4133",
+          "symbol": "4142",
           "name": "亞諾法",
-          "point": "檢測試劑廠獲買盤點火"
-        },
-        {
-          "symbol": "6541",
-          "name": "泰福-KY",
-          "point": "生醫行情添新題材",
-          "luw": 2,
-          "luwd": [
-            "12/24",
-            "12/23"
-          ]
-        },
-        {
-          "symbol": "4736",
-          "name": "泰博",
-          "point": "防疫物資備貨升溫"
+          "point": "檢測試劑廠受買盤點火"
         },
         {
           "symbol": "9943",
-          "name": "好樂迪",
-          "point": "防疫概念受關注"
-        },
-        {
-          "symbol": "1732",
           "name": "毛寶",
           "point": "清潔用品廠獲點火"
         },
         {
-          "symbol": "4743",
-          "name": "合一",
-          "point": "生醫行情連帶受惠"
-        },
-        {
-          "symbol": "4107",
-          "name": "邦特",
-          "point": "醫療器材周邊供應鏈"
-        },
-        {
-          "symbol": "4114",
-          "name": "健喬",
-          "point": "防疫概念跟進走強"
-        },
-        {
-          "symbol": "1707",
-          "name": "葡萄王",
-          "point": "生技族群受關注"
-        },
-        {
-          "symbol": "4162",
-          "name": "智擎",
-          "point": "生醫族群連動"
-        },
-        {
-          "symbol": "1795",
-          "name": "美時",
-          "point": "生醫族群連動"
-        },
-        {
-          "symbol": "4121",
+          "symbol": "6589",
           "name": "優盛",
           "point": "體溫量測設備廠獲點火"
         },
         {
-          "symbol": "9907",
-          "name": "統一實",
-          "point": "防疫包裝受關注"
-        },
-        {
-          "symbol": "1447",
-          "name": "力鵬",
-          "point": "不織布相關受惠"
-        },
-        {
-          "symbol": "1402",
-          "name": "遠東新",
-          "point": "防護材質供應鏈"
+          "symbol": "1477",
+          "name": "南六",
+          "point": "不織布廠獲點火"
         }
       ],
-      "background": "中國大陸再現MERS病例引發市場對防疫物資需求升溫的預期，帶動口罩及防疫用品等生醫概念股走強。",
+      "background": "中國大陸再現 MERS 病例引發市場關注，適逢寒假及春節旅遊旺季將至，帶動口罩及防疫物資備貨需求升溫，防疫概念股重燃戰火。",
       "themeTags": [
-        "需求驅動",
-        "循環位置"
+        "需求驅動"
       ]
     },
     {
