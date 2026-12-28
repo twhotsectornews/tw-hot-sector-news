@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-28T04:04:19.510Z",
+  "updatedAt": "2026-12-28T05:06:08.038Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxQOUtnTnJvaW9vNFY4YkR3akpZUTlKUTZOd2xWRlF5Y2x3dU05MHY0WGlDQ25OSnBPdU9Kb2RDeElvLXZhR2Z2Y2dxVlRlaEJ2QjdxS2dCdHBRaFpqZHNqWTQyYl8tNUkxRHFXdWd6UUsxRG5Vay1LY253c0xDMF9IVU50M2Z2Skhq",
@@ -56,38 +56,33 @@
       "pubDate": "Sat, 26 Dec 2026 08:48:00 GMT",
       "stocks": [
         {
-          "symbol": "4906",
+          "symbol": "1476",
           "name": "日成-KY",
-          "point": "祭出庫藏股護體",
-          "luw": 1,
-          "luwd": [
-            "12/21"
-          ]
+          "point": "祭庫藏股護體"
         },
         {
           "symbol": "1101",
           "name": "台泥",
-          "point": "買回庫藏股張數居冠"
+          "point": "買回庫藏股居冠"
         },
         {
           "symbol": "2308",
           "name": "光寶科",
-          "point": "庫藏股助攻漲幅最大"
+          "point": "漲幅居冠表現強"
         },
         {
           "symbol": "2323",
           "name": "可成",
-          "point": "二日填息重返200元"
+          "point": "庫藏股助攻填息"
         },
         {
-          "symbol": "6683",
+          "symbol": "4528",
           "name": "金興精密",
-          "point": "加入庫藏股自救軍"
+          "point": "加入自救軍行列"
         }
       ],
-      "background": "台股受震盪影響，多家上市公司祭出庫藏股自救，配合輝達晶片訂單利多與中美貿易戰休兵，成功提振市場信心。",
+      "background": "台股大跌後多家上市公司祭出庫藏股自救，配合中美貿易戰延長休兵與輝達晶片訂單利多，激化市場買氣回溫。",
       "themeTags": [
-        "政策關稅",
         "需求驅動"
       ]
     },
@@ -102,29 +97,33 @@
         {
           "symbol": "1504",
           "name": "東元",
-          "point": "受惠台電強韌電網"
+          "point": "受惠台電釋單"
         },
         {
           "symbol": "1513",
           "name": "中興電",
-          "point": "第四季得標金額冠群雄"
+          "point": "得標金額居冠"
         },
         {
           "symbol": "1514",
           "name": "亞力",
-          "point": "搶下台電多起標案"
+          "point": "強韌電網有斬獲"
         },
         {
           "symbol": "1519",
           "name": "華城",
-          "point": "重電標案金額破20億"
+          "point": "第四季標案破20億"
+        },
+        {
+          "symbol": "1503",
+          "name": "士電",
+          "point": "第四季標案大進補"
         }
       ],
-      "background": "台電強韌電網計畫持續釋單，加上美國電力基礎建設及AI資料中心需求，推升重電與機電大廠訂單能見度。",
+      "background": "台電強韌電網計畫持續釋單，加上半導體建廠與美國電力基礎建設需求，推升機電四雄訂單能見度長達數年。",
       "themeTags": [
         "需求驅動",
-        "政策關稅",
-        "循環位置"
+        "政策關稅"
       ]
     }
   ]
