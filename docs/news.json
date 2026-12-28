@@ -1,11 +1,23 @@
 {
-  "asOf": "2026-12-28T11:08:12.997+08:00",
-  "generatedAt": "2026-12-28T03:08:12.997Z",
+  "asOf": "2026-12-28T12:04:19.513+08:00",
+  "generatedAt": "2026-12-28T04:04:19.513Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
   "aiSource": "gemini",
   "hot7": [
+    {
+      "symbol": "2308",
+      "name": "台達電",
+      "days": 3,
+      "dates": [
+        "12/28",
+        "12/26",
+        "12/24"
+      ],
+      "mentions": 3,
+      "limitUp": false
+    },
     {
       "symbol": "2330",
       "name": "台積電",
@@ -113,17 +125,6 @@
     {
       "symbol": "8234",
       "name": "新漢",
-      "days": 2,
-      "dates": [
-        "12/28",
-        "12/24"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "2308",
-      "name": "台達電",
       "days": 2,
       "dates": [
         "12/28",
@@ -394,6 +395,20 @@
     }
   ],
   "news": [
+    {
+      "gid": "CBMiTEFVX3lxTE1tU0UxbjllX3VucDUyX25MMklueElRLV9hbkZhZkpLT0JyVWx5a29CMlEycVctVHh0YU5iTnFRUkhTaThPU2dEaW5XN3I",
+      "tkey": "晶片禁令引爆千點大震盪？CES展機器人自動化大潮來襲，五大當沖熱門族群強勢登場",
+      "title": "晶片禁令引爆千點大震盪？CES展機器人自動化大潮來襲，五大當沖熱門族群強勢登場 - 聚財網",
+      "url": "https://news.wearn.com/c2175913.html",
+      "source": "聚財網",
+      "pubDate": "Mon, 28 Dec 2026 03:43:19 GMT",
+      "stocks": [],
+      "background": "CES展機器人自動化大潮來襲，中美貿易戰與ECMA新規影響，AI晶片與自動化供應鏈迎來新商機。",
+      "themeTags": [
+        "需求驅動",
+        "政策關稅"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxNNDNMcVlIaFgxSkEyTWFEa2VfUFloYXZlSGJnX05NSUpTcktwWVM0NFVpbXpWR29GcFFyTFJxYmJqaW94LW5DcG1wOW9YaDA3ay1yR1lnN1NhSk5OWG1NQmhtRUJVZXpZaFFPZ0xzc01zUkJhOGFVQy1kMElwWDhhUmNsX0ltN0dC",
       "tkey": "熱門族群人形機器人量產題材續旺！盟立喊衝掀漲停潮",
