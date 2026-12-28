@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-28T10:44:22.657Z",
+  "updatedAt": "2026-12-28T19:57:59.956Z",
   "news": [
     {
       "gid": "CBMiX0FVX3lxTE5uVldsU2JFUi1NRVdMcWZ5bmd4ODdWQ21YQ0REMzVWc0hUbWNueTZfMlNmRmRfaVd5NDFpOXdrMVhWTTdMNFNfRVl3XzlSN0ZkZDV5LW9jUVNTa1Y0OEZn0gFkQVVfeXFMTlRTcUhsaEJFeXg0bDlqMW9RUnZ5UjMtbFl5cmR5SDRVWDNRTnI4SE9PY2hBSHRNZ01TNXp2T2kzTzhmc2RMN2E2akhVNW1xVFFpeFB6SzFMbHVaeHlwM2xlR05ROQ",
@@ -21,10 +21,9 @@
           "name": "中磊",
           "point": "週漲幅高達42.02%",
           "limitUp": false,
-          "luw": 2,
+          "luw": 1,
           "luwd": [
-            "12/22",
-            "12/21"
+            "12/22"
           ]
         },
         {
@@ -34,11 +33,10 @@
           "limitUp": false,
           "status": "逼近新高",
           "dist": -8.3,
-          "luw": 3,
+          "luw": 2,
           "luwd": [
             "12/23",
-            "12/22",
-            "12/21"
+            "12/22"
           ]
         },
         {
@@ -46,10 +44,9 @@
           "name": "合勤控",
           "point": "週漲幅達18.27%",
           "limitUp": false,
-          "luw": 2,
+          "luw": 1,
           "luwd": [
-            "12/22",
-            "12/21"
+            "12/22"
           ]
         },
         {
@@ -83,10 +80,10 @@
           "pct": 10,
           "luw": 4,
           "luwd": [
+            "12/28",
             "12/24",
             "12/23",
-            "12/22",
-            "12/21"
+            "12/22"
           ]
         },
         {
@@ -103,10 +100,10 @@
           "pct": 10,
           "luw": 4,
           "luwd": [
+            "12/28",
             "12/24",
             "12/23",
-            "12/22",
-            "12/21"
+            "12/22"
           ]
         },
         {
@@ -116,10 +113,10 @@
           "limitUp": false,
           "luw": 4,
           "luwd": [
+            "12/28",
             "12/24",
             "12/23",
-            "12/22",
-            "12/21"
+            "12/22"
           ]
         },
         {
@@ -129,10 +126,10 @@
           "limitUp": false,
           "luw": 4,
           "luwd": [
+            "12/28",
             "12/24",
             "12/23",
-            "12/22",
-            "12/21"
+            "12/22"
           ]
         },
         {
