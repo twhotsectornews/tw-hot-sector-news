@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-28T01:06:19.930+08:00",
-  "generatedAt": "2026-12-27T17:06:19.930Z",
+  "asOf": "2026-12-28T11:08:12.997+08:00",
+  "generatedAt": "2026-12-28T03:08:12.997Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -16,6 +16,175 @@
         "12/22"
       ],
       "mentions": 3,
+      "limitUp": false
+    },
+    {
+      "symbol": "1536",
+      "name": "和大",
+      "days": 2,
+      "dates": [
+        "12/28",
+        "12/24"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/24"
+      ]
+    },
+    {
+      "symbol": "3379",
+      "name": "彬台",
+      "days": 2,
+      "dates": [
+        "12/28",
+        "12/24"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 4,
+      "luwd": [
+        "12/24",
+        "12/23",
+        "12/22",
+        "12/21"
+      ]
+    },
+    {
+      "symbol": "2359",
+      "name": "所羅門",
+      "days": 2,
+      "dates": [
+        "12/28",
+        "12/24"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/24"
+      ]
+    },
+    {
+      "symbol": "2374",
+      "name": "佳能",
+      "days": 2,
+      "dates": [
+        "12/28",
+        "12/24"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 1,
+      "luwd": [
+        "12/22"
+      ]
+    },
+    {
+      "symbol": "4510",
+      "name": "高鋒",
+      "days": 2,
+      "dates": [
+        "12/28",
+        "12/24"
+      ],
+      "mentions": 2,
+      "limitUp": false,
+      "luw": 4,
+      "luwd": [
+        "12/24",
+        "12/23",
+        "12/22",
+        "12/21"
+      ]
+    },
+    {
+      "symbol": "4540",
+      "name": "全球傳動",
+      "days": 2,
+      "dates": [
+        "12/28",
+        "12/24"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "8234",
+      "name": "新漢",
+      "days": 2,
+      "dates": [
+        "12/28",
+        "12/24"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "2308",
+      "name": "台達電",
+      "days": 2,
+      "dates": [
+        "12/28",
+        "12/24"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "2382",
+      "name": "廣達",
+      "days": 2,
+      "dates": [
+        "12/28",
+        "12/24"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "2451",
+      "name": "創見",
+      "days": 2,
+      "dates": [
+        "12/28",
+        "12/22"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "2408",
+      "name": "南亞科",
+      "days": 2,
+      "dates": [
+        "12/28",
+        "12/22"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "2344",
+      "name": "華邦電",
+      "days": 2,
+      "dates": [
+        "12/28",
+        "12/22"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "3260",
+      "name": "威剛",
+      "days": 2,
+      "dates": [
+        "12/28",
+        "12/22"
+      ],
+      "mentions": 2,
       "limitUp": false
     },
     {
@@ -226,6 +395,229 @@
   ],
   "news": [
     {
+      "gid": "CBMiiAFBVV95cUxNNDNMcVlIaFgxSkEyTWFEa2VfUFloYXZlSGJnX05NSUpTcktwWVM0NFVpbXpWR29GcFFyTFJxYmJqaW94LW5DcG1wOW9YaDA3ay1yR1lnN1NhSk5OWG1NQmhtRUJVZXpZaFFPZ0xzc01zUkJhOGFVQy1kMElwWDhhUmNsX0ltN0dC",
+      "tkey": "熱門族群人形機器人量產題材續旺！盟立喊衝掀漲停潮",
+      "title": "《熱門族群》人形機器人量產題材續旺！盟立喊衝掀漲停潮 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6403603001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Mon, 28 Dec 2026 02:53:00 GMT",
+      "stocks": [
+        {
+          "symbol": "1536",
+          "name": "和大",
+          "point": "早盤迅速亮燈漲停",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/24"
+          ]
+        },
+        {
+          "symbol": "4562",
+          "name": "穎漢",
+          "point": "早盤迅速亮燈漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "3379",
+          "name": "彬台",
+          "point": "早盤迅速亮燈漲停",
+          "limitUp": false,
+          "luw": 4,
+          "luwd": [
+            "12/24",
+            "12/23",
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "2464",
+          "name": "盟立",
+          "point": "爆量走揚盤中一度漲停",
+          "status": "逼近新高",
+          "dist": -8.5,
+          "limitUp": false
+        },
+        {
+          "symbol": "2359",
+          "name": "所羅門",
+          "point": "AI視覺辨識與檢測代表",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/24"
+          ]
+        },
+        {
+          "symbol": "2374",
+          "name": "佳能",
+          "point": "盤中逆勢走揚",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/22"
+          ]
+        },
+        {
+          "symbol": "4510",
+          "name": "高鋒",
+          "point": "盤中逆勢走揚",
+          "limitUp": false,
+          "luw": 4,
+          "luwd": [
+            "12/24",
+            "12/23",
+            "12/22",
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "4540",
+          "name": "全球傳動",
+          "point": "盤中觸及漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "6125",
+          "name": "廣運",
+          "point": "盤中逆勢走揚",
+          "limitUp": false
+        },
+        {
+          "symbol": "8374",
+          "name": "羅昇",
+          "point": "盤中逆勢走揚",
+          "limitUp": false
+        },
+        {
+          "symbol": "2049",
+          "name": "上銀",
+          "point": "獲外資報告點名布局",
+          "status": "逼近新高",
+          "dist": -8,
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/21"
+          ]
+        },
+        {
+          "symbol": "4576",
+          "name": "大銀微系統",
+          "point": "受惠機器人題材表現強勢",
+          "status": "高檔修正",
+          "dist": -10.1,
+          "limitUp": false
+        },
+        {
+          "symbol": "8234",
+          "name": "新漢",
+          "point": "布局工業電腦及邊緣AI",
+          "limitUp": false
+        },
+        {
+          "symbol": "2308",
+          "name": "台達電",
+          "point": "提供伺服馬達與自動化方案",
+          "limitUp": false
+        },
+        {
+          "symbol": "2382",
+          "name": "廣達",
+          "point": "集團旗下廣明布局協作機器人",
+          "limitUp": false
+        },
+        {
+          "symbol": "6188",
+          "name": "廣明",
+          "point": "布局協作型機器人",
+          "limitUp": false
+        }
+      ],
+      "background": "人形機器人量產時程提前及CES展題材催化，國際大廠上修出貨預估，帶動供應鏈買氣升溫。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxQSHl5N3lyZF83dXZBRDFrMnFhQm9pblpEVEdlNFVJT3p3NEFiaDd6bnVCTDR1Q1otb0tQdFlsVkpwcTc3amkxM01fVDlkT1JoQXQtUVpyajhpLXNUdnlHVEFic3p3eWFTdjUxMjJrNTdReTFNX0g2dGRhRHFmNTMwemlxWW1Hd2xY",
+      "tkey": "熱門族群賣壓狂襲記憶體商丞、創見逆勢硬撐",
+      "title": "《熱門族群》賣壓狂襲記憶體 商丞、創見逆勢硬撐 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6403594001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Mon, 28 Dec 2026 02:36:00 GMT",
+      "stocks": [
+        {
+          "symbol": "8277",
+          "name": "商丞",
+          "point": "逆勢走紅",
+          "limitUp": false
+        },
+        {
+          "symbol": "2451",
+          "name": "創見",
+          "point": "拉回平盤附近力撐",
+          "limitUp": false
+        },
+        {
+          "symbol": "2408",
+          "name": "南亞科",
+          "point": "DRAM雙雄創多日低檔",
+          "limitUp": false
+        },
+        {
+          "symbol": "2344",
+          "name": "華邦電",
+          "point": "DRAM雙雄創多日低檔",
+          "limitUp": false
+        },
+        {
+          "symbol": "2337",
+          "name": "旺宏",
+          "point": "股價再創多日低檔",
+          "limitUp": false
+        },
+        {
+          "symbol": "5289",
+          "name": "宜鼎",
+          "point": "模組廠跌幅逾4%",
+          "limitUp": false
+        },
+        {
+          "symbol": "3260",
+          "name": "威剛",
+          "point": "模組廠同步走弱",
+          "limitUp": false
+        },
+        {
+          "symbol": "8271",
+          "name": "宇瞻",
+          "point": "模組廠同步走弱",
+          "limitUp": false
+        },
+        {
+          "symbol": "8088",
+          "name": "品安",
+          "point": "積極轉型跨入車用代工",
+          "limitUp": false
+        },
+        {
+          "symbol": "4967",
+          "name": "十銓",
+          "point": "模組廠同步走弱",
+          "limitUp": false
+        }
+      ],
+      "background": "三星、SK海力士、美光等原廠產能吃緊並簽署長約，AI需求推升HBM與長約價格，但現貨價與合約價走勢分歧。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠",
+        "循環位置"
+      ]
+    },
+    {
       "gid": "CBMiX0FVX3lxTE5uVldsU2JFUi1NRVdMcWZ5bmd4ODdWQ21YQ0REMzVWc0hUbWNueTZfMlNmRmRfaVd5NDFpOXdrMVhWTTdMNFNfRVl3XzlSN0ZkZDV5LW9jUVNTa1Y0OEZn0gFkQVVfeXFMTlRTcUhsaEJFeXg0bDlqMW9RUnZ5UjMtbFl5cmR5SDRVWDNRTnI4SE9PY2hBSHRNZ01TNXp2T2kzTzhmc2RMN2E2akhVNW1xVFFpeFB6SzFMbHVaeHlwM2xlR05ROQ",
       "tkey": "熱門族群量子密碼題材發酵網通族群吸睛",
       "title": "熱門族群》量子密碼題材發酵 網通族群吸睛 - 自由財經",
@@ -373,96 +765,6 @@
       "themeTags": [
         "需求驅動",
         "循環位置"
-      ]
-    },
-    {
-      "gid": "CBMiiAFBVV95cUxQOUtnTnJvaW9vNFY4YkR3akpZUTlKUTZOd2xWRlF5Y2x3dU05MHY0WGlDQ25OSnBPdU9Kb2RDeElvLXZhR2Z2Y2dxVlRlaEJ2QjdxS2dCdHBRaFpqZHNqWTQyYl8tNUkxRHFXdWd6UUsxRG5Vay1LY253c0xDMF9IVU50M2Z2Skhq",
-      "tkey": "熱門族群5檔祭庫藏股成功護體",
-      "title": "《熱門族群》5檔祭庫藏股 成功護體 - 富聯網",
-      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6402470001&PU=0010",
-      "source": "富聯網",
-      "pubDate": "Sat, 26 Dec 2026 08:48:00 GMT",
-      "stocks": [
-        {
-          "symbol": "5285",
-          "name": "日成-KY",
-          "point": "實施庫藏股護盤",
-          "limitUp": false
-        },
-        {
-          "symbol": "1101",
-          "name": "台泥",
-          "point": "買回庫藏股張數居冠",
-          "limitUp": false
-        },
-        {
-          "symbol": "2301",
-          "name": "光寶科",
-          "point": "庫藏股助攻漲幅最大",
-          "limitUp": false
-        },
-        {
-          "symbol": "2323",
-          "name": "可成",
-          "point": "庫藏股助攻順利填息",
-          "limitUp": false
-        },
-        {
-          "symbol": "4527",
-          "name": "金興精密",
-          "point": "實施庫藏股護盤",
-          "limitUp": false
-        }
-      ],
-      "background": "台股日前震盪回檔，多家上市公司祭出庫藏股自救，配合國際貿易戰休兵與 AI 晶片利多，成功帶動股價反彈。",
-      "themeTags": [
-        "需求驅動",
-        "國際大廠"
-      ]
-    },
-    {
-      "gid": "CBMiiAFBVV95cUxPQ2xuXzgydFpPY0swQ2Zja3lCMDdTbVlVYkVWcTUwa3VCSUFBWG5fQ240X0VUQVZoUXM0bkNKQnhHVWhJcEhBYllta0JUZlE4N2lJS1V6RF9qM2duRk5rNUtuQXUzeDByRzZMWjRqRWtXcDFaUVE5cWZwSk1xYTIwa1AwTnQ4RXYy",
-      "tkey": "熱門族群台電釋單決標機電四雄豐收",
-      "title": "《熱門族群》台電釋單決標 機電四雄豐收 - 富聯網",
-      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6402430001&PU=0010",
-      "source": "富聯網",
-      "pubDate": "Sat, 26 Dec 2026 06:32:00 GMT",
-      "stocks": [
-        {
-          "symbol": "1503",
-          "name": "士電",
-          "point": "受惠台電強韌電網",
-          "limitUp": false
-        },
-        {
-          "symbol": "1504",
-          "name": "東元",
-          "point": "受惠台電強韌電網",
-          "limitUp": false
-        },
-        {
-          "symbol": "1513",
-          "name": "中興電",
-          "point": "第四季得標居冠",
-          "limitUp": false
-        },
-        {
-          "symbol": "1514",
-          "name": "亞力",
-          "point": "受惠台電強韌電網",
-          "limitUp": false
-        },
-        {
-          "symbol": "1519",
-          "name": "華城",
-          "point": "受惠台電強韌電網",
-          "limitUp": false
-        }
-      ],
-      "background": "台電加速強韌電網計畫並釋單決標，加上美國電力基礎建設與 AI 資料中心擴建，推升重電與機電大廠接單暢旺。",
-      "themeTags": [
-        "需求驅動",
-        "政策關稅"
       ]
     }
   ]
