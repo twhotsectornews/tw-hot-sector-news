@@ -1,11 +1,24 @@
 {
-  "asOf": "2026-12-28T13:06:08.040+08:00",
-  "generatedAt": "2026-12-28T05:06:08.040Z",
+  "asOf": "2026-12-28T14:06:59.056+08:00",
+  "generatedAt": "2026-12-28T06:06:59.056Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
   "aiSource": "gemini",
   "hot7": [
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "days": 4,
+      "dates": [
+        "12/28",
+        "12/25",
+        "12/23",
+        "12/22"
+      ],
+      "mentions": 4,
+      "limitUp": false
+    },
     {
       "symbol": "2308",
       "name": "台達電",
@@ -19,18 +32,6 @@
       "limitUp": false
     },
     {
-      "symbol": "2330",
-      "name": "台積電",
-      "days": 3,
-      "dates": [
-        "12/25",
-        "12/23",
-        "12/22"
-      ],
-      "mentions": 3,
-      "limitUp": false
-    },
-    {
       "symbol": "1536",
       "name": "和大",
       "days": 2,
@@ -39,7 +40,8 @@
         "12/24"
       ],
       "mentions": 2,
-      "limitUp": false,
+      "limitUp": true,
+      "pct": 10,
       "luw": 1,
       "luwd": [
         "12/24"
@@ -398,6 +400,33 @@
   ],
   "news": [
     {
+      "gid": "CBMiiAFBVV95cUxNeUdwdTFVT29EanRULV9kSHpIRVlrRWVDYU5vOUZxQkNaRXRQdGFZbXNhTjdEWHFfQVRJMnN0bE1lc1N1eS1zdkFmejU0S1paWVd1UGVBTFBwaWhSSTN1Qmwxc3Zid19vMld5NHBQcnJLU0Z1aHZMcWY0dDFfbTE4c0h5aS1SU0xD",
+      "tkey": "熱門族群大立光扮多頭重返4000元7檔光學股同步上攻",
+      "title": "《熱門族群》大立光扮多頭重返4000元 7檔光學股同步上攻 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6403728001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Mon, 28 Dec 2026 04:58:00 GMT",
+      "stocks": [
+        {
+          "symbol": "3008",
+          "name": "大立光",
+          "point": "法說行情帶動重返4000元",
+          "limitUp": false
+        },
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "point": "政策護盤多空交戰",
+          "limitUp": false
+        }
+      ],
+      "background": "光學鏡頭龍頭大立光法說行情提前開跑，加速跨足AI光通訊與CPO布局，激勵光電類股上揚。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
       "gid": "CBMiTEFVX3lxTE1tU0UxbjllX3VucDUyX25MMklueElRLV9hbkZhZkpLT0JyVWx5a29CMlEycVctVHh0YU5iTnFRUkhTaThPU2dEaW5XN3I",
       "tkey": "晶片禁令引爆千點大震盪？CES展機器人自動化大潮來襲，五大當沖熱門族群強勢登場",
       "title": "晶片禁令引爆千點大震盪？CES展機器人自動化大潮來襲，五大當沖熱門族群強勢登場 - 聚財網",
@@ -423,7 +452,8 @@
           "symbol": "1536",
           "name": "和大",
           "point": "早盤迅速亮燈漲停",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 1,
           "luwd": [
             "12/24"
@@ -433,7 +463,8 @@
           "symbol": "4562",
           "name": "穎漢",
           "point": "早盤迅速亮燈漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "3379",
