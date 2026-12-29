@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-29T06:03:23.336Z",
+  "updatedAt": "2026-12-29T09:41:22.878Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNeUdwdTFVT29EanRULV9kSHpIRVlrRWVDYU5vOUZxQkNaRXRQdGFZbXNhTjdEWHFfQVRJMnN0bE1lc1N1eS1zdkFmejU0S1paWVd1UGVBTFBwaWhSSTN1Qmwxc3Zid19vMld5NHBQcnJLU0Z1aHZMcWY0dDFfbTE4c0h5aS1SU0xD",
@@ -78,14 +78,7 @@
           "symbol": "3379",
           "name": "彬台",
           "point": "早盤迅速亮燈漲停",
-          "limitUp": false,
-          "luw": 4,
-          "luwd": [
-            "12/28",
-            "12/24",
-            "12/23",
-            "12/22"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "2464",
