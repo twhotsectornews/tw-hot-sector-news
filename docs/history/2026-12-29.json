@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-29T17:09:47.940Z",
+  "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxPclR4RVd5WlJmajVTMlVYaDF5VHdydnFCRXJ1TVFFdVhkblQ5QUU2dFF2aDU4c0h3aGRlalZuT0ZVb2x4SENwN3RhUGduMHpsREdYaDRXTXNVSEMtdzFET3VHWjFPZFJXR3BIRWFSWVlwRlB3bVU1emxQckhpZjIwYVR2S3Qxbnlh",
+      "tkey": "熱門族群玻纖布、PCB全面反攻載板三雄強攻漲停",
+      "title": "《熱門族群》玻纖布、PCB全面反攻 載板三雄強攻漲停 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6404674001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Tue, 29 Dec 2026 02:57:00 GMT",
+      "stocks": [
+        {
+          "symbol": "1802",
+          "name": "台玻",
+          "point": "營運看旺漲幅逾4%",
+          "limitUp": false
+        },
+        {
+          "symbol": "1303",
+          "name": "南亞",
+          "point": "第四季展望看旺",
+          "limitUp": false
+        },
+        {
+          "symbol": "1815",
+          "name": "富喬",
+          "point": "買盤回籠股價走揚",
+          "limitUp": false
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "point": "PCB股王勁揚8%",
+          "limitUp": false
+        },
+        {
+          "symbol": "3037",
+          "name": "欣興",
+          "point": "ABF載板強攻漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/29"
+          ]
+        },
+        {
+          "symbol": "8046",
+          "name": "南電",
+          "point": "ABF載板強攻漲停",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/29"
+          ]
+        },
+        {
+          "symbol": "3189",
+          "name": "景碩",
+          "point": "ABF載板強攻漲停",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 1,
+          "luwd": [
+            "12/29"
+          ]
+        },
+        {
+          "symbol": "6274",
+          "name": "台燿",
+          "point": "CCL族群同步走強",
+          "limitUp": false
+        },
+        {
+          "symbol": "6213",
+          "name": "聯茂",
+          "point": "CCL族群同步走強",
+          "limitUp": false
+        },
+        {
+          "symbol": "4958",
+          "name": "臻鼎-KY",
+          "point": "展開跌深反彈",
+          "limitUp": false
+        }
+      ],
+      "background": "受惠AI需求持續成長，推升上游玻纖布與高階載板需求，加上先前跌深，促使資金回補展開反彈。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxOODlBeWlzNFdtU1llMGdhZ1pjSllGb0l3cHdmSjdjbEpTX3Q5TjFNdmVWZlAzTjQ2RmdLQ0tDcFJEYnJLTHJmMmluY2d3aHJJYWc0bkpYRmRXby1PeU9tN0VQQ0tjZmpjTGd3RXBwMDRrZXFQNlpWc0RmLURteVFlemg2aFZ2TjVO",
+      "tkey": "熱門族群股王萬元得而復失！創意、川湖股后寶座大激戰",
+      "title": "《熱門族群》股王萬元得而復失！創意、川湖股后寶座大激戰 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6404666001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Tue, 29 Dec 2026 02:51:00 GMT",
+      "stocks": [
+        {
+          "symbol": "5274",
+          "name": "信驊",
+          "point": "一度重回萬元大關",
+          "limitUp": false
+        },
+        {
+          "symbol": "2059",
+          "name": "川湖",
+          "point": "早盤衝漲停爭股后",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 1,
+          "luwd": [
+            "12/29"
+          ]
+        },
+        {
+          "symbol": "3443",
+          "name": "創意",
+          "point": "亮燈漲停奪回股后",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 1,
+          "luwd": [
+            "12/29"
+          ]
+        },
+        {
+          "symbol": "3653",
+          "name": "健策",
+          "point": "盤中漲幅高達7%",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/24"
+          ]
+        },
+        {
+          "symbol": "3008",
+          "name": "大立光",
+          "point": "亮出半根漲停",
+          "limitUp": false
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "point": "盤中漲幅高達8%",
+          "limitUp": false
+        },
+        {
+          "symbol": "8299",
+          "name": "群聯",
+          "point": "盤中漲幅達8%",
+          "limitUp": false
+        },
+        {
+          "symbol": "8996",
+          "name": "高力",
+          "point": "盤中漲幅達8%",
+          "limitUp": true,
+          "pct": 9.7,
+          "luw": 1,
+          "luwd": [
+            "12/29"
+          ]
+        }
+      ],
+      "background": "台股多頭氣盛推升高價千金股集體衝鋒，受美股費半與台股領漲全球帶動，外資買盤逐漸回籠。",
+      "themeTags": [
+        "需求驅動"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxPMmRWV3E0RW9sbWpUV1Fac0pFWndyRHdtUXJhRTFpTXl1WmR1Ui1mSE5fS0lPdjZ0b0M2MXhJZmc5QzJ3SHd0VWR1ZDgwa3FPWHozemJiMU9nLThPRmZqTmZiVzgxWHBwRUtyX2VKQ2EzSXJ1d01KVk1IWVBSV0tPbnpscXh1S1JH",
+      "tkey": "熱門族群台塑軍團整齊大反攻台勝科攻頂、5檔飆半根",
+      "title": "《熱門族群》台塑軍團整齊大反攻 台勝科攻頂、5檔飆半根 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6404638001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Tue, 29 Dec 2026 02:25:00 GMT",
+      "stocks": [
+        {
+          "symbol": "3532",
+          "name": "台勝科",
+          "point": "早盤強勢攻上漲停",
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 1,
+          "luwd": [
+            "12/29"
+          ]
+        },
+        {
+          "symbol": "8046",
+          "name": "南電",
+          "point": "觸底反攻大漲逾6%",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/29"
+          ]
+        },
+        {
+          "symbol": "2408",
+          "name": "南亞科",
+          "point": "多方買氣回籠衝高",
+          "limitUp": false
+        },
+        {
+          "symbol": "1326",
+          "name": "台化",
+          "point": "盤中大漲約半根停板",
+          "limitUp": false
+        },
+        {
+          "symbol": "1303",
+          "name": "南亞",
+          "point": "盤中同步走強大漲",
+          "limitUp": false
+        },
+        {
+          "symbol": "6505",
+          "name": "台塑化",
+          "point": "步伐一致走高大漲",
+          "limitUp": false
+        },
+        {
+          "symbol": "1301",
+          "name": "台塑",
+          "point": "上漲約3%登60元",
+          "limitUp": false
+        }
+      ],
+      "background": "受美股費半指數收紅激勵，台股大漲帶動台塑集團電子與傳產齊揚，矽晶圓與上游原料成本改善吸引資金回流。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    },
+    {
+      "gid": "CBMiiAFBVV95cUxQcVREUkJ6SnkzLXk5emk0UW1sSm5GTVU1TGJIN3NRRkNXLXRQejV2ZkhQVmJZWW42bmpJTHJLRDVPVFNPSWtxcHQ5OHJXSEtBbWhyY1BPaGZiUlM2UE1NcHcwQ2FCZkw2ZmNkdVg3Y2FVaENmVkFJZHJvaGxsaVJCZS1DNGdfU05i",
+      "tkey": "熱門族群矽晶圓強勢反攻環球晶、合晶領軍飆漲停",
+      "title": "《熱門族群》矽晶圓強勢反攻 環球晶、合晶領軍飆漲停 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6404582001&PU=0010",
+      "source": "富聯網",
+      "pubDate": "Tue, 29 Dec 2026 01:40:00 GMT",
+      "stocks": [
+        {
+          "symbol": "6488",
+          "name": "環球晶",
+          "point": "直奔漲停重回月線",
+          "limitUp": false
+        },
+        {
+          "symbol": "6182",
+          "name": "合晶",
+          "point": "攻上漲停站回均線",
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 4,
+          "luwd": [
+            "12/29",
+            "12/28",
+            "12/24",
+            "12/23"
+          ]
+        },
+        {
+          "symbol": "3016",
+          "name": "嘉晶",
+          "point": "相關概念股全面走強",
+          "limitUp": true,
+          "pct": 10,
+          "luw": 1,
+          "luwd": [
+            "12/29"
+          ]
+        },
+        {
+          "symbol": "5483",
+          "name": "中美晶",
+          "point": "同步大漲亮燈跟進",
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 4,
+          "luwd": [
+            "12/29",
+            "12/28",
+            "12/24",
+            "12/23"
+          ]
+        },
+        {
+          "symbol": "3532",
+          "name": "台勝科",
+          "point": "盤中跟進亮燈漲停",
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 1,
+          "luwd": [
+            "12/29"
+          ]
+        },
+        {
+          "symbol": "3707",
+          "name": "漢磊",
+          "point": "概念股全面走強",
+          "limitUp": false
+        }
+      ],
+      "background": "受惠AI伺服器與先進製程拉貨需求帶動，矽晶圓供需改善並預期報價調漲，國際記憶體大廠美光與環球晶建立長約合作。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠",
+        "循環位置"
+      ]
+    }
+  ]
+}

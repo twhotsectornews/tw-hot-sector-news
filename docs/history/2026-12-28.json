@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-29T10:42:22.590Z",
+  "updatedAt": "2026-12-29T17:09:47.946Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNeUdwdTFVT29EanRULV9kSHpIRVlrRWVDYU5vOUZxQkNaRXRQdGFZbXNhTjdEWHFfQVRJMnN0bE1lc1N1eS1zdkFmejU0S1paWVd1UGVBTFBwaWhSSTN1Qmwxc3Zid19vMld5NHBQcnJLU0Z1aHZMcWY0dDFfbTE4c0h5aS1SU0xD",
@@ -102,11 +102,7 @@
           "symbol": "2374",
           "name": "佳能",
           "point": "盤中逆勢走揚",
-          "limitUp": false,
-          "luw": 1,
-          "luwd": [
-            "12/22"
-          ]
+          "limitUp": false
         },
         {
           "symbol": "4510",
