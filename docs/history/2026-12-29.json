@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-30T06:06:17.979Z",
+  "updatedAt": "2026-12-30T09:42:12.933Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxPclR4RVd5WlJmajVTMlVYaDF5VHdydnFCRXJ1TVFFdVhkblQ5QUU2dFF2aDU4c0h3aGRlalZuT0ZVb2x4SENwN3RhUGduMHpsREdYaDRXTXNVSEMtdzFET3VHWjFPZFJXR3BIRWFSWVlwRlB3bVU1emxQckhpZjIwYVR2S3Qxbnlh",
@@ -259,13 +259,7 @@
           "name": "合晶",
           "point": "攻上漲停站回均線",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 3,
-          "luwd": [
-            "12/29",
-            "12/28",
-            "12/23"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "3016",
@@ -283,13 +277,7 @@
           "name": "中美晶",
           "point": "同步大漲亮燈跟進",
           "limitUp": true,
-          "pct": 9.8,
-          "luw": 3,
-          "luwd": [
-            "12/29",
-            "12/28",
-            "12/23"
-          ]
+          "pct": 9.8
         },
         {
           "symbol": "3532",
