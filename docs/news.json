@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-30T17:42:12.936+08:00",
-  "generatedAt": "2026-12-30T09:42:12.936Z",
+  "asOf": "2026-12-30T18:07:53.868+08:00",
+  "generatedAt": "2026-12-30T10:07:53.868Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -524,8 +524,7 @@
           "point": "亮燈漲停",
           "status": "逼近新高",
           "dist": -0.7,
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -540,8 +539,7 @@
           "point": "亮燈漲停",
           "status": "高檔修正",
           "dist": -11.3,
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -554,8 +552,7 @@
           "symbol": "6865",
           "name": "偉康科技",
           "point": "亮燈漲停",
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -577,8 +574,7 @@
           "symbol": "6752",
           "name": "叡揚",
           "point": "亮燈漲停",
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -591,8 +587,7 @@
           "symbol": "6697",
           "name": "東捷資訊",
           "point": "亮燈漲停",
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -607,8 +602,7 @@
           "point": "亮燈漲停",
           "status": "逼近新高",
           "dist": -7.9,
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -637,8 +631,7 @@
           "point": "亮燈漲停",
           "status": "創新高",
           "dist": 0,
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -668,8 +661,7 @@
           "point": "亮燈漲停",
           "status": "逼近新高",
           "dist": -8.9,
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -706,8 +698,7 @@
           "symbol": "3163",
           "name": "波若威",
           "point": "亮燈漲停",
-          "limitUp": true,
-          "pct": 10,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -720,8 +711,7 @@
           "symbol": "6588",
           "name": "東典光電",
           "point": "亮燈漲停",
-          "limitUp": true,
-          "pct": 10,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -734,8 +724,7 @@
           "symbol": "3363",
           "name": "上詮",
           "point": "亮燈漲停",
-          "limitUp": true,
-          "pct": 9.8,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -748,8 +737,7 @@
           "symbol": "6241",
           "name": "鑫永洋",
           "point": "亮燈漲停",
-          "limitUp": true,
-          "pct": 10,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -762,8 +750,7 @@
           "symbol": "3664",
           "name": "安瑞-KY",
           "point": "亮燈漲停",
-          "limitUp": true,
-          "pct": 10,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -776,8 +763,7 @@
           "symbol": "5353",
           "name": "台林",
           "point": "亮燈漲停",
-          "limitUp": true,
-          "pct": 10,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -888,8 +874,7 @@
           "point": "強攻漲停飆天價",
           "status": "創新高",
           "dist": 0,
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -904,8 +889,7 @@
           "point": "天價攻頂",
           "status": "逼近新高",
           "dist": -0.7,
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -927,8 +911,7 @@
           "symbol": "6697",
           "name": "東捷資訊",
           "point": "紅燈齊閃",
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -943,8 +926,7 @@
           "point": "紅燈齊閃",
           "status": "高檔修正",
           "dist": -11.3,
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -995,8 +977,7 @@
           "symbol": "6752",
           "name": "叡揚",
           "point": "紅燈齊閃",
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -1009,8 +990,7 @@
           "symbol": "6751",
           "name": "智聯服務",
           "point": "紅燈齊閃",
-          "limitUp": true,
-          "pct": 10,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -1023,8 +1003,7 @@
           "symbol": "7819",
           "name": "精誠金融",
           "point": "紅燈齊閃",
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
@@ -1054,8 +1033,7 @@
           "point": "紅燈齊閃",
           "status": "逼近新高",
           "dist": -6.4,
-          "limitUp": true,
-          "pct": 9.9,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/29",
