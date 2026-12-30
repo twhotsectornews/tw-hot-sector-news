@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-30T13:12:07.262+08:00",
-  "generatedAt": "2026-12-30T05:12:07.262Z",
+  "asOf": "2026-12-30T14:06:17.981+08:00",
+  "generatedAt": "2026-12-30T06:06:17.981Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -88,12 +88,12 @@
         "12/25"
       ],
       "mentions": 3,
-      "limitUp": false,
-      "luw": 4,
+      "limitUp": true,
+      "pct": 9.9,
+      "luw": 3,
       "luwd": [
         "12/29",
         "12/28",
-        "12/24",
         "12/23"
       ]
     },
@@ -194,12 +194,12 @@
         "12/29"
       ],
       "mentions": 2,
-      "limitUp": false,
-      "luw": 4,
+      "limitUp": true,
+      "pct": 9.8,
+      "luw": 3,
       "luwd": [
         "12/29",
         "12/28",
-        "12/24",
         "12/23"
       ]
     },
@@ -385,6 +385,51 @@
   ],
   "news": [
     {
+      "gid": "CBMiiAFBVV95cUxNazV3ZU15c1N2MVBmVHFhMmdEMW9abDRfRkVib2o2U3NFaF9vZVZzeFQ0eUFhNXFfQ19fRmVaeTNoaTNEOVYyd1Y4N3BaZ1BVUHNGMmhHVHJjdktfOEFhX002R0QxRi05OHRyb2lHbGZrNEYyMUdQYmpKaUtwck5BcTFQSGFRR3VI",
+      "tkey": "熱門族群SpaceX劍指月球、太空資料中心！台網通五雄搶搭太空商機",
+      "title": "《熱門族群》SpaceX劍指月球、太空資料中心！台網通五雄搶搭太空商機 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6405928001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Wed, 30 Dec 2026 05:11:00 GMT",
+      "stocks": [
+        {
+          "symbol": "3491",
+          "name": "昇達科",
+          "point": "低軌衛星業務比重達77％",
+          "limitUp": false
+        },
+        {
+          "symbol": "6285",
+          "name": "啟碁",
+          "point": "深耕用戶終端與地面設備",
+          "limitUp": false
+        },
+        {
+          "symbol": "2332",
+          "name": "友訊",
+          "point": "取得地面站網路交換器訂單",
+          "limitUp": false
+        },
+        {
+          "symbol": "3138",
+          "name": "耀登",
+          "point": "力拚衛星業務營收倍增",
+          "limitUp": false
+        },
+        {
+          "symbol": "6980",
+          "name": "鐳洋科技",
+          "point": "啟動多波束寬頻通訊開發計畫",
+          "limitUp": false
+        }
+      ],
+      "background": "SpaceX 申請月球通訊網路並布局太空資料中心，帶動全球衛星網路擴建，台系網通供應鏈積極卡位太空商機。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠"
+      ]
+    },
+    {
       "gid": "CBMiiAFBVV95cUxPS3luY1JNd0V2VXRyVUNEY3F2WkVOaGllWEh0eFVHWFgxQzJWbzFmdWxwSVA3VW1WNnhTNjBKLVFyd3F5Z2pzSXh0SndBaE5zMnhBeXhpMUwzaXlraWswM0sycm5TU0k0NzhtaE85d0JyYkVHX1U4bXMtalFlc0xjT1NmWndMZmw0",
       "tkey": "熱門族群資安風險連環爆概念股刷一排紅燈",
       "title": "《熱門族群》資安風險連環爆 概念股刷一排紅燈 - 富聯網",
@@ -398,7 +443,8 @@
           "point": "亮燈漲停",
           "status": "逼近新高",
           "dist": -3.5,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 1,
           "luwd": [
             "12/23"
@@ -410,7 +456,8 @@
           "point": "亮燈漲停",
           "status": "逼近新高",
           "dist": -1.4,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 1,
           "luwd": [
             "12/29"
@@ -424,11 +471,10 @@
           "dist": -0.7,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 4,
+          "luw": 3,
           "luwd": [
             "12/29",
             "12/28",
-            "12/24",
             "12/23"
           ]
         },
@@ -438,12 +484,12 @@
           "point": "亮燈漲停",
           "status": "高檔修正",
           "dist": -11.3,
-          "limitUp": false,
-          "luw": 4,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 3,
           "luwd": [
             "12/29",
             "12/28",
-            "12/24",
             "12/23"
           ]
         },
@@ -451,8 +497,7 @@
           "symbol": "6865",
           "name": "偉康科技",
           "point": "亮燈漲停",
-          "limitUp": true,
-          "pct": 9.9
+          "limitUp": false
         },
         {
           "symbol": "2480",
@@ -460,14 +505,14 @@
           "point": "亮燈漲停",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.9
         },
         {
           "symbol": "6752",
           "name": "叡揚",
           "point": "亮燈漲停",
-          "limitUp": true,
-          "pct": 9.9
+          "limitUp": false
         },
         {
           "symbol": "6697",
@@ -489,7 +534,8 @@
           "point": "亮燈漲停",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 2,
           "luwd": [
             "12/29",
@@ -502,12 +548,12 @@
           "point": "亮燈漲停",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false,
-          "luw": 4,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 3,
           "luwd": [
             "12/29",
             "12/28",
-            "12/24",
             "12/23"
           ]
         },
@@ -517,7 +563,8 @@
           "point": "亮燈漲停",
           "status": "逼近新高",
           "dist": -0.6,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.7,
           "luw": 3,
           "luwd": [
             "12/29",
@@ -539,7 +586,8 @@
           "point": "亮燈漲停",
           "status": "逼近新高",
           "dist": -6.9,
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.5
         }
       ],
       "background": "Google AI模型遭駭與國內機關個資外洩事件頻傳，推升企業對資安防護的急迫需求。",
@@ -560,12 +608,12 @@
           "symbol": "3163",
           "name": "波若威",
           "point": "亮燈漲停",
-          "limitUp": false,
-          "luw": 4,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 3,
           "luwd": [
             "12/29",
             "12/28",
-            "12/24",
             "12/23"
           ]
         },
@@ -579,12 +627,12 @@
           "symbol": "3363",
           "name": "上詮",
           "point": "亮燈漲停",
-          "limitUp": false,
-          "luw": 4,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 3,
           "luwd": [
             "12/29",
             "12/28",
-            "12/24",
             "12/23"
           ]
         },
@@ -598,8 +646,7 @@
           "symbol": "3664",
           "name": "安瑞-KY",
           "point": "亮燈漲停",
-          "limitUp": true,
-          "pct": 10
+          "limitUp": false
         },
         {
           "symbol": "5353",
@@ -695,7 +742,8 @@
           "point": "天價攻頂、處置股照漲",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 2,
           "luwd": [
             "12/29",
@@ -708,12 +756,12 @@
           "point": "強攻漲停飆天價",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false,
-          "luw": 4,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 3,
           "luwd": [
             "12/29",
             "12/28",
-            "12/24",
             "12/23"
           ]
         },
@@ -725,11 +773,10 @@
           "dist": -0.7,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 4,
+          "luw": 3,
           "luwd": [
             "12/29",
             "12/28",
-            "12/24",
             "12/23"
           ]
         },
@@ -739,7 +786,8 @@
           "point": "紅燈齊閃",
           "status": "逼近新高",
           "dist": -6.9,
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.5
         },
         {
           "symbol": "6697",
@@ -753,12 +801,12 @@
           "point": "紅燈齊閃",
           "status": "高檔修正",
           "dist": -11.3,
-          "limitUp": false,
-          "luw": 4,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 3,
           "luwd": [
             "12/29",
             "12/28",
-            "12/24",
             "12/23"
           ]
         },
@@ -768,7 +816,8 @@
           "point": "紅燈齊閃",
           "status": "逼近新高",
           "dist": -3.5,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 1,
           "luwd": [
             "12/23"
@@ -778,7 +827,8 @@
           "symbol": "6902",
           "name": "GOGOLOOK",
           "point": "紅燈齊閃",
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.9,
           "luw": 2,
           "luwd": [
             "12/29",
@@ -791,7 +841,8 @@
           "point": "紅燈齊閃",
           "status": "逼近新高",
           "dist": -1.4,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 10,
           "luw": 1,
           "luwd": [
             "12/29"
@@ -801,8 +852,7 @@
           "symbol": "6752",
           "name": "叡揚",
           "point": "紅燈齊閃",
-          "limitUp": true,
-          "pct": 9.9
+          "limitUp": false
         },
         {
           "symbol": "6751",
@@ -814,12 +864,12 @@
           "symbol": "7819",
           "name": "精誠金融",
           "point": "紅燈齊閃",
-          "limitUp": false,
-          "luw": 4,
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 3,
           "luwd": [
             "12/29",
             "12/28",
-            "12/24",
             "12/23"
           ]
         },
@@ -829,7 +879,8 @@
           "point": "紅燈齊閃",
           "status": "逼近新高",
           "dist": -0.6,
-          "limitUp": false,
+          "limitUp": true,
+          "pct": 9.7,
           "luw": 3,
           "luwd": [
             "12/29",
@@ -843,12 +894,12 @@
           "point": "紅燈齊閃",
           "status": "逼近新高",
           "dist": -6.4,
-          "limitUp": false,
-          "luw": 4,
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 3,
           "luwd": [
             "12/29",
             "12/28",
-            "12/24",
             "12/23"
           ]
         }
@@ -871,12 +922,12 @@
           "symbol": "6182",
           "name": "合晶",
           "point": "爆量衝高、早盤強攻",
-          "limitUp": false,
-          "luw": 4,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 3,
           "luwd": [
             "12/29",
             "12/28",
-            "12/24",
             "12/23"
           ]
         },
@@ -900,12 +951,12 @@
           "symbol": "5483",
           "name": "中美晶",
           "point": "受環球晶帶動上漲",
-          "limitUp": false,
-          "luw": 4,
+          "limitUp": true,
+          "pct": 9.8,
+          "luw": 3,
           "luwd": [
             "12/29",
             "12/28",
-            "12/24",
             "12/23"
           ]
         },
@@ -981,12 +1032,12 @@
           "symbol": "8358",
           "name": "金居",
           "point": "強勢亮燈",
-          "limitUp": false,
-          "luw": 4,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 3,
           "luwd": [
             "12/29",
             "12/28",
-            "12/24",
             "12/23"
           ]
         }
@@ -1256,11 +1307,10 @@
           "point": "攻上漲停站回均線",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 4,
+          "luw": 3,
           "luwd": [
             "12/29",
             "12/28",
-            "12/24",
             "12/23"
           ]
         },
@@ -1281,11 +1331,10 @@
           "point": "同步大漲亮燈跟進",
           "limitUp": true,
           "pct": 9.8,
-          "luw": 4,
+          "luw": 3,
           "luwd": [
             "12/29",
             "12/28",
-            "12/24",
             "12/23"
           ]
         },
