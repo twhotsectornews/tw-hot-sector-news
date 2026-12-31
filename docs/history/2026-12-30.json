@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-31T06:03:32.049Z",
+  "updatedAt": "2026-12-31T09:44:33.976Z",
   "news": [
     {
       "gid": "CBMibkFVX3lxTFBrZlpBS3JleWJaT1lUNUZ5MTRWNk9tbEV5dXVXdjd1NDdkc0hlUW40dFkzOG1BUFVvZV95ZTZOc2VpYVBWVTBOeFFmdUZIdFBWMDdNVXpZUjlMTFF3YkwtSmJGNG5PM0lTbC1nbmR3",
@@ -204,14 +204,7 @@
           "name": "叡揚",
           "point": "亮燈漲停",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 4,
-          "luwd": [
-            "12/30",
-            "12/29",
-            "12/28",
-            "12/24"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "6697",
@@ -266,14 +259,7 @@
           "status": "創新高",
           "dist": 0,
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 4,
-          "luwd": [
-            "12/30",
-            "12/29",
-            "12/28",
-            "12/24"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "7823",
@@ -335,56 +321,28 @@
           "name": "波若威",
           "point": "亮燈漲停",
           "limitUp": true,
-          "pct": 10,
-          "luw": 4,
-          "luwd": [
-            "12/30",
-            "12/29",
-            "12/28",
-            "12/24"
-          ]
+          "pct": 10
         },
         {
           "symbol": "6588",
           "name": "東典光電",
           "point": "亮燈漲停",
           "limitUp": true,
-          "pct": 10,
-          "luw": 4,
-          "luwd": [
-            "12/30",
-            "12/29",
-            "12/28",
-            "12/24"
-          ]
+          "pct": 10
         },
         {
           "symbol": "3363",
           "name": "上詮",
           "point": "亮燈漲停",
           "limitUp": true,
-          "pct": 9.8,
-          "luw": 4,
-          "luwd": [
-            "12/30",
-            "12/29",
-            "12/28",
-            "12/24"
-          ]
+          "pct": 9.8
         },
         {
           "symbol": "6241",
           "name": "鑫永洋",
           "point": "亮燈漲停",
           "limitUp": true,
-          "pct": 10,
-          "luw": 4,
-          "luwd": [
-            "12/30",
-            "12/29",
-            "12/28",
-            "12/24"
-          ]
+          "pct": 10
         },
         {
           "symbol": "3664",
@@ -405,14 +363,7 @@
           "name": "台林",
           "point": "亮燈漲停",
           "limitUp": true,
-          "pct": 10,
-          "luw": 4,
-          "luwd": [
-            "12/30",
-            "12/29",
-            "12/28",
-            "12/24"
-          ]
+          "pct": 10
         },
         {
           "symbol": "3558",
@@ -517,14 +468,7 @@
           "status": "創新高",
           "dist": 0,
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 4,
-          "luwd": [
-            "12/30",
-            "12/29",
-            "12/28",
-            "12/24"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "6690",
@@ -628,14 +572,7 @@
           "name": "叡揚",
           "point": "紅燈齊閃",
           "limitUp": true,
-          "pct": 9.9,
-          "luw": 4,
-          "luwd": [
-            "12/30",
-            "12/29",
-            "12/28",
-            "12/24"
-          ]
+          "pct": 9.9
         },
         {
           "symbol": "6751",
