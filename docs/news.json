@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-31T12:06:51.161+08:00",
-  "generatedAt": "2026-12-31T04:06:51.161Z",
+  "asOf": "2026-12-31T13:14:11.457+08:00",
+  "generatedAt": "2026-12-31T05:14:11.457Z",
   "keyword": "熱門族群",
   "filter": "熱門族群新聞（今天＋前一發布日）＋ 題材背景；個股標月K型態、今日漲停與近一週漲停",
   "note": "族群背景由 AI（Gemini）整理，含產業常識補充，僅供參考、非投資建議。",
@@ -174,8 +174,7 @@
         "12/30"
       ],
       "mentions": 3,
-      "limitUp": true,
-      "pct": 10,
+      "limitUp": false,
       "luw": 4,
       "luwd": [
         "12/30",
@@ -195,7 +194,8 @@
       "mentions": 3,
       "status": "創新高",
       "dist": 0,
-      "limitUp": false
+      "limitUp": true,
+      "pct": 10
     },
     {
       "symbol": "6865",
@@ -269,6 +269,53 @@
       "luwd": [
         "12/29"
       ]
+    },
+    {
+      "symbol": "2345",
+      "name": "智邦",
+      "days": 2,
+      "dates": [
+        "12/31",
+        "12/27"
+      ],
+      "mentions": 2,
+      "limitUp": true,
+      "pct": 10
+    },
+    {
+      "symbol": "3596",
+      "name": "智易",
+      "days": 2,
+      "dates": [
+        "12/31",
+        "12/27"
+      ],
+      "mentions": 2,
+      "status": "逼近新高",
+      "dist": -5.2,
+      "limitUp": false
+    },
+    {
+      "symbol": "5388",
+      "name": "中磊",
+      "days": 2,
+      "dates": [
+        "12/31",
+        "12/27"
+      ],
+      "mentions": 2,
+      "limitUp": false
+    },
+    {
+      "symbol": "2332",
+      "name": "友訊",
+      "days": 2,
+      "dates": [
+        "12/31",
+        "12/30"
+      ],
+      "mentions": 2,
+      "limitUp": false
     },
     {
       "symbol": "6751",
@@ -407,57 +454,80 @@
       "luwd": [
         "12/29"
       ]
-    },
-    {
-      "symbol": "5483",
-      "name": "中美晶",
-      "days": 2,
-      "dates": [
-        "12/30",
-        "12/29"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "3707",
-      "name": "漢磊",
-      "days": 2,
-      "dates": [
-        "12/30",
-        "12/29"
-      ],
-      "mentions": 2,
-      "limitUp": false
-    },
-    {
-      "symbol": "3653",
-      "name": "健策",
-      "days": 2,
-      "dates": [
-        "12/29",
-        "12/25"
-      ],
-      "mentions": 2,
-      "limitUp": false,
-      "luw": 1,
-      "luwd": [
-        "12/24"
-      ]
-    },
-    {
-      "symbol": "3008",
-      "name": "大立光",
-      "days": 2,
-      "dates": [
-        "12/29",
-        "12/28"
-      ],
-      "mentions": 2,
-      "limitUp": false
     }
   ],
   "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxPTkw1NXFmOHA0M1dqU3JjQ1g1clo4X3A0TENHTFgzU2thYXhTOS00bE1PY3pHbW1ON1E5RHVmTUdsSndfSnItN3hKRlJQbC15Y1ZjUzR0N2RUNFV5SjVzRWdQUzRlbGpoVmxBN2otZjhVYzduak1sOWZoQ3ZvOUpaWUpvVnNYa2xw",
+      "tkey": "熱門族群網通股封關日大噴發！3檔亮燈漲停2027資安換機潮登場",
+      "title": "《熱門族群》網通股封關日大噴發！3檔亮燈漲停 2027資安換機潮登場 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6406846001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Thu, 31 Dec 2026 02:49:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2345",
+          "name": "智邦",
+          "point": "攻上1875元漲停",
+          "limitUp": true,
+          "pct": 10
+        },
+        {
+          "symbol": "3596",
+          "name": "智易",
+          "point": "亮燈漲停",
+          "status": "逼近新高",
+          "dist": -5.2,
+          "limitUp": false
+        },
+        {
+          "symbol": "6142",
+          "name": "友勁",
+          "point": "亮燈漲停",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/24"
+          ]
+        },
+        {
+          "symbol": "5388",
+          "name": "中磊",
+          "point": "漲幅逾6％",
+          "limitUp": false
+        },
+        {
+          "symbol": "3380",
+          "name": "明泰",
+          "point": "同步走揚",
+          "limitUp": false
+        },
+        {
+          "symbol": "4906",
+          "name": "正文",
+          "point": "同步走揚",
+          "limitUp": false
+        },
+        {
+          "symbol": "2332",
+          "name": "友訊",
+          "point": "同步走揚",
+          "limitUp": false
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "point": "Wi-Fi 8產品將放量",
+          "limitUp": false
+        }
+      ],
+      "background": "美國NSA推動CNSA 2.0規範，帶動後量子密碼學（PQC）資安升級與換機潮。國際網通晶片大廠博通與聯發科新晶片皆支援相關功能。",
+      "themeTags": [
+        "需求驅動",
+        "國際大廠",
+        "政策關稅"
+      ]
+    },
     {
       "gid": "CBMiiAFBVV95cUxOYmdGLXdNZ0tWOWpMMUlEcjhScU1RaERUaGh4aVlPN3NESDA2a3dqVWdKZ2NWdG9YRTd1TXNZamxPM1dpU0RvY29FeEpuSjQxbTJMTFZrX2tpVWlFVFBkRnFzbE1ZM1ZZc2RfdThDMGdqNExNanM2dzZmXzdHcS1hX3pJaVZndHhR",
       "tkey": "熱門族群封關日慘綠資安軍團紅燈亮不停",
@@ -470,8 +540,7 @@
           "symbol": "3664",
           "name": "安瑞-KY",
           "point": "逆勢亮燈漲停",
-          "limitUp": true,
-          "pct": 10,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/30",
@@ -499,7 +568,8 @@
           "point": "逆勢亮燈漲停",
           "status": "創新高",
           "dist": 0,
-          "limitUp": false
+          "limitUp": true,
+          "pct": 10
         },
         {
           "symbol": "6214",
@@ -603,7 +673,8 @@
           "symbol": "6112",
           "name": "邁達特",
           "point": "逆勢亮燈漲停",
-          "limitUp": false
+          "limitUp": true,
+          "pct": 9.8
         },
         {
           "symbol": "7767",
@@ -707,8 +778,7 @@
           "symbol": "3664",
           "name": "安瑞-KY",
           "point": "擴大資安業務版圖",
-          "limitUp": true,
-          "pct": 10,
+          "limitUp": false,
           "luw": 4,
           "luwd": [
             "12/30",
