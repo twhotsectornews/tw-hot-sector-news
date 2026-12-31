@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T17:59:36.844Z",
+  "updatedAt": "2026-12-31T03:09:59.653Z",
   "news": [
     {
       "gid": "CBMibkFVX3lxTFBrZlpBS3JleWJaT1lUNUZ5MTRWNk9tbEV5dXVXdjd1NDdkc0hlUW40dFkzOG1BUFVvZV95ZTZOc2VpYVBWVTBOeFFmdUZIdFBWMDdNVXpZUjlMTFF3YkwtSmJGNG5PM0lTbC1nbmR3",
@@ -219,6 +219,8 @@
           "point": "亮燈漲停",
           "limitUp": true,
           "pct": 9.9,
+          "status": "逼近新高",
+          "dist": -2.4,
           "luw": 4,
           "luwd": [
             "12/30",
@@ -555,6 +557,8 @@
           "point": "紅燈齊閃",
           "limitUp": true,
           "pct": 9.9,
+          "status": "逼近新高",
+          "dist": -2.4,
           "luw": 4,
           "luwd": [
             "12/30",
