@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2027-01-01T10:31:54.455Z",
+  "updatedAt": "2027-01-01T10:42:14.735Z",
   "news": [
     {
       "gid": "CBMiiAFBVV95cUxNX3RORE54Z052WlVjbHRfcjN1cE5VQ3Z1Y0xWR3Fua2tRWmE2V21QSzR4a2dsWHRyUW9MQjlhaG1lRXdBWnZOUEtEYXk4UDdKb0lKd0RSZVhtdDBwUWdYbko4NllGUnBSV1pncFpwRHhyU3RZZFgwQkF1UDlwN3dRWTFNVjQ2TUZR",
@@ -199,8 +199,10 @@
           "point": "逆勢亮燈漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 2,
+          "luw": 4,
           "luwd": [
+            "12/31",
+            "12/30",
             "12/29",
             "12/28"
           ]
@@ -211,8 +213,10 @@
           "point": "逆勢亮燈漲停",
           "limitUp": true,
           "pct": 10,
-          "luw": 2,
+          "luw": 4,
           "luwd": [
+            "12/31",
+            "12/30",
             "12/29",
             "12/28"
           ]
@@ -250,8 +254,10 @@
           "dist": -2.4,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 2,
+          "luw": 4,
           "luwd": [
+            "12/31",
+            "12/30",
             "12/29",
             "12/28"
           ]
@@ -279,8 +285,10 @@
           "dist": 0,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 2,
+          "luw": 4,
           "luwd": [
+            "12/31",
+            "12/30",
             "12/29",
             "12/28"
           ]
@@ -291,8 +299,10 @@
           "point": "逆勢亮燈漲停",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 2,
+          "luw": 4,
           "luwd": [
+            "12/31",
+            "12/30",
             "12/29",
             "12/28"
           ]
@@ -305,8 +315,10 @@
           "dist": 0,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 2,
+          "luw": 4,
           "luwd": [
+            "12/31",
+            "12/30",
             "12/29",
             "12/28"
           ]
@@ -319,8 +331,10 @@
           "dist": 0,
           "limitUp": true,
           "pct": 9.8,
-          "luw": 2,
+          "luw": 4,
           "luwd": [
+            "12/31",
+            "12/30",
             "12/29",
             "12/28"
           ]
@@ -344,8 +358,10 @@
           "dist": -2.8,
           "limitUp": true,
           "pct": 9.6,
-          "luw": 2,
+          "luw": 4,
           "luwd": [
+            "12/31",
+            "12/30",
             "12/29",
             "12/28"
           ]
@@ -385,8 +401,10 @@
           "dist": 0,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 2,
+          "luw": 4,
           "luwd": [
+            "12/31",
+            "12/30",
             "12/29",
             "12/28"
           ]
@@ -414,8 +432,10 @@
           "dist": 0,
           "limitUp": true,
           "pct": 9.8,
-          "luw": 2,
+          "luw": 4,
           "luwd": [
+            "12/31",
+            "12/30",
             "12/29",
             "12/28"
           ]
@@ -426,8 +446,10 @@
           "point": "深耕數位身分驗證",
           "limitUp": true,
           "pct": 9.9,
-          "luw": 2,
+          "luw": 4,
           "luwd": [
+            "12/31",
+            "12/30",
             "12/29",
             "12/28"
           ]
@@ -438,8 +460,10 @@
           "point": "擴大資安業務版圖",
           "limitUp": true,
           "pct": 10,
-          "luw": 2,
+          "luw": 4,
           "luwd": [
+            "12/31",
+            "12/30",
             "12/29",
             "12/28"
           ]
@@ -452,8 +476,10 @@
           "dist": -2.4,
           "limitUp": true,
           "pct": 9.9,
-          "luw": 2,
+          "luw": 4,
           "luwd": [
+            "12/31",
+            "12/30",
             "12/29",
             "12/28"
           ]
