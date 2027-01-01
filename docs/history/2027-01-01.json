@@ -1,0 +1,211 @@
+{
+  "date": "2027-01-01",
+  "updatedAt": "2027-01-01T17:17:16.079Z",
+  "news": [
+    {
+      "gid": "CBMiiAFBVV95cUxNY1JJMTdCbnFnQXJmTXlBNVRQaGJFdmZ2R2xsZVhKeXNjeEwyYlRGU2Q0cHhEWU5ORmpfcHUxaWhDMFFqRUJoTmJaSEh6NVh2cjNseTJTQWo1eGlVUDNxUHJWcnpGWkl5WWJqbkVuRDB6RTlIcURvNnV2V09EUXFid3hsZmVWWm81",
+      "tkey": "熱門族群工業電腦逆勢衝刺去年5檔股價翻倍研華奪漲幅王",
+      "title": "《熱門族群》工業電腦逆勢衝刺 去年5檔股價翻倍 研華奪漲幅王 - 富聯網",
+      "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6407912001&PU=1002",
+      "source": "富聯網",
+      "pubDate": "Fri, 01 Jan 2027 06:53:00 GMT",
+      "stocks": [
+        {
+          "symbol": "2395",
+          "name": "研華",
+          "point": "奪年度漲幅王及外資買超雙冠",
+          "status": "逼近新高",
+          "dist": -6.3,
+          "limitUp": false
+        },
+        {
+          "symbol": "6416",
+          "name": "瑞祺電通",
+          "point": "年度漲幅居族群次席",
+          "status": "逼近新高",
+          "dist": -3.4,
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/28"
+          ]
+        },
+        {
+          "symbol": "6245",
+          "name": "立端",
+          "point": "奪12月單月漲幅王",
+          "status": "逼近新高",
+          "dist": -7.3,
+          "limitUp": false
+        },
+        {
+          "symbol": "6166",
+          "name": "凌華",
+          "point": "全年漲幅逾五成強勢",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/29"
+          ]
+        },
+        {
+          "symbol": "6536",
+          "name": "碩豐",
+          "point": "全年股價翻倍上漲",
+          "limitUp": false
+        },
+        {
+          "symbol": "5490",
+          "name": "同亨",
+          "point": "第四季單季漲幅居冠",
+          "limitUp": false
+        },
+        {
+          "symbol": "8050",
+          "name": "廣積",
+          "point": "外資買超逾萬張強勢股",
+          "limitUp": false
+        },
+        {
+          "symbol": "3022",
+          "name": "威強電",
+          "point": "獲外資青睞買超逾萬張",
+          "status": "逼近新高",
+          "dist": -4.7,
+          "limitUp": true,
+          "pct": 9.9,
+          "luw": 1,
+          "luwd": [
+            "12/31"
+          ]
+        },
+        {
+          "symbol": "4916",
+          "name": "事欣科",
+          "point": "全年漲幅逾五成",
+          "limitUp": false
+        },
+        {
+          "symbol": "6579",
+          "name": "研揚",
+          "point": "全年股價漲幅逾五成",
+          "limitUp": false
+        },
+        {
+          "symbol": "3088",
+          "name": "艾訊",
+          "point": "外資買超且全年漲幅逾五成",
+          "limitUp": false
+        },
+        {
+          "symbol": "6922",
+          "name": "宸曜",
+          "point": "全年漲幅表現亮眼",
+          "status": "逼近新高",
+          "dist": -7.1,
+          "limitUp": false,
+          "luw": 4,
+          "luwd": [
+            "12/31",
+            "12/30",
+            "12/29",
+            "12/28"
+          ]
+        },
+        {
+          "symbol": "6414",
+          "name": "樺漢",
+          "point": "外資買超金額百億元指標",
+          "limitUp": false
+        },
+        {
+          "symbol": "6160",
+          "name": "欣技",
+          "point": "全年跌幅居族群之冠",
+          "limitUp": false
+        },
+        {
+          "symbol": "6441",
+          "name": "廣錠",
+          "point": "全年股價修正走跌",
+          "limitUp": false
+        },
+        {
+          "symbol": "6928",
+          "name": "攸泰科技",
+          "point": "全年股價拉回下跌",
+          "limitUp": false
+        },
+        {
+          "symbol": "6825",
+          "name": "和暢科技",
+          "point": "全年股價表現相對弱勢",
+          "limitUp": false
+        },
+        {
+          "symbol": "8076",
+          "name": "伍豐",
+          "point": "遭外資調節賣超張數最多",
+          "limitUp": false
+        },
+        {
+          "symbol": "5258",
+          "name": "虹堡",
+          "point": "第四季股價走揚反彈",
+          "limitUp": false,
+          "luw": 1,
+          "luwd": [
+            "12/29"
+          ]
+        },
+        {
+          "symbol": "8234",
+          "name": "新漢",
+          "point": "12月單月強勢飆漲",
+          "limitUp": false
+        },
+        {
+          "symbol": "3564",
+          "name": "其陽",
+          "point": "第四季單季股價上漲",
+          "limitUp": false
+        },
+        {
+          "symbol": "3577",
+          "name": "泓格",
+          "point": "第四季跌幅最重個股",
+          "limitUp": false
+        },
+        {
+          "symbol": "7562",
+          "name": "博來科技",
+          "point": "第四季股價表現疲弱",
+          "limitUp": false
+        },
+        {
+          "symbol": "6206",
+          "name": "飛捷",
+          "point": "獲外資買超逾萬張",
+          "limitUp": false
+        },
+        {
+          "symbol": "8114",
+          "name": "振樺電",
+          "point": "遭外資提款金額最高",
+          "limitUp": false
+        },
+        {
+          "symbol": "3479",
+          "name": "安勤",
+          "point": "遭外資調節賣超",
+          "limitUp": false
+        }
+      ],
+      "background": "工業電腦受智慧零售、網通及AI边缘运算需求带动，國際大廠持續佈局垂直應用，產業隨著庫存去化迎向復甦循環。",
+      "themeTags": [
+        "需求驅動",
+        "循環位置"
+      ]
+    }
+  ]
+}
